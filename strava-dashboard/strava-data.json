@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T17:30:47.084Z",
+  "generatedAt": "2026-11-28T18:00:55.278Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 692905,
-    "percentComplete": 30.71,
+    "remainingKm": 692847,
+    "percentComplete": 30.72,
     "paceBasisWeeks": 10,
     "avgWeekKm": 15238.4,
     "avgDayKm": 2176.9,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 62.2,
     "activitiesPerWeek": 1179,
     "avgActivityKm": 12.9,
-    "thisWeekKm": 9829.7,
-    "thisWeekActivities": 890,
-    "thisWeekHours": 807,
-    "thisWeekElevationM": 70044,
+    "thisWeekKm": 9887.8,
+    "thisWeekActivities": 894,
+    "thisWeekHours": 811,
+    "thisWeekElevationM": 70237,
     "timesAroundEarth": 7.66,
     "percentToMoon": 79.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25130,
+  "totalActivities": 25133,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 307094600,
-    "totalMovingTime": 87041867,
-    "totalElevation": 2248992.6
+    "totalDistance": 307152700,
+    "totalMovingTime": 87058247,
+    "totalElevation": 2249185.6
   },
   "monthStats": {
-    "totalDistance": 51094500,
-    "totalMovingTime": 14462040,
+    "totalDistance": 51152600,
+    "totalMovingTime": 14478420,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9829700,
-    "totalMovingTime": 2903760,
-    "count": 890
+    "totalDistance": 9887800,
+    "totalMovingTime": 2920140,
+    "count": 894
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 291297.6,
+    "measuredDistanceKm": 291355.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Julian Klaas",
+        "athleteId": "157058434",
+        "activityId": "21156884656",
+        "name": "Upper B (Hypertrophy)",
+        "date": "November 28, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:01:18",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Alfonso Contreras Calderón",
         "athleteId": "123434994",
@@ -124,55 +137,42 @@
         ]
       },
       {
-        "athlete": "Travis Woulfe",
-        "athleteId": "24823170",
-        "activityId": "21156642070",
-        "name": "Afternoon Walk",
+        "athlete": "Alex 3R",
+        "athleteId": "89054684",
+        "activityId": "21156848127",
+        "name": "Spaziergang am Nachmittag",
         "date": "November 28, 2026",
-        "distanceKm": 0.9,
+        "distanceKm": 2,
         "stats": [
-          "0.9 km",
-          "14:23",
-          "0 m"
+          "2.0 km",
+          "1:21:45",
+          "3 m"
         ]
       },
       {
-        "athlete": "Louis Mwanja",
-        "athleteId": "14992965",
-        "activityId": "21156478706",
-        "name": "Evening Swim",
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21157059989",
+        "name": "Sortie vélo dans l'après-midi",
         "date": "November 28, 2026",
-        "distanceKm": 0.1,
+        "distanceKm": 30.1,
         "stats": [
-          "0.1 km",
-          "11:00",
-          "0 m"
+          "30.1 km",
+          "2:58:49",
+          "140 m"
         ]
       },
       {
-        "athlete": "Thomas Nanntt",
-        "athleteId": "15474485",
-        "activityId": "21156056885",
-        "name": "Zwift - Endurance",
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21156945900",
+        "name": "Ciclismo mattutino",
         "date": "November 28, 2026",
-        "distanceKm": 43.5,
+        "distanceKm": 25.4,
         "stats": [
-          "43.5 km",
-          "1:15:34",
-          "207 m"
-        ]
-      },
-      {
-        "athlete": "Norick Maurer",
-        "athleteId": "107445415",
-        "activityId": "21156454709",
-        "name": "Fahrt am Nachmittag",
-        "date": "November 28, 2026",
-        "distanceKm": 91.5,
-        "stats": [
-          "91.5 km",
-          "4:49:05",
-          "837 m"
+          "25.4 km",
+          "7:59:50",
+          "50 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 307094.6
+      "totalWithEstimatesKm": 307152.7
     }
   }
 }

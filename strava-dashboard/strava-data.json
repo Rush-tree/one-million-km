@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T19:00:57.999Z",
+  "generatedAt": "2026-11-29T19:27:26.281Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 690382,
+    "remainingKm": 690371,
     "percentComplete": 30.96,
     "paceBasisWeeks": 10,
     "avgWeekKm": 15238.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 62.2,
     "activitiesPerWeek": 1179,
     "avgActivityKm": 12.9,
-    "thisWeekKm": 12353.6,
-    "thisWeekActivities": 1062,
-    "thisWeekHours": 988,
-    "thisWeekElevationM": 90872,
+    "thisWeekKm": 12364.2,
+    "thisWeekActivities": 1066,
+    "thisWeekHours": 990,
+    "thisWeekElevationM": 90926,
     "timesAroundEarth": 7.73,
     "percentToMoon": 80.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25299,
+  "totalActivities": 25303,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 309618500,
-    "totalMovingTime": 87693227,
-    "totalElevation": 2269820.6
+    "totalDistance": 309629100,
+    "totalMovingTime": 87701987,
+    "totalElevation": 2269874.6
   },
   "monthStats": {
-    "totalDistance": 53618400,
-    "totalMovingTime": 15113400,
+    "totalDistance": 53629000,
+    "totalMovingTime": 15122160,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 12353600,
-    "totalMovingTime": 3555120,
-    "count": 1062
+    "totalDistance": 12364200,
+    "totalMovingTime": 3563880,
+    "count": 1066
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 293821.5,
+    "measuredDistanceKm": 293832.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21169915353",
+        "name": "Zwift - Glen Etive in Video",
+        "date": "November 29, 2026",
+        "distanceKm": 6.5,
+        "stats": [
+          "6.5 km",
+          "11:07",
+          "42 m"
+        ]
+      },
+      {
+        "athlete": "Ricardo Ferre",
+        "athleteId": "45223374",
+        "activityId": "21169994476",
+        "name": "Gewichtstraining am Abend",
+        "date": "November 29, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "47:23",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21169859868",
+        "name": "Evening Weight Training Freeletics",
+        "date": "November 29, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:05:33",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Lukas Baumann",
         "athleteId": "16802593",
@@ -121,45 +160,6 @@
           "2.0 km",
           "15:00",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Birgit Marco",
-        "athleteId": "63425596",
-        "activityId": "21169156443",
-        "name": "Locker probieren 🚴🏻‍♀️🦷.. wird schon wieder ☺️ Spanien - Costa Blanca - El Fondo (kurz)",
-        "date": "November 29, 2026",
-        "distanceKm": 10.4,
-        "stats": [
-          "10.4 km",
-          "20:50",
-          "15 m"
-        ]
-      },
-      {
-        "athlete": "David Rondon",
-        "athleteId": "1002628",
-        "activityId": "21168825003",
-        "name": "Styrketrening på ettermiddagen",
-        "date": "November 29, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "33:02",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Domenic Winges",
-        "athleteId": "179823094",
-        "activityId": "21168773339",
-        "name": "Lauf am Nachmittag",
-        "date": "November 29, 2026",
-        "distanceKm": 21.1,
-        "stats": [
-          "21.1 km",
-          "1:49:59",
-          "232 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 309618.5
+      "totalWithEstimatesKm": 309629.1
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T14:30:52.207Z",
+  "generatedAt": "2026-11-29T15:00:53.824Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 691043,
+    "remainingKm": 690990,
     "percentComplete": 30.9,
     "paceBasisWeeks": 10,
     "avgWeekKm": 15238.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 62.2,
     "activitiesPerWeek": 1179,
     "avgActivityKm": 12.9,
-    "thisWeekKm": 11692.6,
-    "thisWeekActivities": 1023,
-    "thisWeekHours": 943,
-    "thisWeekElevationM": 86163,
+    "thisWeekKm": 11745.3,
+    "thisWeekActivities": 1026,
+    "thisWeekHours": 946,
+    "thisWeekElevationM": 86526,
     "timesAroundEarth": 7.71,
     "percentToMoon": 80.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25261,
+  "totalActivities": 25264,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 308957500,
-    "totalMovingTime": 87533747,
-    "totalElevation": 2265111.6
+    "totalDistance": 309010200,
+    "totalMovingTime": 87542987,
+    "totalElevation": 2265474.6
   },
   "monthStats": {
-    "totalDistance": 52957400,
-    "totalMovingTime": 14953920,
+    "totalDistance": 53010100,
+    "totalMovingTime": 14963160,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11692600,
-    "totalMovingTime": 3395640,
-    "count": 1023
+    "totalDistance": 11745300,
+    "totalMovingTime": 3404880,
+    "count": 1026
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 293160.5,
+    "measuredDistanceKm": 293213.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21166986078",
+        "name": "Rudern am Nachmittag",
+        "date": "November 29, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "9:18",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Nujaim Noorahdheen",
+        "athleteId": "191343444",
+        "activityId": "21167114190",
+        "name": "Evening Run",
+        "date": "November 29, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "32:48",
+          "9 m"
+        ]
+      },
       {
         "athlete": "Susanne Liepert",
         "athleteId": "28515644",
@@ -124,16 +150,16 @@
         ]
       },
       {
-        "athlete": "Marcel Gehrer",
-        "athleteId": "135991683",
-        "activityId": "21166733594",
-        "name": "Mobility & Stretching",
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21166909161",
+        "name": "Ettermiddag med sykkeltur",
         "date": "November 29, 2026",
-        "distanceKm": 0,
+        "distanceKm": 47.6,
         "stats": [
-          "0 km",
-          "25:01",
-          "0 m"
+          "47.6 km",
+          "1:52:42",
+          "354 m"
         ]
       },
       {
@@ -147,32 +173,6 @@
           "17.2 km",
           "1:52:40",
           "179 m"
-        ]
-      },
-      {
-        "athlete": "Daniel Stodden",
-        "athleteId": "23274828",
-        "activityId": "21166704251",
-        "name": "Lauf am Nachmittag",
-        "date": "November 29, 2026",
-        "distanceKm": 17.5,
-        "stats": [
-          "17.5 km",
-          "1:54:33",
-          "211 m"
-        ]
-      },
-      {
-        "athlete": "René Rosenberger",
-        "athleteId": "757098365",
-        "activityId": "21166721777",
-        "name": "Traillauf am Nachmittag",
-        "date": "November 29, 2026",
-        "distanceKm": 20,
-        "stats": [
-          "20.0 km",
-          "1:57:56",
-          "601 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 308957.5
+      "totalWithEstimatesKm": 309010.2
     }
   }
 }

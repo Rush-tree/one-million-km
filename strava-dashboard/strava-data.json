@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T15:00:53.824Z",
+  "generatedAt": "2026-11-29T15:30:49.407Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 690990,
-    "percentComplete": 30.9,
+    "remainingKm": 690853,
+    "percentComplete": 30.91,
     "paceBasisWeeks": 10,
     "avgWeekKm": 15238.4,
     "avgDayKm": 2176.9,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 62.2,
     "activitiesPerWeek": 1179,
     "avgActivityKm": 12.9,
-    "thisWeekKm": 11745.3,
-    "thisWeekActivities": 1026,
-    "thisWeekHours": 946,
-    "thisWeekElevationM": 86526,
+    "thisWeekKm": 11882.6,
+    "thisWeekActivities": 1029,
+    "thisWeekHours": 952,
+    "thisWeekElevationM": 86948,
     "timesAroundEarth": 7.71,
     "percentToMoon": 80.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25264,
+  "totalActivities": 25266,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 309010200,
-    "totalMovingTime": 87542987,
-    "totalElevation": 2265474.6
+    "totalDistance": 309147500,
+    "totalMovingTime": 87566207,
+    "totalElevation": 2265896.6
   },
   "monthStats": {
-    "totalDistance": 53010100,
-    "totalMovingTime": 14963160,
+    "totalDistance": 53147400,
+    "totalMovingTime": 14986380,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11745300,
-    "totalMovingTime": 3404880,
-    "count": 1026
+    "totalDistance": 11882600,
+    "totalMovingTime": 3428100,
+    "count": 1029
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 293213.2,
+    "measuredDistanceKm": 293350.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -137,16 +137,29 @@
         ]
       },
       {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21166859923",
-        "name": "Lauf am Nachmittag",
+        "athlete": "Fabrice Clausse",
+        "athleteId": "162101062",
+        "activityId": "21167559444",
+        "name": "Marche dans l'après-midi",
         "date": "November 29, 2026",
-        "distanceKm": 2.3,
+        "distanceKm": 5.5,
         "stats": [
-          "2.3 km",
-          "20:57",
-          "0 m"
+          "5.5 km",
+          "1:08:54",
+          "28 m"
+        ]
+      },
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21167591204",
+        "name": "Pedalada na hora do almoço",
+        "date": "November 29, 2026",
+        "distanceKm": 3.4,
+        "stats": [
+          "3.4 km",
+          "22:11",
+          "37 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "47.6 km",
           "1:52:42",
           "354 m"
-        ]
-      },
-      {
-        "athlete": "Dirk Mang",
-        "athleteId": "60711719",
-        "activityId": "21166904927",
-        "name": "Lauf am Nachmittag",
-        "date": "November 29, 2026",
-        "distanceKm": 17.2,
-        "stats": [
-          "17.2 km",
-          "1:52:40",
-          "179 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 309010.2
+      "totalWithEstimatesKm": 309147.5
     }
   }
 }

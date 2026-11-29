@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T17:00:57.891Z",
+  "generatedAt": "2026-11-29T17:30:45.647Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 690518,
+    "remainingKm": 690494,
     "percentComplete": 30.95,
     "paceBasisWeeks": 10,
     "avgWeekKm": 15238.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 62.2,
     "activitiesPerWeek": 1179,
     "avgActivityKm": 12.9,
-    "thisWeekKm": 12216.7,
-    "thisWeekActivities": 1051,
-    "thisWeekHours": 977,
-    "thisWeekElevationM": 89632,
+    "thisWeekKm": 12241.4,
+    "thisWeekActivities": 1055,
+    "thisWeekHours": 981,
+    "thisWeekElevationM": 89913,
     "timesAroundEarth": 7.72,
     "percentToMoon": 80.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25288,
+  "totalActivities": 25292,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 309481600,
-    "totalMovingTime": 87654167,
-    "totalElevation": 2268580.6
+    "totalDistance": 309506300,
+    "totalMovingTime": 87669167,
+    "totalElevation": 2268861.6
   },
   "monthStats": {
-    "totalDistance": 53481500,
-    "totalMovingTime": 15074340,
+    "totalDistance": 53506200,
+    "totalMovingTime": 15089340,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 12216700,
-    "totalMovingTime": 3516060,
-    "count": 1051
+    "totalDistance": 12241400,
+    "totalMovingTime": 3531060,
+    "count": 1055
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 293684.6,
+    "measuredDistanceKm": 293709.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21168825003",
+        "name": "Styrketrening på ettermiddagen",
+        "date": "November 29, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "33:02",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Alex 3R",
         "athleteId": "89054684",
@@ -124,42 +137,29 @@
         ]
       },
       {
-        "athlete": "Anja Habermeier",
-        "athleteId": "80382525",
-        "activityId": "21168553551",
-        "name": "LIT 60 Zone Basis",
+        "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
+        "athleteId": "78581066",
+        "activityId": "21168779188",
+        "name": "Gewichtstraining am Nachmittag",
         "date": "November 29, 2026",
-        "distanceKm": 10.1,
+        "distanceKm": 0,
         "stats": [
-          "10.1 km",
-          "1:04:07",
-          "99 m"
+          "0 km",
+          "1:19:29",
+          "0 m"
         ]
       },
       {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21167988017",
-        "name": "Evening walk to Uitra Blood Donation Drive and back",
+        "athlete": "Domenic Winges",
+        "athleteId": "179823094",
+        "activityId": "21168773339",
+        "name": "Lauf am Nachmittag",
         "date": "November 29, 2026",
-        "distanceKm": 3.3,
+        "distanceKm": 21.1,
         "stats": [
-          "3.3 km",
-          "4:35:20",
-          "5 m"
-        ]
-      },
-      {
-        "athlete": "Hans-Georg Acker ♣",
-        "athleteId": "34456629",
-        "activityId": "21168039599",
-        "name": "RR Red nose day - Lago Maggiore-Loop ...🌞♣️😍🍁🇮🇹🕯",
-        "date": "November 29, 2026",
-        "distanceKm": 167.2,
-        "stats": [
-          "167.2 km",
-          "6:39:36",
-          "897 m"
+          "21.1 km",
+          "1:49:59",
+          "232 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 309481.6
+      "totalWithEstimatesKm": 309506.3
     }
   }
 }

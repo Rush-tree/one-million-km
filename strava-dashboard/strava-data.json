@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T05:00:54.132Z",
+  "generatedAt": "2026-11-29T05:30:46.334Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 692589,
-    "percentComplete": 30.74,
+    "remainingKm": 692430,
+    "percentComplete": 30.76,
     "paceBasisWeeks": 10,
     "avgWeekKm": 15238.4,
     "avgDayKm": 2176.9,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 62.2,
     "activitiesPerWeek": 1179,
     "avgActivityKm": 12.9,
-    "thisWeekKm": 10145.9,
-    "thisWeekActivities": 910,
-    "thisWeekHours": 838,
-    "thisWeekElevationM": 73358,
+    "thisWeekKm": 10304.8,
+    "thisWeekActivities": 912,
+    "thisWeekHours": 846,
+    "thisWeekElevationM": 73943,
     "timesAroundEarth": 7.67,
     "percentToMoon": 80,
     "comparisons": [
@@ -40,14 +40,14 @@
       },
       {
         "key": "nile",
-        "value": 46.2,
-        "text": "46.2× the length of the Nile",
+        "value": 46.3,
+        "text": "46.3× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
         "key": "transatlantic",
-        "value": 48.1,
-        "text": "48.1 return trips Berlin to New York",
+        "value": 48.2,
+        "text": "48.2 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25149,
+  "totalActivities": 25150,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 307410800,
-    "totalMovingTime": 87153887,
-    "totalElevation": 2252306.6
+    "totalDistance": 307569700,
+    "totalMovingTime": 87181907,
+    "totalElevation": 2252891.6
   },
   "monthStats": {
-    "totalDistance": 51410700,
-    "totalMovingTime": 14574060,
+    "totalDistance": 51569600,
+    "totalMovingTime": 14602080,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10145900,
-    "totalMovingTime": 3015780,
-    "count": 910
+    "totalDistance": 10304800,
+    "totalMovingTime": 3043800,
+    "count": 912
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 291613.8,
+    "measuredDistanceKm": 291772.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -137,19 +137,6 @@
         ]
       },
       {
-        "athlete": "Nujaim Noorahdheen",
-        "athleteId": "191343444",
-        "activityId": "21160493208",
-        "name": "Morning Run",
-        "date": "November 29, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "33:57",
-          "3 m"
-        ]
-      },
-      {
         "athlete": "Goro Shigeno",
         "athleteId": "37029557",
         "activityId": "21161295671",
@@ -165,8 +152,21 @@
       {
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
+        "activityId": "21161315155",
+        "name": "Sunday Morning Ride",
+        "date": "November 29, 2026",
+        "distanceKm": 83.7,
+        "stats": [
+          "83.7 km",
+          "5:12:49",
+          "339 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
         "activityId": "21161302873",
-        "name": "Morning Ride",
+        "name": "Sunday Morning Ride",
         "date": "November 29, 2026",
         "distanceKm": 83.3,
         "stats": [
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 307410.8
+      "totalWithEstimatesKm": 307569.7
     }
   }
 }

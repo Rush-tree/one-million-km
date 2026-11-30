@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-11-30T08:01:04.395Z",
+  "generatedAt": "2026-11-30T08:30:55.141Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 245,
-  "memberCountUpdatedAt": "2026-11-30T08:01:04.395Z",
+  "memberCountUpdatedAt": "2026-11-30T08:30:55.141Z",
   "currentWeek": {
     "week": "Nov 30, 2026 - Dec 6, 2026",
-    "activities": 21,
-    "distanceKm": 235.9,
-    "elevationM": 1188,
-    "movingSeconds": 59820,
+    "activities": 22,
+    "distanceKm": 241.9,
+    "elevationM": 1252,
+    "movingSeconds": 61860,
     "raw": {
-      "activities": "21",
-      "distance": "235.9 km",
-      "time": "16 h 37 m",
-      "elevation": "1,188 m"
+      "activities": "22",
+      "distance": "241.9 km",
+      "time": "17 h 11 m",
+      "elevation": "1,252 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "Nico Deckarm",
+      "athleteId": "74766538",
+      "activityId": "21173938950",
+      "name": "Traillauf am Morgen",
+      "date": "November 30, 2026",
+      "distanceKm": 6,
+      "stats": [
+        "6.0 km",
+        "39:22",
+        "64 m"
+      ]
+    },
     {
       "athlete": "David Rondon",
       "athleteId": "1002628",
@@ -69,19 +82,6 @@
         "30:01",
         "0 m"
       ]
-    },
-    {
-      "athlete": "Silvio Lazzarin",
-      "athleteId": "139275594",
-      "activityId": "21173148880",
-      "name": "Allenamento con i pesi mattutino",
-      "date": "November 30, 2026",
-      "distanceKm": 0,
-      "stats": [
-        "0 km",
-        "26:52",
-        "0 m"
-      ]
     }
   ],
   "baseline": {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 171196.8,
-  "totalDistanceKm": 294204.9,
+  "observedWeeksKm": 171202.8,
+  "totalDistanceKm": 294210.9,
   "weeksTracked": 13,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 310001.9
+    "totalWithEstimatesKm": 310007.9
   }
 }

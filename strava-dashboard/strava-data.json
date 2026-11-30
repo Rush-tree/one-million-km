@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T19:30:52.458Z",
+  "generatedAt": "2026-11-30T20:00:56.340Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 689018,
+    "remainingKm": 689043,
     "percentComplete": 31.1,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1215.8,
-    "thisWeekActivities": 117,
-    "thisWeekHours": 107,
-    "thisWeekElevationM": 8388,
+    "thisWeekKm": 1190.7,
+    "thisWeekActivities": 122,
+    "thisWeekHours": 109,
+    "thisWeekElevationM": 8469,
     "timesAroundEarth": 7.76,
     "percentToMoon": 80.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25430,
+  "totalActivities": 25436,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 310981800,
-    "totalMovingTime": 88124747,
-    "totalElevation": 2279506.6
+    "totalDistance": 310956700,
+    "totalMovingTime": 88130867,
+    "totalElevation": 2279587.6
   },
   "monthStats": {
-    "totalDistance": 54981700,
-    "totalMovingTime": 15544920,
+    "totalDistance": 54956600,
+    "totalMovingTime": 15551040,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1215800,
-    "totalMovingTime": 385800,
-    "count": 117
+    "totalDistance": 1190700,
+    "totalMovingTime": 391920,
+    "count": 122
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 295184.8,
+    "measuredDistanceKm": 295159.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21180547659",
+        "name": "Sortie vélo en soirée",
+        "date": "November 30, 2026",
+        "distanceKm": 1.4,
+        "stats": [
+          "1.4 km",
+          "9:36",
+          "19 m"
+        ]
+      },
       {
         "athlete": "Nico Deckarm",
         "athleteId": "74766538",
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "Jürgen Föll",
-        "athleteId": "41355823",
-        "activityId": "21179770875",
-        "name": "Laufband",
+        "athlete": "Paweł Siergiej",
+        "athleteId": "147932574",
+        "activityId": "21180565411",
+        "name": "Wieczorny trening siłowy",
         "date": "November 30, 2026",
-        "distanceKm": 5.3,
+        "distanceKm": 0,
         "stats": [
-          "5.3 km",
-          "36:00",
+          "0 km",
+          "1:20:43",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21179885308",
-        "name": "Zwift - Group Ride: Rebellunas Banded Ride (D)",
-        "date": "November 30, 2026",
-        "distanceKm": 28,
-        "stats": [
-          "28.0 km",
-          "1:00:32",
-          "275 m"
         ]
       },
       {
@@ -163,15 +163,15 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21179826309",
-        "name": "Morning Weight Training",
+        "athlete": "Nico Hoßfeld",
+        "athleteId": "177308499",
+        "activityId": "21180606474",
+        "name": "Abendschwimmen",
         "date": "November 30, 2026",
-        "distanceKm": 0,
+        "distanceKm": 1,
         "stats": [
-          "0 km",
-          "1:42:03",
+          "1.0 km",
+          "35:49",
           "0 m"
         ]
       }
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 310981.8
+      "totalWithEstimatesKm": 310956.7
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T22:01:00.514Z",
+  "generatedAt": "2026-11-30T22:30:53.664Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 689018,
+    "remainingKm": 688985,
     "percentComplete": 31.1,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1216.3,
-    "thisWeekActivities": 128,
-    "thisWeekHours": 115,
-    "thisWeekElevationM": 8862,
+    "thisWeekKm": 1249.4,
+    "thisWeekActivities": 131,
+    "thisWeekHours": 119,
+    "thisWeekElevationM": 9095,
     "timesAroundEarth": 7.76,
     "percentToMoon": 80.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25442,
+  "totalActivities": 25445,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 310982300,
-    "totalMovingTime": 88152767,
-    "totalElevation": 2279980.6
+    "totalDistance": 311015400,
+    "totalMovingTime": 88166687,
+    "totalElevation": 2280213.6
   },
   "monthStats": {
-    "totalDistance": 54982200,
-    "totalMovingTime": 15572940,
+    "totalDistance": 55015300,
+    "totalMovingTime": 15586860,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1216300,
-    "totalMovingTime": 413820,
-    "count": 128
+    "totalDistance": 1249400,
+    "totalMovingTime": 427740,
+    "count": 131
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 295185.3,
+    "measuredDistanceKm": 295218.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21182014437",
+        "name": "Musculação ao entardecer",
+        "date": "November 30, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "32:17",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Furansuwa B.",
         "athleteId": "94754434",
@@ -121,6 +134,19 @@
           "6.0 km",
           "39:49",
           "30 m"
+        ]
+      },
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21181891841",
+        "name": "Night Walk",
+        "date": "November 30, 2026",
+        "distanceKm": 0.7,
+        "stats": [
+          "0.7 km",
+          "22:15",
+          "4 m"
         ]
       },
       {
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21180299219",
-        "name": "Maximalkraft🏋️",
+        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
+        "athleteId": "47897742",
+        "activityId": "21181979829",
+        "name": "Gece Koşu",
         "date": "November 30, 2026",
-        "distanceKm": 0,
+        "distanceKm": 32.2,
         "stats": [
-          "0 km",
-          "44:26",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Paweł Siergiej",
-        "athleteId": "147932574",
-        "activityId": "21180565411",
-        "name": "Wieczorny trening siłowy",
-        "date": "November 30, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:20:43",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21180606474",
-        "name": "Abendschwimmen",
-        "date": "November 30, 2026",
-        "distanceKm": 1,
-        "stats": [
-          "1.0 km",
-          "35:49",
-          "0 m"
+          "32.2 km",
+          "3:24:46",
+          "229 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 310982.3
+      "totalWithEstimatesKm": 311015.4
     }
   }
 }

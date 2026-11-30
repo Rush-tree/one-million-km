@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T16:30:51.578Z",
+  "generatedAt": "2026-11-30T17:01:03.375Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 689327,
+    "remainingKm": 689315,
     "percentComplete": 31.07,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 907.4,
-    "thisWeekActivities": 79,
-    "thisWeekHours": 72,
-    "thisWeekElevationM": 6147,
+    "thisWeekKm": 918.9,
+    "thisWeekActivities": 84,
+    "thisWeekHours": 77,
+    "thisWeekElevationM": 6310,
     "timesAroundEarth": 7.75,
     "percentToMoon": 80.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25391,
+  "totalActivities": 25396,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 310673400,
-    "totalMovingTime": 87996887,
-    "totalElevation": 2277265.6
+    "totalDistance": 310684900,
+    "totalMovingTime": 88014467,
+    "totalElevation": 2277428.6
   },
   "monthStats": {
-    "totalDistance": 54673300,
-    "totalMovingTime": 15417060,
+    "totalDistance": 54684800,
+    "totalMovingTime": 15434640,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 907400,
-    "totalMovingTime": 257940,
-    "count": 79
+    "totalDistance": 918900,
+    "totalMovingTime": 275520,
+    "count": 84
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 294876.4,
+    "measuredDistanceKm": 294887.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21178374046",
+        "name": "🔴⚫ Tolosa Walk ✨",
+        "date": "November 30, 2026",
+        "distanceKm": 3,
+        "stats": [
+          "3.0 km",
+          "36:14",
+          "35 m"
+        ]
+      },
       {
         "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
         "athleteId": "78581066",
@@ -124,16 +137,16 @@
         ]
       },
       {
-        "athlete": "Herbert Tüns",
-        "athleteId": "42803858",
-        "activityId": "21178219691",
-        "name": "Crossfit am Nachmittag",
+        "athlete": "Christopher Griebenouw 🇿🇦🏃🏻‍♂️👟🏌🏻⛳",
+        "athleteId": "28746307",
+        "activityId": "21178362666",
+        "name": "Afternoon Walk",
         "date": "November 30, 2026",
-        "distanceKm": 0,
+        "distanceKm": 2.4,
         "stats": [
-          "0 km",
-          "43:00",
-          "0 m"
+          "2.4 km",
+          "1:16:54",
+          "23 m"
         ]
       },
       {
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Frederik Schäfer",
-        "athleteId": "135167529",
-        "activityId": "21178161766",
-        "name": "Gewichtstraining am Nachmittag",
+        "athlete": "Ulf Nuglisch",
+        "athleteId": "62746305",
+        "activityId": "21178564717",
+        "name": "Spaziergang am Nachmittag",
         "date": "November 30, 2026",
-        "distanceKm": 0,
+        "distanceKm": 5.1,
         "stats": [
-          "0 km",
-          "1:05:32",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21178174977",
-        "name": "Lauf am Nachmittag",
-        "date": "November 30, 2026",
-        "distanceKm": 12.7,
-        "stats": [
-          "12.7 km",
-          "1:16:51",
-          "128 m"
+          "5.1 km",
+          "4:20:42",
+          "45 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 310673.4
+      "totalWithEstimatesKm": 310684.9
     }
   }
 }

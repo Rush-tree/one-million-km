@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T15:01:03.519Z",
+  "generatedAt": "2026-11-30T15:30:54.267Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 689468,
-    "percentComplete": 31.05,
+    "remainingKm": 689441,
+    "percentComplete": 31.06,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 766,
-    "thisWeekActivities": 58,
-    "thisWeekHours": 56,
-    "thisWeekElevationM": 5096,
+    "thisWeekKm": 792.9,
+    "thisWeekActivities": 60,
+    "thisWeekHours": 57,
+    "thisWeekElevationM": 5831,
     "timesAroundEarth": 7.75,
     "percentToMoon": 80.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25369,
+  "totalActivities": 25371,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 310532000,
-    "totalMovingTime": 87938927,
-    "totalElevation": 2276214.6
+    "totalDistance": 310558900,
+    "totalMovingTime": 87945827,
+    "totalElevation": 2276949.6
   },
   "monthStats": {
-    "totalDistance": 54531900,
-    "totalMovingTime": 15359100,
+    "totalDistance": 54558800,
+    "totalMovingTime": 15366000,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 766000,
-    "totalMovingTime": 199980,
-    "count": 58
+    "totalDistance": 792900,
+    "totalMovingTime": 206880,
+    "count": 60
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 294735,
+    "measuredDistanceKm": 294761.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21177752600",
+        "name": "Zwift - Climb Portal: Pas de Peyrol/Puy Mary at 100% Elevation in France",
+        "date": "November 30, 2026",
+        "distanceKm": 12.4,
+        "stats": [
+          "12.4 km",
+          "59:45",
+          "607 m"
+        ]
+      },
       {
         "athlete": "Nujaim Noorahdheen",
         "athleteId": "191343444",
@@ -121,6 +134,19 @@
           "5.0 km",
           "34:46",
           "19 m"
+        ]
+      },
+      {
+        "athlete": "Stefan Brueckmann",
+        "athleteId": "172247920",
+        "activityId": "21177570064",
+        "name": "Fahrt am Nachmittag",
+        "date": "November 30, 2026",
+        "distanceKm": 14.4,
+        "stats": [
+          "14.4 km",
+          "57:22",
+          "128 m"
         ]
       },
       {
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Bärbel Unser",
-        "athleteId": "73612084",
-        "activityId": "21176356627",
-        "name": "Spaziergang am Nachmittag",
-        "date": "November 30, 2026",
-        "distanceKm": 0.7,
-        "stats": [
-          "0.7 km",
-          "12:33",
-          "30 m"
-        ]
-      },
-      {
         "athlete": "Yuri Luna",
         "athleteId": "126667110",
         "activityId": "21176982101",
@@ -160,19 +173,6 @@
           "0 km",
           "55:26",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21176247288",
-        "name": "Zwift - Pacer Group Ride with Maria",
-        "date": "November 30, 2026",
-        "distanceKm": 32.2,
-        "stats": [
-          "32.2 km",
-          "55:27",
-          "187 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 310532
+      "totalWithEstimatesKm": 310558.9
     }
   }
 }

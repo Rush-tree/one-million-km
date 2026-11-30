@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-11-30T10:30:52.866Z",
+  "generatedAt": "2026-11-30T11:01:04.112Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 245,
-  "memberCountUpdatedAt": "2026-11-30T10:30:52.866Z",
+  "memberCountUpdatedAt": "2026-11-30T11:01:04.112Z",
   "currentWeek": {
     "week": "Nov 30, 2026 - Dec 6, 2026",
-    "activities": 30,
-    "distanceKm": 286.3,
-    "elevationM": 1429,
-    "movingSeconds": 86040,
+    "activities": 34,
+    "distanceKm": 435.5,
+    "elevationM": 1647,
+    "movingSeconds": 108000,
     "raw": {
-      "activities": "30",
-      "distance": "286.3 km",
-      "time": "23 h 54 m",
-      "elevation": "1,429 m"
+      "activities": "34",
+      "distance": "435.5 km",
+      "time": "30 h 0 m",
+      "elevation": "1,647 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "Henrique Juhas",
+      "athleteId": "118657757",
+      "activityId": "21175022286",
+      "name": "Corrida matinal",
+      "date": "November 30, 2026",
+      "distanceKm": 3.3,
+      "stats": [
+        "3.3 km",
+        "47:20",
+        "55 m"
+      ]
+    },
     {
       "athlete": "John Spence",
       "athleteId": "97189936",
@@ -69,19 +82,6 @@
         "50:40",
         "47 m"
       ]
-    },
-    {
-      "athlete": "Nico Deckarm",
-      "athleteId": "74766538",
-      "activityId": "21173938950",
-      "name": "Traillauf am Morgen",
-      "date": "November 30, 2026",
-      "distanceKm": 6,
-      "stats": [
-        "6.0 km",
-        "39:22",
-        "64 m"
-      ]
     }
   ],
   "baseline": {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 171247.2,
-  "totalDistanceKm": 294255.3,
+  "observedWeeksKm": 171396.4,
+  "totalDistanceKm": 294404.5,
   "weeksTracked": 13,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 310052.3
+    "totalWithEstimatesKm": 310201.5
   }
 }

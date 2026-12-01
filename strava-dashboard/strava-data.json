@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T04:30:50.501Z",
+  "generatedAt": "2026-12-01T05:00:56.887Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 688779,
+    "remainingKm": 688774,
     "percentComplete": 31.12,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1455,
-    "thisWeekActivities": 146,
+    "thisWeekKm": 1460.2,
+    "thisWeekActivities": 149,
     "thisWeekHours": 132,
-    "thisWeekElevationM": 9743,
+    "thisWeekElevationM": 9758,
     "timesAroundEarth": 7.77,
     "percentToMoon": 81,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25460,
+  "totalActivities": 25463,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 311221000,
-    "totalMovingTime": 88213067,
-    "totalElevation": 2280861.6
+    "totalDistance": 311226200,
+    "totalMovingTime": 88215587,
+    "totalElevation": 2280876.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1455000,
-    "totalMovingTime": 474120,
-    "count": 146
+    "totalDistance": 1460200,
+    "totalMovingTime": 476640,
+    "count": 149
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 295424,
+    "measuredDistanceKm": 295429.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21184673824",
+        "name": "Gewichtstraining am Morgen",
+        "date": "December 1, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "12:06",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21184671749",
+        "name": "Yoga am Morgen",
+        "date": "December 1, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "16:17",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21184574107",
+        "name": "Work",
+        "date": "December 1, 2026",
+        "distanceKm": 5.2,
+        "stats": [
+          "5.2 km",
+          "15:53",
+          "15 m"
+        ]
+      },
       {
         "athlete": "Louis Mwanja",
         "athleteId": "14992965",
@@ -124,49 +163,10 @@
         ]
       },
       {
-        "athlete": "Louis Mwanja",
-        "athleteId": "14992965",
-        "activityId": "21184475471",
-        "name": "Morning Weight Training",
-        "date": "December 1, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "5:10",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Meenu Nagori",
-        "athleteId": "69685863",
-        "activityId": "21184449535",
-        "name": "Strength workout",
-        "date": "December 1, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "24:13",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Meenu Nagori",
-        "athleteId": "69685863",
-        "activityId": "21184327974",
-        "name": "Morning Run",
-        "date": "December 1, 2026",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "1:31:18",
-          "66 m"
-        ]
-      },
-      {
         "athlete": "Bülent Sevil",
         "athleteId": "156559910",
         "activityId": "21184561024",
-        "name": "Açık alanda koşu",
+        "name": "654/730 gün koşusu",
         "date": "December 1, 2026",
         "distanceKm": 10,
         "stats": [
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 311221
+      "totalWithEstimatesKm": 311226.2
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T19:00:58.943Z",
+  "generatedAt": "2026-12-01T19:30:51.408Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 687269,
-    "percentComplete": 31.27,
+    "remainingKm": 687088,
+    "percentComplete": 31.29,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 2965.5,
-    "thisWeekActivities": 279,
-    "thisWeekHours": 250,
-    "thisWeekElevationM": 18929,
-    "timesAroundEarth": 7.8,
+    "thisWeekKm": 3145.8,
+    "thisWeekActivities": 287,
+    "thisWeekHours": 258,
+    "thisWeekElevationM": 20135,
+    "timesAroundEarth": 7.81,
     "percentToMoon": 81.4,
     "comparisons": [
       {
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 47,
-        "text": "47× the length of the Nile",
+        "value": 47.1,
+        "text": "47.1× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25594,
+  "totalActivities": 25602,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 312731500,
-    "totalMovingTime": 88640027,
-    "totalElevation": 2290047.6
+    "totalDistance": 312911800,
+    "totalMovingTime": 88666967,
+    "totalElevation": 2291253.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2965500,
-    "totalMovingTime": 901080,
-    "count": 279
+    "totalDistance": 3145800,
+    "totalMovingTime": 928020,
+    "count": 287
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,35 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 296934.5,
+    "measuredDistanceKm": 297114.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
-        "athleteId": "9696032",
-        "activityId": "21192539310",
-        "name": "Zwift - Group Ride: RCP Rebellunas ZRL",
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21192831116",
+        "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Womens Mint Dev League Division 1 - Race 3 (C)",
         "date": "December 1, 2026",
-        "distanceKm": 11.9,
+        "distanceKm": 27.2,
         "stats": [
-          "11.9 km",
-          "32:40",
-          "126 m"
+          "27.2 km",
+          "47:30",
+          "266 m"
+        ]
+      },
+      {
+        "athlete": "Kupfer Hardy",
+        "athleteId": "19034101",
+        "activityId": "21192833805",
+        "name": "Abendlauf",
+        "date": "December 1, 2026",
+        "distanceKm": 7,
+        "stats": [
+          "7.0 km",
+          "1:02:42",
+          "7 m"
         ]
       },
       {
@@ -137,29 +150,16 @@
         ]
       },
       {
-        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
-        "athleteId": "72351185",
-        "activityId": "21192199895",
-        "name": "Night Ride",
+        "athlete": "Nico Hoßfeld",
+        "athleteId": "177308499",
+        "activityId": "21192861919",
+        "name": "Abendlauf",
         "date": "December 1, 2026",
-        "distanceKm": 25.2,
+        "distanceKm": 15.6,
         "stats": [
-          "25.2 km",
-          "1:04:38",
-          "82 m"
-        ]
-      },
-      {
-        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-        "athleteId": "12021648",
-        "activityId": "21192606091",
-        "name": "Henry’s walk - My cool down 🔗🐶🏃🏾‍♂️‍➡️🖤💚",
-        "date": "December 1, 2026",
-        "distanceKm": 3,
-        "stats": [
-          "3.0 km",
-          "40:59",
-          "69 m"
+          "15.6 km",
+          "1:54:51",
+          "72 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 312731.5
+      "totalWithEstimatesKm": 312911.8
     }
   }
 }

@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-01T05:30:51.892Z",
+  "generatedAt": "2026-12-01T06:01:00.283Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 245,
-  "memberCountUpdatedAt": "2026-12-01T05:30:51.892Z",
+  "memberCountUpdatedAt": "2026-12-01T06:01:00.283Z",
   "currentWeek": {
     "week": "Nov 30, 2026 - Dec 6, 2026",
-    "activities": 151,
-    "distanceKm": 1465.4,
-    "elevationM": 9841,
-    "movingSeconds": 481740,
+    "activities": 154,
+    "distanceKm": 1482.6,
+    "elevationM": 9880,
+    "movingSeconds": 487260,
     "raw": {
-      "activities": "151",
-      "distance": "1,465.4 km",
-      "time": "133 h 49 m",
-      "elevation": "9,841 m"
+      "activities": "154",
+      "distance": "1,482.6 km",
+      "time": "135 h 21 m",
+      "elevation": "9,880 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "Stefan Brueckmann",
+      "athleteId": "172247920",
+      "activityId": "21184916981",
+      "name": "Fahrt am Morgen",
+      "date": "December 1, 2026",
+      "distanceKm": 14,
+      "stats": [
+        "14.0 km",
+        "41:35",
+        "37 m"
+      ]
+    },
     {
       "athlete": "Holger Ingo Friedrich",
       "athleteId": "44997620",
@@ -32,6 +45,19 @@
       ]
     },
     {
+      "athlete": "Mangala Pai",
+      "athleteId": "118301293",
+      "activityId": "21184846704",
+      "name": "Morning Walk",
+      "date": "December 1, 2026",
+      "distanceKm": 3,
+      "stats": [
+        "3.0 km",
+        "32:43",
+        "2 m"
+      ]
+    },
+    {
       "athlete": "Susi Wong",
       "athleteId": "44756315",
       "activityId": "21184673824",
@@ -42,32 +68,6 @@
         "0 km",
         "12:06",
         "0 m"
-      ]
-    },
-    {
-      "athlete": "Susi Wong",
-      "athleteId": "44756315",
-      "activityId": "21184671749",
-      "name": "Yoga am Morgen",
-      "date": "December 1, 2026",
-      "distanceKm": 0,
-      "stats": [
-        "0 km",
-        "16:17",
-        "0 m"
-      ]
-    },
-    {
-      "athlete": "Benny Pos",
-      "athleteId": "85148884",
-      "activityId": "21184574107",
-      "name": "Work",
-      "date": "December 1, 2026",
-      "distanceKm": 5.2,
-      "stats": [
-        "5.2 km",
-        "15:53",
-        "15 m"
       ]
     },
     {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 172426.3,
-  "totalDistanceKm": 295434.4,
+  "observedWeeksKm": 172443.5,
+  "totalDistanceKm": 295451.6,
   "weeksTracked": 13,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 311231.4
+    "totalWithEstimatesKm": 311248.6
   }
 }

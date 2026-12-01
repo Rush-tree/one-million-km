@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T16:01:01.374Z",
+  "generatedAt": "2026-12-01T16:21:36.153Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 687878,
-    "percentComplete": 31.21,
+    "remainingKm": 687796,
+    "percentComplete": 31.22,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 2356.2,
-    "thisWeekActivities": 232,
-    "thisWeekHours": 208,
-    "thisWeekElevationM": 15627,
+    "thisWeekKm": 2438.5,
+    "thisWeekActivities": 237,
+    "thisWeekHours": 212,
+    "thisWeekElevationM": 15817,
     "timesAroundEarth": 7.79,
     "percentToMoon": 81.2,
     "comparisons": [
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 23.6,
-        "text": "23.6× the German autobahn network",
+        "value": 23.7,
+        "text": "23.7× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25547,
+  "totalActivities": 25552,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 312122200,
-    "totalMovingTime": 88486307,
-    "totalElevation": 2286745.6
+    "totalDistance": 312204500,
+    "totalMovingTime": 88502207,
+    "totalElevation": 2286935.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2356200,
-    "totalMovingTime": 747360,
-    "count": 232
+    "totalDistance": 2438500,
+    "totalMovingTime": 763260,
+    "count": 237
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 296325.2,
+    "measuredDistanceKm": 296407.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21190624083",
+        "name": "Workout Adventskalender Tag 1",
+        "date": "December 1, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "9:51",
+          "0 m"
+        ]
+      },
       {
         "athlete": "David Rondon",
         "athleteId": "1002628",
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21190077512",
-        "name": "Afternoon Walk",
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21190587478",
+        "name": "Zwift - Pacer Group Ride with Bernie",
         "date": "December 1, 2026",
-        "distanceKm": 1.1,
+        "distanceKm": 25.2,
         "stats": [
-          "1.1 km",
-          "23:47",
-          "8 m"
-        ]
-      },
-      {
-        "athlete": "Meenu Nagori",
-        "athleteId": "69685863",
-        "activityId": "21190254303",
-        "name": "Night walk",
-        "date": "December 1, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "1:01:17",
-          "44 m"
+          "25.2 km",
+          "51:09",
+          "138 m"
         ]
       },
       {
@@ -163,15 +163,15 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21190226814",
-        "name": "Morning Ride",
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21190636223",
+        "name": "Fahrt am Nachmittag",
         "date": "December 1, 2026",
-        "distanceKm": 0,
+        "distanceKm": 45.7,
         "stats": [
-          "0 km",
-          "2:26:36",
+          "45.7 km",
+          "2:07:12",
           "0 m"
         ]
       }
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 312122.2
+      "totalWithEstimatesKm": 312204.5
     }
   }
 }

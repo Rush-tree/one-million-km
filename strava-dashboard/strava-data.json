@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T06:01:00.283Z",
+  "generatedAt": "2026-12-01T06:30:53.505Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 688751,
-    "percentComplete": 31.12,
+    "remainingKm": 688609,
+    "percentComplete": 31.14,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1482.6,
-    "thisWeekActivities": 154,
-    "thisWeekHours": 135,
-    "thisWeekElevationM": 9880,
+    "thisWeekKm": 1625.4,
+    "thisWeekActivities": 158,
+    "thisWeekHours": 141,
+    "thisWeekElevationM": 10626,
     "timesAroundEarth": 7.77,
     "percentToMoon": 81,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 48.7,
-        "text": "48.7 return trips Berlin to New York",
+        "value": 48.8,
+        "text": "48.8 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25468,
+  "totalActivities": 25472,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 311248600,
-    "totalMovingTime": 88226207,
-    "totalElevation": 2280998.6
+    "totalDistance": 311391400,
+    "totalMovingTime": 88247807,
+    "totalElevation": 2281744.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1482600,
-    "totalMovingTime": 487260,
-    "count": 154
+    "totalDistance": 1625400,
+    "totalMovingTime": 508860,
+    "count": 158
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 295451.6,
+    "measuredDistanceKm": 295594.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21185042087",
+        "name": "Spaziergang am Morgen",
+        "date": "December 1, 2026",
+        "distanceKm": 3,
+        "stats": [
+          "3.0 km",
+          "34:02",
+          "52 m"
+        ]
+      },
       {
         "athlete": "Stefan Brueckmann",
         "athleteId": "172247920",
@@ -121,19 +134,6 @@
           "14.0 km",
           "41:35",
           "37 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21184767063",
-        "name": "Mobi und Stabi für den Start in den Tag 🧘🏻‍♂️🧘🏻‍♂️🧘🏻‍♂️ …",
-        "date": "December 1, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "15:46",
-          "0 m"
         ]
       },
       {
@@ -150,29 +150,29 @@
         ]
       },
       {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21184673824",
-        "name": "Gewichtstraining am Morgen",
+        "athlete": "André Brune",
+        "athleteId": "4536289",
+        "activityId": "21184948177",
+        "name": "☁ Gravel-Fahrt am Morgen",
         "date": "December 1, 2026",
-        "distanceKm": 0,
+        "distanceKm": 22.2,
         "stats": [
-          "0 km",
-          "12:06",
-          "0 m"
+          "22.2 km",
+          "59:17",
+          "44 m"
         ]
       },
       {
-        "athlete": "Justin Mwenda",
-        "athleteId": "160236798",
-        "activityId": "21184775694",
-        "name": "Morning Walk",
+        "athlete": "Ralf Rogall",
+        "athleteId": "105597565",
+        "activityId": "21185054753",
+        "name": "Fahrt am Morgen",
         "date": "December 1, 2026",
-        "distanceKm": 5.1,
+        "distanceKm": 98.1,
         "stats": [
-          "5.1 km",
-          "1:09:50",
-          "82 m"
+          "98.1 km",
+          "3:39:36",
+          "415 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 311248.6
+      "totalWithEstimatesKm": 311391.4
     }
   }
 }

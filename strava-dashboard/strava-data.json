@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T03:00:56.875Z",
+  "generatedAt": "2026-12-01T03:30:48.843Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 688820,
-    "percentComplete": 31.12,
+    "remainingKm": 688733,
+    "percentComplete": 31.13,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1414.5,
-    "thisWeekActivities": 138,
-    "thisWeekHours": 127,
-    "thisWeekElevationM": 9682,
-    "timesAroundEarth": 7.76,
+    "thisWeekKm": 1501.2,
+    "thisWeekActivities": 141,
+    "thisWeekHours": 132,
+    "thisWeekElevationM": 9829,
+    "timesAroundEarth": 7.77,
     "percentToMoon": 81,
     "comparisons": [
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25452,
+  "totalActivities": 25454,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 311180500,
-    "totalMovingTime": 88195667,
-    "totalElevation": 2280800.6
+    "totalDistance": 311267200,
+    "totalMovingTime": 88214927,
+    "totalElevation": 2280947.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1414500,
-    "totalMovingTime": 456720,
-    "count": 138
+    "totalDistance": 1501200,
+    "totalMovingTime": 475980,
+    "count": 141
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 295383.5,
+    "measuredDistanceKm": 295470.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Meenu Nagori",
+        "athleteId": "69685863",
+        "activityId": "21184327974",
+        "name": "Morning Run",
+        "date": "December 1, 2026",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "1:31:18",
+          "66 m"
+        ]
+      },
+      {
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21184299647",
+        "name": "Morning Ride",
+        "date": "December 1, 2026",
+        "distanceKm": 24.6,
+        "stats": [
+          "24.6 km",
+          "2:22:02",
+          "38 m"
+        ]
+      },
       {
         "athlete": "Nujaim Noorahdheen",
         "athleteId": "191343444",
@@ -148,32 +174,6 @@
           "3:06:44",
           "173 m"
         ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21182479596",
-        "name": "Zwift - Bergintervalle (Pwr) - #SubThreshold #Threshold",
-        "date": "November 30, 2026",
-        "distanceKm": 35,
-        "stats": [
-          "35.0 km",
-          "1:32:35",
-          "192 m"
-        ]
-      },
-      {
-        "athlete": "Cristian Stănciulescu",
-        "athleteId": "67352997",
-        "activityId": "21182496058",
-        "name": "Evening Walk",
-        "date": "November 30, 2026",
-        "distanceKm": 3.5,
-        "stats": [
-          "3.5 km",
-          "4:18:58",
-          "27 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 311180.5
+      "totalWithEstimatesKm": 311267.2
     }
   }
 }

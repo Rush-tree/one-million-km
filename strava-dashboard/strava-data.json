@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T15:30:54.803Z",
+  "generatedAt": "2026-12-01T16:01:01.374Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 687899,
+    "remainingKm": 687878,
     "percentComplete": 31.21,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 2334.6,
-    "thisWeekActivities": 229,
-    "thisWeekHours": 205,
-    "thisWeekElevationM": 15444,
+    "thisWeekKm": 2356.2,
+    "thisWeekActivities": 232,
+    "thisWeekHours": 208,
+    "thisWeekElevationM": 15627,
     "timesAroundEarth": 7.79,
     "percentToMoon": 81.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25544,
+  "totalActivities": 25547,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 312100600,
-    "totalMovingTime": 88477187,
-    "totalElevation": 2286562.6
+    "totalDistance": 312122200,
+    "totalMovingTime": 88486307,
+    "totalElevation": 2286745.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2334600,
-    "totalMovingTime": 738240,
-    "count": 229
+    "totalDistance": 2356200,
+    "totalMovingTime": 747360,
+    "count": 232
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 296303.6,
+    "measuredDistanceKm": 296325.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21190499871",
+        "name": "Ettermiddag med sykkeltur",
+        "date": "December 1, 2026",
+        "distanceKm": 4.5,
+        "stats": [
+          "4.5 km",
+          "25:35",
+          "63 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -124,29 +137,29 @@
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21189985748",
-        "name": "Zwift - Pacer Group Ride with Mochi",
+        "athlete": "Meenu Nagori",
+        "athleteId": "69685863",
+        "activityId": "21190254303",
+        "name": "Night walk",
         "date": "December 1, 2026",
-        "distanceKm": 7,
+        "distanceKm": 5,
         "stats": [
-          "7.0 km",
-          "14:37",
-          "10 m"
+          "5.0 km",
+          "1:01:17",
+          "44 m"
         ]
       },
       {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21190162109",
-        "name": "Spaziergang am Nachmittag",
+        "athlete": "Jenny Heitschötter",
+        "athleteId": "769523801",
+        "activityId": "21190339178",
+        "name": "Lauf am Nachmittag",
         "date": "December 1, 2026",
-        "distanceKm": 3.2,
+        "distanceKm": 12,
         "stats": [
-          "3.2 km",
-          "35:52",
-          "9 m"
+          "12.0 km",
+          "1:13:46",
+          "76 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "0 km",
           "2:26:36",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Herbert Tüns",
-        "athleteId": "42803858",
-        "activityId": "21189892202",
-        "name": "Gravelbike ,Saukalt ,ab MS Gegenwind 🥶💨",
-        "date": "December 1, 2026",
-        "distanceKm": 102.8,
-        "stats": [
-          "102.8 km",
-          "5:17:17",
-          "250 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 312100.6
+      "totalWithEstimatesKm": 312122.2
     }
   }
 }

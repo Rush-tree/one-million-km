@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T03:30:49.453Z",
+  "generatedAt": "2026-12-02T04:01:00.917Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686753,
+    "remainingKm": 686814,
     "percentComplete": 31.32,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3481,
+    "thisWeekKm": 3420.3,
     "thisWeekActivities": 321,
-    "thisWeekHours": 297,
-    "thisWeekElevationM": 21996,
+    "thisWeekHours": 295,
+    "thisWeekElevationM": 21826,
     "timesAroundEarth": 7.82,
     "percentToMoon": 81.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25636,
+  "totalActivities": 25637,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313247000,
-    "totalMovingTime": 88806827,
-    "totalElevation": 2293114.6
+    "totalDistance": 313186300,
+    "totalMovingTime": 88801787,
+    "totalElevation": 2292944.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,8 +80,8 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3481000,
-    "totalMovingTime": 1067880,
+    "totalDistance": 3420300,
+    "totalMovingTime": 1062840,
     "count": 321
   },
   "lastWeekStats": {
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297450,
+    "measuredDistanceKm": 297389.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21197476061",
+        "name": "Morning HIIT",
+        "date": "December 2, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "29:36",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Josué González 🇵🇷",
+        "athleteId": "178408867",
+        "activityId": "21197450941",
+        "name": "Evening Weight Training",
+        "date": "December 1, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "53:34",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Manuel Zamora",
         "athleteId": "27178448",
@@ -137,36 +163,10 @@
         ]
       },
       {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21197141897",
-        "name": "Morning Ride",
-        "date": "December 2, 2026",
-        "distanceKm": 17.8,
-        "stats": [
-          "17.8 km",
-          "1:18:03",
-          "11 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21197155854",
-        "name": "Morning Ride",
-        "date": "December 2, 2026",
-        "distanceKm": 60.7,
-        "stats": [
-          "60.7 km",
-          "2:56:13",
-          "171 m"
-        ]
-      },
-      {
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
         "activityId": "21197153651",
-        "name": "Morning Ride",
+        "name": "DECEMBER MNG RIDE NO 2 🚵‍♂️",
         "date": "December 2, 2026",
         "distanceKm": 60.1,
         "stats": [
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313247
+      "totalWithEstimatesKm": 313186.3
     }
   }
 }

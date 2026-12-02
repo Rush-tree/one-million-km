@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T07:01:05.060Z",
+  "generatedAt": "2026-12-02T07:30:50.494Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686645,
+    "remainingKm": 686630,
     "percentComplete": 31.34,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3589.1,
-    "thisWeekActivities": 341,
-    "thisWeekHours": 310,
-    "thisWeekElevationM": 22857,
+    "thisWeekKm": 3604.4,
+    "thisWeekActivities": 345,
+    "thisWeekHours": 312,
+    "thisWeekElevationM": 23040,
     "timesAroundEarth": 7.82,
     "percentToMoon": 81.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25657,
+  "totalActivities": 25662,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313355100,
-    "totalMovingTime": 88855847,
-    "totalElevation": 2293975.6
+    "totalDistance": 313370400,
+    "totalMovingTime": 88863107,
+    "totalElevation": 2294158.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3589100,
-    "totalMovingTime": 1116900,
-    "count": 341
+    "totalDistance": 3604400,
+    "totalMovingTime": 1124160,
+    "count": 345
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297558.1,
+    "measuredDistanceKm": 297573.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21198344745",
+        "name": "Gravel",
+        "date": "December 2, 2026",
+        "distanceKm": 4.1,
+        "stats": [
+          "4.1 km",
+          "10:07",
+          "23 m"
+        ]
+      },
+      {
+        "athlete": "Manfred H",
+        "athleteId": "85517467",
+        "activityId": "21198394090",
+        "name": "Lauf am Morgen",
+        "date": "December 2, 2026",
+        "distanceKm": 6.1,
+        "stats": [
+          "6.1 km",
+          "38:12",
+          "79 m"
+        ]
+      },
       {
         "athlete": "Falko Frese",
         "athleteId": "11833410",
@@ -124,55 +150,29 @@
         ]
       },
       {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21198469667",
+        "name": "Spaziergang am Morgen",
+        "date": "December 2, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "1:04:17",
+          "81 m"
+        ]
+      },
+      {
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
         "activityId": "21198124960",
-        "name": "Yoga am Morgen",
+        "name": "Mobi und Stabi für den Start in den Tag 🧘🏻‍♂️🧘🏻‍♂️🧘🏻‍♂️ …",
         "date": "December 2, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
           "11:23",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Silvio Lazzarin",
-        "athleteId": "139275594",
-        "activityId": "21198068467",
-        "name": "Pilates mattutino",
-        "date": "December 2, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "21:08",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21198063906",
-        "name": "Spaziergang am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 1.9,
-        "stats": [
-          "1.9 km",
-          "22:47",
-          "42 m"
-        ]
-      },
-      {
-        "athlete": "André Brune",
-        "athleteId": "4536289",
-        "activityId": "21197956155",
-        "name": "🌧 Gravel-Fahrt am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 22.3,
-        "stats": [
-          "22.3 km",
-          "52:02",
-          "38 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313355.1
+      "totalWithEstimatesKm": 313370.4
     }
   }
 }

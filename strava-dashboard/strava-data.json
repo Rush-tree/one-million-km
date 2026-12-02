@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T17:30:51.542Z",
+  "generatedAt": "2026-12-02T18:01:03.354Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 685573,
-    "percentComplete": 31.44,
+    "remainingKm": 685487,
+    "percentComplete": 31.45,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4661.5,
-    "thisWeekActivities": 439,
-    "thisWeekHours": 391,
-    "thisWeekElevationM": 30375,
+    "thisWeekKm": 4747.4,
+    "thisWeekActivities": 446,
+    "thisWeekHours": 400,
+    "thisWeekElevationM": 31460,
     "timesAroundEarth": 7.85,
     "percentToMoon": 81.8,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 49.2,
-        "text": "49.2 return trips Berlin to New York",
+        "value": 49.3,
+        "text": "49.3 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25757,
+  "totalActivities": 25764,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 314427500,
-    "totalMovingTime": 89146427,
-    "totalElevation": 2301493.6
+    "totalDistance": 314513400,
+    "totalMovingTime": 89178647,
+    "totalElevation": 2302578.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4661500,
-    "totalMovingTime": 1407480,
-    "count": 439
+    "totalDistance": 4747400,
+    "totalMovingTime": 1439700,
+    "count": 446
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 298630.5,
+    "measuredDistanceKm": 298716.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,10 +124,23 @@
         ]
       },
       {
+        "athlete": "Jenny Heitschötter",
+        "athleteId": "769523801",
+        "activityId": "21204677123",
+        "name": "Abendlauf",
+        "date": "December 2, 2026",
+        "distanceKm": 6,
+        "stats": [
+          "6.0 km",
+          "39:39",
+          "16 m"
+        ]
+      },
+      {
         "athlete": "Werner Hunold",
         "athleteId": "372952540",
         "activityId": "21204461439",
-        "name": "Lauf am Nachmittag",
+        "name": "Erneute Grüße vom Laufband",
         "date": "December 2, 2026",
         "distanceKm": 5,
         "stats": [
@@ -137,41 +150,28 @@
         ]
       },
       {
-        "athlete": "Lukas Baumann",
-        "athleteId": "16802593",
-        "activityId": "21204277390",
+        "athlete": "Martin Schwarz",
+        "athleteId": "20102625",
+        "activityId": "21204783516",
         "name": "Lauf am Nachmittag",
         "date": "December 2, 2026",
-        "distanceKm": 3,
+        "distanceKm": 8.8,
         "stats": [
-          "3.0 km",
-          "25:00",
+          "8.8 km",
+          "1:05:35",
           "0 m"
         ]
       },
       {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21204288125",
-        "name": "Lauf am Nachmittag",
-        "date": "December 2, 2026",
-        "distanceKm": 4.4,
-        "stats": [
-          "4.4 km",
-          "44:16",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Cathi Caesar",
-        "athleteId": "74482280",
-        "activityId": "21204343831",
-        "name": "Crosstrainer-Einheit am Nachmittag",
+        "athlete": "Bülent Sevil",
+        "athleteId": "156559910",
+        "activityId": "21204550353",
+        "name": "Güç",
         "date": "December 2, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
-          "1:00:05",
+          "1:27:46",
           "0 m"
         ]
       }
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 314427.5
+      "totalWithEstimatesKm": 314513.4
     }
   }
 }

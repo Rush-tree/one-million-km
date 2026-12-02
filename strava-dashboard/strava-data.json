@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T21:31:01.344Z",
+  "generatedAt": "2026-12-02T22:00:58.922Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 685298,
+    "remainingKm": 685288,
     "percentComplete": 31.47,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4936.2,
-    "thisWeekActivities": 466,
-    "thisWeekHours": 416,
-    "thisWeekElevationM": 32482,
+    "thisWeekKm": 4946.2,
+    "thisWeekActivities": 468,
+    "thisWeekHours": 418,
+    "thisWeekElevationM": 32540,
     "timesAroundEarth": 7.85,
     "percentToMoon": 81.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25784,
+  "totalActivities": 25786,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 314702200,
-    "totalMovingTime": 89236607,
-    "totalElevation": 2303600.6
+    "totalDistance": 314712200,
+    "totalMovingTime": 89243087,
+    "totalElevation": 2303658.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4936200,
-    "totalMovingTime": 1497660,
-    "count": 466
+    "totalDistance": 4946200,
+    "totalMovingTime": 1504140,
+    "count": 468
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 298905.2,
+    "measuredDistanceKm": 298915.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21207316225",
+        "name": "Yoga in der Nacht",
+        "date": "December 2, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "41:48",
+          "0 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -137,16 +150,16 @@
         ]
       },
       {
-        "athlete": "Georg Weinig",
-        "athleteId": "166650923",
-        "activityId": "21206242292",
-        "name": "Day 2",
+        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
+        "athleteId": "47897742",
+        "activityId": "21207302455",
+        "name": "Gece Koşu",
         "date": "December 2, 2026",
-        "distanceKm": 2,
+        "distanceKm": 10,
         "stats": [
-          "2.0 km",
-          "10:06",
-          "9 m"
+          "10.0 km",
+          "2:00:07",
+          "58 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "0 km",
           "41:10",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21206228318",
-        "name": "Zwift - 30sek hochintensive Intervalle (Pwr) - #HighIntensity",
-        "date": "December 2, 2026",
-        "distanceKm": 20,
-        "stats": [
-          "20.0 km",
-          "1:07:31",
-          "489 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 314702.2
+      "totalWithEstimatesKm": 314712.2
     }
   }
 }

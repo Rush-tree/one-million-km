@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-02T11:30:51.953Z",
+  "generatedAt": "2026-12-02T12:01:02.115Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686321,
-    "percentComplete": 31.37,
+    "remainingKm": 686159,
+    "percentComplete": 31.38,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
     "weeksToGoal": 46,
-    "projectedDate": "2027-10-19",
+    "projectedDate": "2027-10-18",
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3912.7,
-    "thisWeekActivities": 373,
-    "thisWeekHours": 334,
-    "thisWeekElevationM": 25220,
+    "thisWeekKm": 4074.7,
+    "thisWeekActivities": 379,
+    "thisWeekHours": 341,
+    "thisWeekElevationM": 26354,
     "timesAroundEarth": 7.83,
     "percentToMoon": 81.6,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 49.1,
-        "text": "49.1 return trips Berlin to New York",
+        "value": 49.2,
+        "text": "49.2 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25690,
+  "totalActivities": 25695,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313678700,
-    "totalMovingTime": 88941827,
-    "totalElevation": 2296338.6
+    "totalDistance": 313840700,
+    "totalMovingTime": 88967267,
+    "totalElevation": 2297472.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3912700,
-    "totalMovingTime": 1202880,
-    "count": 373
+    "totalDistance": 4074700,
+    "totalMovingTime": 1228320,
+    "count": 379
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297881.7,
+    "measuredDistanceKm": 298043.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Stefan Brueckmann",
+        "athleteId": "172247920",
+        "activityId": "21200738226",
+        "name": "Mittagsradfahrt",
+        "date": "December 2, 2026",
+        "distanceKm": 14,
+        "stats": [
+          "14.0 km",
+          "40:57",
+          "36 m"
+        ]
+      },
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21200591446",
+        "name": "Corrida matinal",
+        "date": "December 2, 2026",
+        "distanceKm": 6,
+        "stats": [
+          "6.0 km",
+          "30:20",
+          "12 m"
+        ]
+      },
       {
         "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
         "athleteId": "4351490",
@@ -148,32 +174,6 @@
           "41:40",
           "97 m"
         ]
-      },
-      {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21199670558",
-        "name": "DL",
-        "date": "December 2, 2026",
-        "distanceKm": 8,
-        "stats": [
-          "8.0 km",
-          "35:45",
-          "64 m"
-        ]
-      },
-      {
-        "athlete": "Hanna Greß",
-        "athleteId": "75797079",
-        "activityId": "21199683275",
-        "name": "Spaziergang am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 5.8,
-        "stats": [
-          "5.8 km",
-          "1:26:59",
-          "101 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313678.7
+      "totalWithEstimatesKm": 313840.7
     }
   }
 }

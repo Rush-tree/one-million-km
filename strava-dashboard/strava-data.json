@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T19:30:51.899Z",
+  "generatedAt": "2026-12-02T20:01:00.020Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 685325,
+    "remainingKm": 685304,
     "percentComplete": 31.47,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4909,
-    "thisWeekActivities": 462,
-    "thisWeekHours": 414,
-    "thisWeekElevationM": 31959,
+    "thisWeekKm": 4930.1,
+    "thisWeekActivities": 463,
+    "thisWeekHours": 415,
+    "thisWeekElevationM": 32457,
     "timesAroundEarth": 7.85,
     "percentToMoon": 81.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25780,
+  "totalActivities": 25781,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 314675000,
-    "totalMovingTime": 89227607,
-    "totalElevation": 2303077.6
+    "totalDistance": 314696100,
+    "totalMovingTime": 89231567,
+    "totalElevation": 2303575.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4909000,
-    "totalMovingTime": 1488660,
-    "count": 462
+    "totalDistance": 4930100,
+    "totalMovingTime": 1492620,
+    "count": 463
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 298878,
+    "measuredDistanceKm": 298899.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Georg Weinig",
+        "athleteId": "166650923",
+        "activityId": "21206242292",
+        "name": "Day 2",
+        "date": "December 2, 2026",
+        "distanceKm": 2,
+        "stats": [
+          "2.0 km",
+          "10:06",
+          "9 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -137,36 +150,23 @@
         ]
       },
       {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21205907418",
-        "name": "Night Workout",
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21206228318",
+        "name": "Zwift - 30sek hochintensive Intervalle (Pwr) - #HighIntensity",
         "date": "December 2, 2026",
-        "distanceKm": 1,
+        "distanceKm": 20,
         "stats": [
-          "1.0 km",
-          "11:57",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Gilbert Schwartmann",
-        "athleteId": "147030966",
-        "activityId": "21205745394",
-        "name": "Zwischen Erkältung und Siebengebirge",
-        "date": "December 2, 2026",
-        "distanceKm": 8.7,
-        "stats": [
-          "8.7 km",
-          "56:43",
-          "85 m"
+          "20.0 km",
+          "1:07:31",
+          "489 m"
         ]
       },
       {
         "athlete": "Elmar Höckensfeld 🇩🇪",
         "athleteId": "18975420",
         "activityId": "21205893865",
-        "name": "Abendradfahrt",
+        "name": "Poco Mittwoch CX Dunkelrunde",
         "date": "December 2, 2026",
         "distanceKm": 50.4,
         "stats": [
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 314675
+      "totalWithEstimatesKm": 314696.1
     }
   }
 }

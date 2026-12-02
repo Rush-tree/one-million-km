@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T08:01:02.903Z",
+  "generatedAt": "2026-12-02T08:30:56.404Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686567,
-    "percentComplete": 31.34,
+    "remainingKm": 686512,
+    "percentComplete": 31.35,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3667.3,
-    "thisWeekActivities": 349,
-    "thisWeekHours": 316,
-    "thisWeekElevationM": 23245,
+    "thisWeekKm": 3721.8,
+    "thisWeekActivities": 354,
+    "thisWeekHours": 320,
+    "thisWeekElevationM": 23455,
     "timesAroundEarth": 7.82,
-    "percentToMoon": 81.5,
+    "percentToMoon": 81.6,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 81.5,
-        "text": "81.5% of the way to the Moon",
+        "value": 81.6,
+        "text": "81.6% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25666,
+  "totalActivities": 25671,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313433300,
-    "totalMovingTime": 88877447,
-    "totalElevation": 2294363.6
+    "totalDistance": 313487800,
+    "totalMovingTime": 88891127,
+    "totalElevation": 2294573.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3667300,
-    "totalMovingTime": 1138500,
-    "count": 349
+    "totalDistance": 3721800,
+    "totalMovingTime": 1152180,
+    "count": 354
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297636.3,
+    "measuredDistanceKm": 297690.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21198805136",
+        "name": "Gravel",
+        "date": "December 2, 2026",
+        "distanceKm": 4.5,
+        "stats": [
+          "4.5 km",
+          "10:34",
+          "12 m"
+        ]
+      },
       {
         "athlete": "Manfred H",
         "athleteId": "85517467",
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21198344745",
-        "name": "Gravel",
-        "date": "December 2, 2026",
-        "distanceKm": 4.1,
-        "stats": [
-          "4.1 km",
-          "10:07",
-          "23 m"
-        ]
-      },
-      {
-        "athlete": "Manfred H",
-        "athleteId": "85517467",
-        "activityId": "21198394090",
+        "athlete": "Bärbel Unser",
+        "athleteId": "73612084",
+        "activityId": "21198877845",
         "name": "Lauf am Morgen",
         "date": "December 2, 2026",
-        "distanceKm": 6.1,
+        "distanceKm": 10,
         "stats": [
-          "6.1 km",
-          "38:12",
-          "79 m"
+          "10.0 km",
+          "1:14:03",
+          "102 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313433.3
+      "totalWithEstimatesKm": 313487.8
     }
   }
 }

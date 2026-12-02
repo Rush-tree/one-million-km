@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T08:30:56.404Z",
+  "generatedAt": "2026-12-02T09:01:04.188Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686512,
+    "remainingKm": 686502,
     "percentComplete": 31.35,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3721.8,
-    "thisWeekActivities": 354,
-    "thisWeekHours": 320,
-    "thisWeekElevationM": 23455,
+    "thisWeekKm": 3731.8,
+    "thisWeekActivities": 357,
+    "thisWeekHours": 321,
+    "thisWeekElevationM": 23576,
     "timesAroundEarth": 7.82,
     "percentToMoon": 81.6,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25671,
+  "totalActivities": 25674,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313487800,
-    "totalMovingTime": 88891127,
-    "totalElevation": 2294573.6
+    "totalDistance": 313497800,
+    "totalMovingTime": 88895207,
+    "totalElevation": 2294694.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3721800,
-    "totalMovingTime": 1152180,
-    "count": 354
+    "totalDistance": 3731800,
+    "totalMovingTime": 1156260,
+    "count": 357
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297690.8,
+    "measuredDistanceKm": 297700.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21199083754",
+        "name": "Camminata mattutina",
+        "date": "December 2, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0.0 km",
+          "3:00",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Cathi Caesar",
+        "athleteId": "74482280",
+        "activityId": "21199007612",
+        "name": "Spaziergang am Morgen",
+        "date": "December 2, 2026",
+        "distanceKm": 2,
+        "stats": [
+          "2.0 km",
+          "30:29",
+          "121 m"
+        ]
+      },
+      {
+        "athlete": "Domenic Winges",
+        "athleteId": "179823094",
+        "activityId": "21199023153",
+        "name": "4x4 Intervalle",
+        "date": "December 2, 2026",
+        "distanceKm": 8,
+        "stats": [
+          "8.0 km",
+          "42:21",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Benny Pos",
         "athleteId": "85148884",
@@ -124,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Manfred H",
-        "athleteId": "85517467",
-        "activityId": "21198668703",
-        "name": "Fahrt am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 2.7,
-        "stats": [
-          "2.7 km",
-          "11:28",
-          "17 m"
-        ]
-      },
-      {
         "athlete": "Bärbel Unser",
         "athleteId": "73612084",
         "activityId": "21198877845",
@@ -147,32 +173,6 @@
           "10.0 km",
           "1:14:03",
           "102 m"
-        ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21198469667",
-        "name": "Spaziergang am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "1:04:17",
-          "81 m"
-        ]
-      },
-      {
-        "athlete": "heike moschel",
-        "athleteId": "79094374",
-        "activityId": "21198575593",
-        "name": "Gewichtstraining am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:13:39",
-          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313487.8
+      "totalWithEstimatesKm": 313497.8
     }
   }
 }

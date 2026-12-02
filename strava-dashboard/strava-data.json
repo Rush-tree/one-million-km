@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T14:01:04.303Z",
+  "generatedAt": "2026-12-02T14:30:52.116Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686046,
+    "remainingKm": 686037,
     "percentComplete": 31.4,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4188.4,
-    "thisWeekActivities": 394,
-    "thisWeekHours": 354,
-    "thisWeekElevationM": 27372,
+    "thisWeekKm": 4196.8,
+    "thisWeekActivities": 397,
+    "thisWeekHours": 356,
+    "thisWeekElevationM": 27511,
     "timesAroundEarth": 7.83,
     "percentToMoon": 81.7,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25711,
+  "totalActivities": 25714,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313954400,
-    "totalMovingTime": 89011607,
-    "totalElevation": 2298490.6
+    "totalDistance": 313962800,
+    "totalMovingTime": 89020847,
+    "totalElevation": 2298629.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4188400,
-    "totalMovingTime": 1272660,
-    "count": 394
+    "totalDistance": 4196800,
+    "totalMovingTime": 1281900,
+    "count": 397
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,35 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 298157.4,
+    "measuredDistanceKm": 298165.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "David Rondon",
-        "athleteId": "1002628",
-        "activityId": "21201887373",
-        "name": "Ettermiddag med sykkeltur",
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21202489161",
+        "name": "Spaziergang am Nachmittag",
         "date": "December 2, 2026",
-        "distanceKm": 8.2,
+        "distanceKm": 2.2,
         "stats": [
-          "8.2 km",
-          "28:39",
-          "89 m"
+          "2.2 km",
+          "26:14",
+          "0 m"
         ]
       },
       {
-        "athlete": "Phil Duffy",
-        "athleteId": "17634808",
-        "activityId": "21201906426",
-        "name": "Lunch Walk",
+        "athlete": "Gisbert Drumm",
+        "athleteId": "10905376",
+        "activityId": "21202388503",
+        "name": "Lauf am Nachmittag",
         "date": "December 2, 2026",
-        "distanceKm": 2.8,
+        "distanceKm": 9,
         "stats": [
-          "2.8 km",
-          "32:51",
-          "23 m"
+          "9.0 km",
+          "56:15",
+          "156 m"
+        ]
+      },
+      {
+        "athlete": "Herbert Tüns",
+        "athleteId": "42803858",
+        "activityId": "21202296383",
+        "name": "Crossfit am Nachmittag",
+        "date": "December 2, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "45:00",
+          "0 m"
         ]
       },
       {
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21201830213",
-        "name": "Lunch Walk",
+        "athlete": "Jürgen Bootsmann",
+        "athleteId": "30645305",
+        "activityId": "21202324846",
+        "name": "Fahrt am Morgen",
         "date": "December 2, 2026",
-        "distanceKm": 2.1,
+        "distanceKm": 107.8,
         "stats": [
-          "2.1 km",
-          "49:59",
-          "18 m"
-        ]
-      },
-      {
-        "athlete": "Yuri Luna",
-        "athleteId": "126667110",
-        "activityId": "21201821124",
-        "name": "Musculação matinal",
-        "date": "December 2, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:10:21",
-          "0 m"
+          "107.8 km",
+          "6:37:56",
+          "530 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313954.4
+      "totalWithEstimatesKm": 313962.8
     }
   }
 }

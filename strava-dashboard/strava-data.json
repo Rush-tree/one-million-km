@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T06:00:56.090Z",
+  "generatedAt": "2026-12-02T06:30:51.053Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686692,
+    "remainingKm": 686659,
     "percentComplete": 31.33,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3542.5,
-    "thisWeekActivities": 333,
-    "thisWeekHours": 306,
-    "thisWeekElevationM": 22269,
+    "thisWeekKm": 3575.2,
+    "thisWeekActivities": 339,
+    "thisWeekHours": 309,
+    "thisWeekElevationM": 22825,
     "timesAroundEarth": 7.82,
     "percentToMoon": 81.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25649,
+  "totalActivities": 25655,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313308500,
-    "totalMovingTime": 88841447,
-    "totalElevation": 2293387.6
+    "totalDistance": 313341200,
+    "totalMovingTime": 88852907,
+    "totalElevation": 2293943.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3542500,
-    "totalMovingTime": 1102500,
-    "count": 333
+    "totalDistance": 3575200,
+    "totalMovingTime": 1113960,
+    "count": 339
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297511.5,
+    "measuredDistanceKm": 297544.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21198124960",
+        "name": "Yoga am Morgen",
+        "date": "December 2, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "11:23",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Silvio Lazzarin",
+        "athleteId": "139275594",
+        "activityId": "21198068467",
+        "name": "Pilates mattutino",
+        "date": "December 2, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "21:08",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21198063906",
+        "name": "Spaziergang am Morgen",
+        "date": "December 2, 2026",
+        "distanceKm": 1.9,
+        "stats": [
+          "1.9 km",
+          "22:47",
+          "42 m"
+        ]
+      },
       {
         "athlete": "Cosima Renner",
         "athleteId": "32997490",
@@ -124,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Cosima Renner",
-        "athleteId": "32997490",
-        "activityId": "21197952403",
-        "name": "Schwimmen am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 1.5,
-        "stats": [
-          "1.5 km",
-          "35:53",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "André Brune",
         "athleteId": "4536289",
         "activityId": "21197956155",
@@ -147,32 +173,6 @@
           "22.3 km",
           "52:02",
           "38 m"
-        ]
-      },
-      {
-        "athlete": "Justin Mwenda",
-        "athleteId": "160236798",
-        "activityId": "21197921692",
-        "name": "Morning Walk",
-        "date": "December 2, 2026",
-        "distanceKm": 5.1,
-        "stats": [
-          "5.1 km",
-          "1:04:43",
-          "86 m"
-        ]
-      },
-      {
-        "athlete": "Silvio Lazzarin",
-        "athleteId": "139275594",
-        "activityId": "21197875822",
-        "name": "Corsa mattutina",
-        "date": "December 2, 2026",
-        "distanceKm": 14,
-        "stats": [
-          "14.0 km",
-          "1:10:27",
-          "20 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313308.5
+      "totalWithEstimatesKm": 313341.2
     }
   }
 }

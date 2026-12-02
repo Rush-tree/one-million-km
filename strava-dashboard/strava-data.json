@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T23:00:59.879Z",
+  "generatedAt": "2026-12-02T23:30:51.323Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 685277,
+    "remainingKm": 685266,
     "percentComplete": 31.47,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,9 +13,9 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4957,
-    "thisWeekActivities": 471,
-    "thisWeekHours": 421,
+    "thisWeekKm": 4968.3,
+    "thisWeekActivities": 472,
+    "thisWeekHours": 422,
     "thisWeekElevationM": 32836,
     "timesAroundEarth": 7.85,
     "percentToMoon": 81.9,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25789,
+  "totalActivities": 25790,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,8 +70,8 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 314723000,
-    "totalMovingTime": 89255807,
+    "totalDistance": 314734300,
+    "totalMovingTime": 89257607,
     "totalElevation": 2303954.6
   },
   "monthStats": {
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4957000,
-    "totalMovingTime": 1516860,
-    "count": 471
+    "totalDistance": 4968300,
+    "totalMovingTime": 1518660,
+    "count": 472
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 298926,
+    "measuredDistanceKm": 298937.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21207999862",
+        "name": "30 min New Wave Ride with Christine D'Ercole",
+        "date": "December 2, 2026",
+        "distanceKm": 11.3,
+        "stats": [
+          "11.3 km",
+          "30:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
@@ -134,19 +147,6 @@
           "0 km",
           "32:12",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21206366290",
-        "name": "Zwift - Classique in London",
-        "date": "December 2, 2026",
-        "distanceKm": 6,
-        "stats": [
-          "6.0 km",
-          "11:02",
-          "25 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 314723
+      "totalWithEstimatesKm": 314734.3
     }
   }
 }

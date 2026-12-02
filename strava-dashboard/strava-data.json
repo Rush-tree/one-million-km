@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T01:00:58.855Z",
+  "generatedAt": "2026-12-02T01:30:47.363Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686934,
+    "remainingKm": 686921,
     "percentComplete": 31.31,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,9 +13,9 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3300,
-    "thisWeekActivities": 312,
-    "thisWeekHours": 285,
+    "thisWeekKm": 3313.5,
+    "thisWeekActivities": 313,
+    "thisWeekHours": 286,
     "thisWeekElevationM": 21476,
     "timesAroundEarth": 7.81,
     "percentToMoon": 81.4,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25628,
+  "totalActivities": 25629,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,8 +70,8 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313066000,
-    "totalMovingTime": 88766687,
+    "totalDistance": 313079500,
+    "totalMovingTime": 88768487,
     "totalElevation": 2292594.6
   },
   "monthStats": {
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3300000,
-    "totalMovingTime": 1027740,
-    "count": 312
+    "totalDistance": 3313500,
+    "totalMovingTime": 1029540,
+    "count": 313
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297269,
+    "measuredDistanceKm": 297282.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21196700636",
+        "name": "30 min Classic Rock Ride with Jenn Sherman",
+        "date": "December 2, 2026",
+        "distanceKm": 13.5,
+        "stats": [
+          "13.5 km",
+          "30:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -149,19 +162,6 @@
         ]
       },
       {
-        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
-        "athleteId": "47897742",
-        "activityId": "21195578250",
-        "name": "RESET NİGHT BY ÇAVRİLİLİ 🏃🏿‍♂️👣👟🥶🥵🏆🥇🎯💞🇹🇷🙋🏻‍♂️",
-        "date": "December 1, 2026",
-        "distanceKm": 21.2,
-        "stats": [
-          "21.2 km",
-          "2:20:09",
-          "156 m"
-        ]
-      },
-      {
         "athlete": "James White",
         "athleteId": "81513205",
         "activityId": "21196081243",
@@ -193,7 +193,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313066
+      "totalWithEstimatesKm": 313079.5
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T09:01:04.188Z",
+  "generatedAt": "2026-12-02T09:30:54.709Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 686502,
+    "remainingKm": 686477,
     "percentComplete": 31.35,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3731.8,
-    "thisWeekActivities": 357,
-    "thisWeekHours": 321,
-    "thisWeekElevationM": 23576,
+    "thisWeekKm": 3756.8,
+    "thisWeekActivities": 361,
+    "thisWeekHours": 323,
+    "thisWeekElevationM": 23646,
     "timesAroundEarth": 7.82,
     "percentToMoon": 81.6,
     "comparisons": [
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 23.7,
-        "text": "23.7× the German autobahn network",
+        "value": 23.8,
+        "text": "23.8× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25674,
+  "totalActivities": 25678,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 313497800,
-    "totalMovingTime": 88895207,
-    "totalElevation": 2294694.6
+    "totalDistance": 313522800,
+    "totalMovingTime": 88902827,
+    "totalElevation": 2294764.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3731800,
-    "totalMovingTime": 1156260,
-    "count": 357
+    "totalDistance": 3756800,
+    "totalMovingTime": 1163880,
+    "count": 361
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 297700.8,
+    "measuredDistanceKm": 297725.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21199268237",
+        "name": "Zwift - Pacer Group Ride with Miguel",
+        "date": "December 2, 2026",
+        "distanceKm": 2,
+        "stats": [
+          "2.0 km",
+          "4:43",
+          "35 m"
+        ]
+      },
+      {
+        "athlete": "Roland Baumann",
+        "athleteId": "87457914",
+        "activityId": "21199277793",
+        "name": "Lauf am Morgen",
+        "date": "December 2, 2026",
+        "distanceKm": 2.7,
+        "stats": [
+          "2.7 km",
+          "19:02",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Walter Donè",
         "athleteId": "31420262",
@@ -124,16 +150,16 @@
         ]
       },
       {
-        "athlete": "Cathi Caesar",
-        "athleteId": "74482280",
-        "activityId": "21199007612",
-        "name": "Spaziergang am Morgen",
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21199219072",
+        "name": "Zwift - Tempus Fugit in Watopia",
         "date": "December 2, 2026",
-        "distanceKm": 2,
+        "distanceKm": 20.1,
         "stats": [
-          "2.0 km",
-          "30:29",
-          "121 m"
+          "20.1 km",
+          "36:52",
+          "33 m"
         ]
       },
       {
@@ -147,32 +173,6 @@
           "8.0 km",
           "42:21",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21198805136",
-        "name": "Gravel",
-        "date": "December 2, 2026",
-        "distanceKm": 4.5,
-        "stats": [
-          "4.5 km",
-          "10:34",
-          "12 m"
-        ]
-      },
-      {
-        "athlete": "Bärbel Unser",
-        "athleteId": "73612084",
-        "activityId": "21198877845",
-        "name": "Lauf am Morgen",
-        "date": "December 2, 2026",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "1:14:03",
-          "102 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 313497.8
+      "totalWithEstimatesKm": 313522.8
     }
   }
 }

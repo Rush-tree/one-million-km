@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T12:30:47.432Z",
+  "generatedAt": "2026-12-03T13:00:58.747Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 684709,
+    "remainingKm": 684674,
     "percentComplete": 31.53,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 5525.3,
-    "thisWeekActivities": 531,
-    "thisWeekHours": 471,
-    "thisWeekElevationM": 37188,
+    "thisWeekKm": 5559.7,
+    "thisWeekActivities": 536,
+    "thisWeekHours": 475,
+    "thisWeekElevationM": 37289,
     "timesAroundEarth": 7.87,
     "percentToMoon": 82,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25851,
+  "totalActivities": 25856,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 315291300,
-    "totalMovingTime": 89433887,
-    "totalElevation": 2308306.6
+    "totalDistance": 315325700,
+    "totalMovingTime": 89447927,
+    "totalElevation": 2308407.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5525300,
-    "totalMovingTime": 1694940,
-    "count": 531
+    "totalDistance": 5559700,
+    "totalMovingTime": 1708980,
+    "count": 536
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 299494.3,
+    "measuredDistanceKm": 299528.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Agata Borovska",
+        "athleteId": "129470144",
+        "activityId": "21213902588",
+        "name": "Afternoon Run",
+        "date": "December 3, 2026",
+        "distanceKm": 7.5,
+        "stats": [
+          "7.5 km",
+          "46:51",
+          "12 m"
+        ]
+      },
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21213808927",
+        "name": "Afternoon Walk",
+        "date": "December 3, 2026",
+        "distanceKm": 1.9,
+        "stats": [
+          "1.9 km",
+          "37:50",
+          "4 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -121,32 +147,6 @@
           "1.6 km",
           "30:42",
           "4 m"
-        ]
-      },
-      {
-        "athlete": "Manfred H",
-        "athleteId": "85517467",
-        "activityId": "21212987015",
-        "name": "Mittagsradfahrt",
-        "date": "December 3, 2026",
-        "distanceKm": 5.2,
-        "stats": [
-          "5.2 km",
-          "24:31",
-          "52 m"
-        ]
-      },
-      {
-        "athlete": "Alfonso Contreras Calderón",
-        "athleteId": "123434994",
-        "activityId": "21213224302",
-        "name": "Natación a la hora del almuerzo",
-        "date": "December 3, 2026",
-        "distanceKm": 2,
-        "stats": [
-          "2.0 km",
-          "42:35",
-          "0 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Ulf Nuglisch",
-        "athleteId": "62746305",
-        "activityId": "21213168968",
-        "name": "Gewichtstraining zur Mittagszeit",
+        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
+        "athleteId": "12021648",
+        "activityId": "21213841286",
+        "name": "EEZzz pace 💪🏽🔗🏃🏾‍♂️‍➡️🚀🚄🦇🐍",
         "date": "December 3, 2026",
-        "distanceKm": 0,
+        "distanceKm": 7.3,
         "stats": [
-          "0 km",
-          "1:30:12",
-          "0 m"
+          "7.3 km",
+          "40:08",
+          "28 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 315291.3
+      "totalWithEstimatesKm": 315325.7
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T12:01:08.172Z",
+  "generatedAt": "2026-12-03T12:30:47.432Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 684736,
+    "remainingKm": 684709,
     "percentComplete": 31.53,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 5498,
-    "thisWeekActivities": 525,
-    "thisWeekHours": 465,
-    "thisWeekElevationM": 36865,
+    "thisWeekKm": 5525.3,
+    "thisWeekActivities": 531,
+    "thisWeekHours": 471,
+    "thisWeekElevationM": 37188,
     "timesAroundEarth": 7.87,
     "percentToMoon": 82,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25844,
+  "totalActivities": 25851,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 315264000,
-    "totalMovingTime": 89414147,
-    "totalElevation": 2307983.6
+    "totalDistance": 315291300,
+    "totalMovingTime": 89433887,
+    "totalElevation": 2308306.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5498000,
-    "totalMovingTime": 1675200,
-    "count": 525
+    "totalDistance": 5525300,
+    "totalMovingTime": 1694940,
+    "count": 531
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 299467,
+    "measuredDistanceKm": 299494.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21213520213",
+        "name": "Lunch Walk",
+        "date": "December 3, 2026",
+        "distanceKm": 1.6,
+        "stats": [
+          "1.6 km",
+          "30:42",
+          "4 m"
+        ]
+      },
       {
         "athlete": "Manfred H",
         "athleteId": "85517467",
@@ -124,28 +137,28 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21212872322",
-        "name": "30 min 2000s Ride with Emma Lovewell",
+        "athlete": "Alfonso Contreras Calderón",
+        "athleteId": "123434994",
+        "activityId": "21213224302",
+        "name": "Natación a la hora del almuerzo",
         "date": "December 3, 2026",
-        "distanceKm": 13.6,
+        "distanceKm": 2,
         "stats": [
-          "13.6 km",
-          "30:00",
+          "2.0 km",
+          "42:35",
           "0 m"
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21212544971",
-        "name": "20 min Holiday Ride with Bradley Rose",
+        "athlete": "Johannes Tangel",
+        "athleteId": "127575472",
+        "activityId": "21213436256",
+        "name": "Gesundheitszentrum Festo",
         "date": "December 3, 2026",
-        "distanceKm": 8.2,
+        "distanceKm": 10,
         "stats": [
-          "8.2 km",
-          "20:00",
+          "10.0 km",
+          "1:05:19",
           "0 m"
         ]
       },
@@ -160,19 +173,6 @@
           "0 km",
           "1:30:12",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Alex 3R",
-        "athleteId": "89054684",
-        "activityId": "21212693947",
-        "name": "Trainingslager Tag 3 // BBB Simulator 3 Loops 🏃🏻‍♀️⛰️❤️‍🔥",
-        "date": "December 3, 2026",
-        "distanceKm": 21,
-        "stats": [
-          "21.0 km",
-          "2:14:18",
-          "353 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 315264
+      "totalWithEstimatesKm": 315291.3
     }
   }
 }

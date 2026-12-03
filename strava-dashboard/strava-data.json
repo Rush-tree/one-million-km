@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T09:01:10.467Z",
+  "generatedAt": "2026-12-03T09:30:49.222Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 684957,
-    "percentComplete": 31.5,
+    "remainingKm": 684873,
+    "percentComplete": 31.51,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 5277.4,
-    "thisWeekActivities": 504,
-    "thisWeekHours": 444,
-    "thisWeekElevationM": 34254,
+    "thisWeekKm": 5361.3,
+    "thisWeekActivities": 510,
+    "thisWeekHours": 449,
+    "thisWeekElevationM": 35554,
     "timesAroundEarth": 7.86,
     "percentToMoon": 82,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 49.3,
-        "text": "49.3 return trips Berlin to New York",
+        "value": 49.4,
+        "text": "49.4 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25823,
+  "totalActivities": 25829,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 315043400,
-    "totalMovingTime": 89337167,
-    "totalElevation": 2305372.6
+    "totalDistance": 315127300,
+    "totalMovingTime": 89356007,
+    "totalElevation": 2306672.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5277400,
-    "totalMovingTime": 1598220,
-    "count": 504
+    "totalDistance": 5361300,
+    "totalMovingTime": 1617060,
+    "count": 510
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 299246.4,
+    "measuredDistanceKm": 299330.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Flávio Pecorari Júnior .'.",
+        "athleteId": "6261934",
+        "activityId": "21211593664",
+        "name": "Pedalada matinal",
+        "date": "December 3, 2026",
+        "distanceKm": 23,
+        "stats": [
+          "23.0 km",
+          "1:13:19",
+          "274 m"
+        ]
+      },
       {
         "athlete": "Susi Wong",
         "athleteId": "44756315",
@@ -161,19 +174,6 @@
           "18:28",
           "52 m"
         ]
-      },
-      {
-        "athlete": "David Frerichs",
-        "athleteId": "41924749",
-        "activityId": "21210678612",
-        "name": "Lauf am Morgen",
-        "date": "December 3, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "32:55",
-          "25 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 315043.4
+      "totalWithEstimatesKm": 315127.3
     }
   }
 }

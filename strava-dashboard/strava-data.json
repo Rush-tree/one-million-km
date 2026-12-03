@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T14:01:00.741Z",
+  "generatedAt": "2026-12-03T14:30:59.205Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 684630,
+    "remainingKm": 684571,
     "percentComplete": 31.54,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.2,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 5604.1,
-    "thisWeekActivities": 542,
-    "thisWeekHours": 479,
-    "thisWeekElevationM": 37717,
+    "thisWeekKm": 5662.9,
+    "thisWeekActivities": 546,
+    "thisWeekHours": 483,
+    "thisWeekElevationM": 38096,
     "timesAroundEarth": 7.87,
-    "percentToMoon": 82,
+    "percentToMoon": 82.1,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 82,
-        "text": "82% of the way to the Moon",
+        "value": 82.1,
+        "text": "82.1% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25862,
+  "totalActivities": 25866,
   "memberCount": 245,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 315370100,
-    "totalMovingTime": 89464907,
-    "totalElevation": 2308835.6
+    "totalDistance": 315428900,
+    "totalMovingTime": 89479307,
+    "totalElevation": 2309214.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5604100,
-    "totalMovingTime": 1725960,
-    "count": 542
+    "totalDistance": 5662900,
+    "totalMovingTime": 1740360,
+    "count": 546
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 299573.1,
+    "measuredDistanceKm": 299631.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21214572782",
+        "name": "Home",
+        "date": "December 3, 2026",
+        "distanceKm": 6.8,
+        "stats": [
+          "6.8 km",
+          "17:23",
+          "27 m"
+        ]
+      },
       {
         "athlete": "Stefan Brueckmann",
         "athleteId": "172247920",
@@ -134,19 +147,6 @@
           "7.5 km",
           "46:51",
           "12 m"
-        ]
-      },
-      {
-        "athlete": "Cristian Stănciulescu",
-        "athleteId": "67352997",
-        "activityId": "21213808927",
-        "name": "Afternoon Walk",
-        "date": "December 3, 2026",
-        "distanceKm": 1.9,
-        "stats": [
-          "1.9 km",
-          "37:50",
-          "4 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 315370.1
+      "totalWithEstimatesKm": 315428.9
     }
   }
 }

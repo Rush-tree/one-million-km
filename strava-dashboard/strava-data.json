@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T01:30:52.571Z",
+  "generatedAt": "2026-12-04T02:00:56.821Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 683842,
-    "percentComplete": 31.62,
+    "remainingKm": 683711,
+    "percentComplete": 31.63,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6392.1,
-    "thisWeekActivities": 634,
-    "thisWeekHours": 565,
-    "thisWeekElevationM": 44258,
+    "thisWeekKm": 6523.5,
+    "thisWeekActivities": 636,
+    "thisWeekHours": 571,
+    "thisWeekElevationM": 44780,
     "timesAroundEarth": 7.89,
-    "percentToMoon": 82.2,
+    "percentToMoon": 82.3,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 82.2,
-        "text": "82.2% of the way to the Moon",
+        "value": 82.3,
+        "text": "82.3% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 47.5,
-        "text": "47.5× the length of the Nile",
+        "value": 47.6,
+        "text": "47.6× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25957,
+  "totalActivities": 25958,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 316158100,
-    "totalMovingTime": 89773787,
-    "totalElevation": 2315376.6
+    "totalDistance": 316289500,
+    "totalMovingTime": 89795267,
+    "totalElevation": 2315898.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6392100,
-    "totalMovingTime": 2034840,
-    "count": 634
+    "totalDistance": 6523500,
+    "totalMovingTime": 2056320,
+    "count": 636
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,16 +105,29 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 300361.1,
+    "measuredDistanceKm": 300492.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21221372332",
+        "name": "Morning Walk",
+        "date": "December 4, 2026",
+        "distanceKm": 3,
+        "stats": [
+          "3.0 km",
+          "51:42",
+          "3 m"
+        ]
+      },
+      {
         "athlete": "Fabio Martins Queiroga",
         "athleteId": "108341050",
         "activityId": "21221197241",
-        "name": "Pedalada ao entardecer",
+        "name": "Alrededor de la finca",
         "date": "December 3, 2026",
         "distanceKm": 60.1,
         "stats": [
@@ -161,19 +174,6 @@
           "1:18:56",
           "0 m"
         ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21219598937",
-        "name": "Morning Weight Training",
-        "date": "December 3, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "10:40:13",
-          "0 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 316158.1
+      "totalWithEstimatesKm": 316289.5
     }
   }
 }

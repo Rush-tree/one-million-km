@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T16:00:57.999Z",
+  "generatedAt": "2026-12-04T16:30:47.702Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 682470,
-    "percentComplete": 31.75,
+    "remainingKm": 682219,
+    "percentComplete": 31.78,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 7763.9,
-    "thisWeekActivities": 749,
-    "thisWeekHours": 670,
-    "thisWeekElevationM": 54602,
-    "timesAroundEarth": 7.92,
-    "percentToMoon": 82.6,
+    "thisWeekKm": 8015,
+    "thisWeekActivities": 752,
+    "thisWeekHours": 682,
+    "thisWeekElevationM": 58381,
+    "timesAroundEarth": 7.93,
+    "percentToMoon": 82.7,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 82.6,
-        "text": "82.6% of the way to the Moon",
+        "value": 82.7,
+        "text": "82.7% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -40,14 +40,14 @@
       },
       {
         "key": "nile",
-        "value": 47.7,
-        "text": "47.7× the length of the Nile",
+        "value": 47.8,
+        "text": "47.8× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
         "key": "transatlantic",
-        "value": 49.7,
-        "text": "49.7 return trips Berlin to New York",
+        "value": 49.8,
+        "text": "49.8 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26072,
+  "totalActivities": 26074,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 317529900,
-    "totalMovingTime": 90152387,
-    "totalElevation": 2325720.6
+    "totalDistance": 317781000,
+    "totalMovingTime": 90195407,
+    "totalElevation": 2329499.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7763900,
-    "totalMovingTime": 2413440,
-    "count": 749
+    "totalDistance": 8015000,
+    "totalMovingTime": 2456460,
+    "count": 752
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,24 +105,11 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 301732.9,
+    "measuredDistanceKm": 301984,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
-      {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21227259776",
-        "name": "Zwift - Classique in London",
-        "date": "December 4, 2026",
-        "distanceKm": 6.6,
-        "stats": [
-          "6.6 km",
-          "11:47",
-          "26 m"
-        ]
-      },
       {
         "athlete": "Christopher Griebenouw 🇿🇦🏃🏻‍♂️👟🏌🏻⛳",
         "athleteId": "28746307",
@@ -174,6 +161,19 @@
           "1:18:11",
           "127 m"
         ]
+      },
+      {
+        "athlete": "Hans-Georg Acker ♣",
+        "athleteId": "34456629",
+        "activityId": "21227312711",
+        "name": "RR A really great loop with Niall 🇮🇹♣️🌞🍁🚴🏻‍♂️🚴🏻‍♂️",
+        "date": "December 4, 2026",
+        "distanceKm": 110.1,
+        "stats": [
+          "110.1 km",
+          "6:18:14",
+          "1,436 m"
+        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 317529.9
+      "totalWithEstimatesKm": 317781
     }
   }
 }

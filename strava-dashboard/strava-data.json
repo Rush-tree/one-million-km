@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T21:00:57.567Z",
+  "generatedAt": "2026-12-04T21:30:47.707Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 681917,
+    "remainingKm": 681902,
     "percentComplete": 31.81,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 8317.1,
-    "thisWeekActivities": 789,
-    "thisWeekHours": 717,
-    "thisWeekElevationM": 60670,
+    "thisWeekKm": 8332.4,
+    "thisWeekActivities": 790,
+    "thisWeekHours": 711,
+    "thisWeekElevationM": 60714,
     "timesAroundEarth": 7.94,
-    "percentToMoon": 82.7,
+    "percentToMoon": 82.8,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 82.7,
-        "text": "82.7% of the way to the Moon",
+        "value": 82.8,
+        "text": "82.8% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26112,
+  "totalActivities": 26113,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 318083100,
-    "totalMovingTime": 90319547,
-    "totalElevation": 2331788.6
+    "totalDistance": 318098400,
+    "totalMovingTime": 90297287,
+    "totalElevation": 2331832.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8317100,
-    "totalMovingTime": 2580600,
-    "count": 789
+    "totalDistance": 8332400,
+    "totalMovingTime": 2558340,
+    "count": 790
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 302286.1,
+    "measuredDistanceKm": 302301.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Domenic Winges",
+        "athleteId": "179823094",
+        "activityId": "21230108457",
+        "name": "Nachtlauf",
+        "date": "December 4, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "25:03",
+          "0 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -161,19 +174,6 @@
           "1:20:43",
           "0 m"
         ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21229991772",
-        "name": "Morning HIIT",
-        "date": "December 4, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "7:40:35",
-          "0 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 318083.1
+      "totalWithEstimatesKm": 318098.4
     }
   }
 }

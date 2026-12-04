@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T06:30:50.413Z",
+  "generatedAt": "2026-12-04T07:00:56.006Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 683485,
-    "percentComplete": 31.65,
+    "remainingKm": 683438,
+    "percentComplete": 31.66,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6749.5,
-    "thisWeekActivities": 657,
-    "thisWeekHours": 591,
-    "thisWeekElevationM": 45541,
+    "thisWeekKm": 6795.9,
+    "thisWeekActivities": 664,
+    "thisWeekHours": 595,
+    "thisWeekElevationM": 46021,
     "timesAroundEarth": 7.9,
-    "percentToMoon": 82.3,
+    "percentToMoon": 82.4,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 82.3,
-        "text": "82.3% of the way to the Moon",
+        "value": 82.4,
+        "text": "82.4% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 25979,
+  "totalActivities": 25987,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 316515500,
-    "totalMovingTime": 89865347,
-    "totalElevation": 2316659.6
+    "totalDistance": 316561900,
+    "totalMovingTime": 89881367,
+    "totalElevation": 2317139.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6749500,
-    "totalMovingTime": 2126400,
-    "count": 657
+    "totalDistance": 6795900,
+    "totalMovingTime": 2142420,
+    "count": 664
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 300718.5,
+    "measuredDistanceKm": 300764.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "heike moschel",
+        "athleteId": "79094374",
+        "activityId": "21222547165",
+        "name": "Lauf am Morgen",
+        "date": "December 4, 2026",
+        "distanceKm": 5.1,
+        "stats": [
+          "5.1 km",
+          "35:28",
+          "90 m"
+        ]
+      },
       {
         "athlete": "Silvio Lazzarin",
         "athleteId": "139275594",
@@ -127,7 +140,7 @@
         "athlete": "Benny Pos",
         "athleteId": "85148884",
         "activityId": "21222386390",
-        "name": "Gravel",
+        "name": "Frühstücksservice",
         "date": "December 4, 2026",
         "distanceKm": 6.3,
         "stats": [
@@ -137,42 +150,29 @@
         ]
       },
       {
-        "athlete": "André Brune",
-        "athleteId": "4536289",
-        "activityId": "21222302511",
-        "name": "🌙 Gravel-Fahrt am Morgen",
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21222519814",
+        "name": "Spaziergang am Morgen",
         "date": "December 4, 2026",
-        "distanceKm": 25.7,
+        "distanceKm": 2.8,
         "stats": [
-          "25.7 km",
-          "1:01:24",
-          "80 m"
+          "2.8 km",
+          "30:29",
+          "51 m"
         ]
       },
       {
-        "athlete": "Amit Zadka",
-        "athleteId": "25927820",
-        "activityId": "21222422251",
-        "name": "Morning Run",
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21222508700",
+        "name": "Morning Walk",
         "date": "December 4, 2026",
-        "distanceKm": 12.1,
+        "distanceKm": 4.1,
         "stats": [
-          "12.1 km",
-          "1:10:45",
-          "30 m"
-        ]
-      },
-      {
-        "athlete": "Silvio Lazzarin",
-        "athleteId": "139275594",
-        "activityId": "21222276294",
-        "name": "Corsa mattutina",
-        "date": "December 4, 2026",
-        "distanceKm": 13.5,
-        "stats": [
-          "13.5 km",
-          "1:10:38",
-          "19 m"
+          "4.1 km",
+          "2:28:33",
+          "6 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 316515.5
+      "totalWithEstimatesKm": 316561.9
     }
   }
 }

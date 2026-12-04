@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T15:01:05.927Z",
+  "generatedAt": "2026-12-04T15:30:52.571Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 682612,
-    "percentComplete": 31.74,
+    "remainingKm": 682547,
+    "percentComplete": 31.75,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 7622.2,
-    "thisWeekActivities": 735,
-    "thisWeekHours": 661,
-    "thisWeekElevationM": 53125,
+    "thisWeekKm": 7686.6,
+    "thisWeekActivities": 740,
+    "thisWeekHours": 664,
+    "thisWeekElevationM": 53856,
     "timesAroundEarth": 7.92,
     "percentToMoon": 82.6,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26058,
+  "totalActivities": 26063,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 317388200,
-    "totalMovingTime": 90119147,
-    "totalElevation": 2324243.6
+    "totalDistance": 317452600,
+    "totalMovingTime": 90127847,
+    "totalElevation": 2324974.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7622200,
-    "totalMovingTime": 2380200,
-    "count": 735
+    "totalDistance": 7686600,
+    "totalMovingTime": 2388900,
+    "count": 740
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 301591.2,
+    "measuredDistanceKm": 301655.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21227129893",
+        "name": "Zwift - Fine and Sandy in Makuri Islands",
+        "date": "December 4, 2026",
+        "distanceKm": 10.8,
+        "stats": [
+          "10.8 km",
+          "21:19",
+          "83 m"
+        ]
+      },
+      {
+        "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
+        "athleteId": "10923773",
+        "activityId": "21226933621",
+        "name": "Zwift - Pacer Group Ride with Miguel",
+        "date": "December 4, 2026",
+        "distanceKm": 10.2,
+        "stats": [
+          "10.2 km",
+          "20:33",
+          "97 m"
+        ]
+      },
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21227003837",
+        "name": "Zwift - Hilltop Hustle in Watopia",
+        "date": "December 4, 2026",
+        "distanceKm": 17,
+        "stats": [
+          "17.0 km",
+          "46:33",
+          "357 m"
+        ]
+      },
       {
         "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
         "athleteId": "10923773",
@@ -135,45 +174,6 @@
           "21:19",
           "83 m"
         ]
-      },
-      {
-        "athlete": "Irene Adkins",
-        "athleteId": "51333291",
-        "activityId": "21226542391",
-        "name": "Fahrt am Nachmittag",
-        "date": "December 4, 2026",
-        "distanceKm": 11.1,
-        "stats": [
-          "11.1 km",
-          "1:00:00",
-          "104 m"
-        ]
-      },
-      {
-        "athlete": "Cathi Caesar",
-        "athleteId": "74482280",
-        "activityId": "21226444314",
-        "name": "Crosstrainer-Einheit am Nachmittag",
-        "date": "December 4, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:08:10",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Gisbert Drumm",
-        "athleteId": "10905376",
-        "activityId": "21226499229",
-        "name": "Gravel-Fahrt zur Mittagszeit",
-        "date": "December 4, 2026",
-        "distanceKm": 60,
-        "stats": [
-          "60.0 km",
-          "2:48:35",
-          "401 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 317388.2
+      "totalWithEstimatesKm": 317452.6
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T10:30:46.916Z",
+  "generatedAt": "2026-12-04T11:00:55.541Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 683297,
+    "remainingKm": 683284,
     "percentComplete": 31.67,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,9 +13,9 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6936.7,
-    "thisWeekActivities": 687,
-    "thisWeekHours": 612,
+    "thisWeekKm": 6950.1,
+    "thisWeekActivities": 689,
+    "thisWeekHours": 615,
     "thisWeekElevationM": 47359,
     "timesAroundEarth": 7.9,
     "percentToMoon": 82.4,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26011,
+  "totalActivities": 26013,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,8 +70,8 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 316702700,
-    "totalMovingTime": 89943287,
+    "totalDistance": 316716100,
+    "totalMovingTime": 89951987,
     "totalElevation": 2318477.6
   },
   "monthStats": {
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6936700,
-    "totalMovingTime": 2204340,
-    "count": 687
+    "totalDistance": 6950100,
+    "totalMovingTime": 2213040,
+    "count": 689
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 300905.7,
+    "measuredDistanceKm": 300919.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21224239843",
+        "name": "30 min Power Zone Ride with Matt Wilpers",
+        "date": "December 4, 2026",
+        "distanceKm": 13.4,
+        "stats": [
+          "13.4 km",
+          "30:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -134,19 +147,6 @@
           "3.0 km",
           "44:45",
           "17 m"
-        ]
-      },
-      {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21224035424",
-        "name": "Traillauf am Morgen",
-        "date": "December 4, 2026",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "47:51",
-          "71 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 316702.7
+      "totalWithEstimatesKm": 316716.1
     }
   }
 }

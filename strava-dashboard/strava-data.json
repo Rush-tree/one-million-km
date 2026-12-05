@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T09:25:57.002Z",
+  "generatedAt": "2026-12-05T09:30:48.413Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 681442,
+    "remainingKm": 681382,
     "percentComplete": 31.86,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,17 +13,17 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 8791.6,
-    "thisWeekActivities": 834,
-    "thisWeekHours": 747,
-    "thisWeekElevationM": 62884,
+    "thisWeekKm": 8852.3,
+    "thisWeekActivities": 838,
+    "thisWeekHours": 750,
+    "thisWeekElevationM": 62899,
     "timesAroundEarth": 7.95,
     "percentToMoon": 82.9,
     "comparisons": [
       {
         "key": "equator",
-        "value": 7.9,
-        "text": "7.9× around the equator",
+        "value": 8,
+        "text": "8× around the equator",
         "detail": "One million kilometres is exactly 25 laps of the Earth."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26158,
+  "totalActivities": 26161,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 318557600,
-    "totalMovingTime": 90427967,
-    "totalElevation": 2334002.6
+    "totalDistance": 318618300,
+    "totalMovingTime": 90437987,
+    "totalElevation": 2334017.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8791600,
-    "totalMovingTime": 2689020,
-    "count": 834
+    "totalDistance": 8852300,
+    "totalMovingTime": 2699040,
+    "count": 838
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,24 +105,11 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 302760.6,
+    "measuredDistanceKm": 302821.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
-      {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21234351759",
-        "name": "Lauf am Morgen",
-        "date": "December 5, 2026",
-        "distanceKm": 1.2,
-        "stats": [
-          "1.2 km",
-          "8:09",
-          "2 m"
-        ]
-      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -134,6 +121,19 @@
           "0 km",
           "28:34",
           "0 m"
+        ]
+      },
+      {
+        "athlete": "Manfred H",
+        "athleteId": "85517467",
+        "activityId": "21234498548",
+        "name": "Lauf am Morgen",
+        "date": "December 5, 2026",
+        "distanceKm": 7.6,
+        "stats": [
+          "7.6 km",
+          "45:13",
+          "15 m"
         ]
       },
       {
@@ -150,29 +150,29 @@
         ]
       },
       {
-        "athlete": "Bärbel Unser",
-        "athleteId": "73612084",
-        "activityId": "21234147052",
-        "name": "Lauf am Morgen",
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21234474014",
+        "name": "Fahrt am Morgen",
         "date": "December 5, 2026",
-        "distanceKm": 8,
+        "distanceKm": 30.5,
         "stats": [
-          "8.0 km",
-          "55:38",
-          "67 m"
+          "30.5 km",
+          "1:03:09",
+          "0 m"
         ]
       },
       {
-        "athlete": "Fabrice Clausse",
-        "athleteId": "162101062",
-        "activityId": "21234109301",
-        "name": "Course à pied le matin",
+        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
+        "athleteId": "12021648",
+        "activityId": "21234494951",
+        "name": "Morning Run",
         "date": "December 5, 2026",
-        "distanceKm": 10.2,
+        "distanceKm": 5,
         "stats": [
-          "10.2 km",
-          "52:39",
-          "39 m"
+          "5.0 km",
+          "19:43",
+          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 318557.6
+      "totalWithEstimatesKm": 318618.3
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T09:00:59.471Z",
+  "generatedAt": "2026-12-05T09:25:57.002Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 681502,
-    "percentComplete": 31.85,
+    "remainingKm": 681442,
+    "percentComplete": 31.86,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 8732,
-    "thisWeekActivities": 828,
-    "thisWeekHours": 743,
-    "thisWeekElevationM": 62611,
+    "thisWeekKm": 8791.6,
+    "thisWeekActivities": 834,
+    "thisWeekHours": 747,
+    "thisWeekElevationM": 62884,
     "timesAroundEarth": 7.95,
     "percentToMoon": 82.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26151,
+  "totalActivities": 26158,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 318498000,
-    "totalMovingTime": 90413747,
-    "totalElevation": 2333729.6
+    "totalDistance": 318557600,
+    "totalMovingTime": 90427967,
+    "totalElevation": 2334002.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8732000,
-    "totalMovingTime": 2674800,
-    "count": 828
+    "totalDistance": 8791600,
+    "totalMovingTime": 2689020,
+    "count": 834
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 302701,
+    "measuredDistanceKm": 302760.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Kupfer Hardy",
-        "athleteId": "19034101",
-        "activityId": "21234058612",
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21234351759",
         "name": "Lauf am Morgen",
         "date": "December 5, 2026",
-        "distanceKm": 5,
+        "distanceKm": 1.2,
         "stats": [
-          "5.0 km",
-          "34:45",
-          "7 m"
+          "1.2 km",
+          "8:09",
+          "2 m"
+        ]
+      },
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21234403019",
+        "name": "Morning Weight Training",
+        "date": "December 5, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "28:34",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21234432601",
+        "name": "Zwift - TT: Stage 4 - Zwift TT - California Roll (B)",
+        "date": "December 5, 2026",
+        "distanceKm": 38.1,
+        "stats": [
+          "38.1 km",
+          "1:01:48",
+          "143 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "52:39",
           "39 m"
         ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21233890205",
-        "name": "Zwift - Pacer Group Ride with Dani",
-        "date": "December 5, 2026",
-        "distanceKm": 11,
-        "stats": [
-          "11.0 km",
-          "25:24",
-          "61 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21234007146",
-        "name": "Morning Ride",
-        "date": "December 5, 2026",
-        "distanceKm": 7.5,
-        "stats": [
-          "7.5 km",
-          "3:20:49",
-          "17 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 318498
+      "totalWithEstimatesKm": 318557.6
     }
   }
 }

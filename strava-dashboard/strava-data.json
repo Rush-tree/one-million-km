@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T21:30:44.658Z",
+  "generatedAt": "2026-12-05T22:00:50.128Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 678741,
+    "remainingKm": 678740,
     "percentComplete": 32.13,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,9 +13,9 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 11493.2,
-    "thisWeekActivities": 965,
-    "thisWeekHours": 914,
+    "thisWeekKm": 11493.6,
+    "thisWeekActivities": 968,
+    "thisWeekHours": 915,
     "thisWeekElevationM": 83003,
     "timesAroundEarth": 8.02,
     "percentToMoon": 83.6,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26281,
+  "totalActivities": 26285,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,8 +70,8 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 321259200,
-    "totalMovingTime": 91031087,
+    "totalDistance": 321259600,
+    "totalMovingTime": 91033607,
     "totalElevation": 2354121.6
   },
   "monthStats": {
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11493200,
-    "totalMovingTime": 3292140,
-    "count": 965
+    "totalDistance": 11493600,
+    "totalMovingTime": 3294660,
+    "count": 968
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 305462.2,
+    "measuredDistanceKm": 305462.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21242581222",
+        "name": "5 min Core Strength with Callie Gullickson",
+        "date": "December 5, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "5:37",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21242559087",
+        "name": "Day 5 .100 press ups. 100 squats",
+        "date": "December 5, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "26:34",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Georg Weinig",
         "athleteId": "166650923",
@@ -134,32 +160,6 @@
           "0 km",
           "32:45",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21241439624",
-        "name": "Evening Weight Training",
-        "date": "December 5, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:13:25",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Brad Miyasato",
-        "athleteId": "53406668",
-        "activityId": "21241768535",
-        "name": "LAFR holiday streak day 5 in Prescott Preserve",
-        "date": "December 5, 2026",
-        "distanceKm": 5.6,
-        "stats": [
-          "5.6 km",
-          "1:09:00",
-          "8 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 321259.2
+      "totalWithEstimatesKm": 321259.6
     }
   }
 }

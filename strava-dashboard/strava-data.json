@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T05:01:01.810Z",
+  "generatedAt": "2026-12-05T05:30:45.538Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 681718,
+    "remainingKm": 681717,
     "percentComplete": 31.83,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,9 +13,9 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 8516.1,
-    "thisWeekActivities": 806,
-    "thisWeekHours": 726,
+    "thisWeekKm": 8517.4,
+    "thisWeekActivities": 808,
+    "thisWeekHours": 727,
     "thisWeekElevationM": 61286,
     "timesAroundEarth": 7.94,
     "percentToMoon": 82.8,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26129,
+  "totalActivities": 26131,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,8 +70,8 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 318282100,
-    "totalMovingTime": 90353687,
+    "totalDistance": 318283400,
+    "totalMovingTime": 90354827,
     "totalElevation": 2332404.6
   },
   "monthStats": {
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8516100,
-    "totalMovingTime": 2614740,
-    "count": 806
+    "totalDistance": 8517400,
+    "totalMovingTime": 2615880,
+    "count": 808
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 302485.1,
+    "measuredDistanceKm": 302486.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21233173358",
+        "name": "Mobi und Stabi für den Start in den Tag 🧘🏻‍♂️🧘🏻‍♂️🧘🏻‍♂️ …",
+        "date": "December 5, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "15:29",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
@@ -150,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Furansuwa B.",
-        "athleteId": "94754434",
-        "activityId": "21232387267",
-        "name": "Marche le matin",
-        "date": "December 5, 2026",
-        "distanceKm": 2.8,
-        "stats": [
-          "2.8 km",
-          "1:05:39",
-          "24 m"
-        ]
-      },
-      {
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
         "activityId": "21232692939",
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 318282.1
+      "totalWithEstimatesKm": 318283.4
     }
   }
 }

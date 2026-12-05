@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T16:30:46.591Z",
+  "generatedAt": "2026-12-05T17:00:55.772Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 679280,
-    "percentComplete": 32.07,
+    "remainingKm": 679041,
+    "percentComplete": 32.1,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 10953.9,
-    "thisWeekActivities": 933,
-    "thisWeekHours": 875,
-    "thisWeekElevationM": 79249,
-    "timesAroundEarth": 8,
-    "percentToMoon": 83.4,
+    "thisWeekKm": 11193.5,
+    "thisWeekActivities": 938,
+    "thisWeekHours": 887,
+    "thisWeekElevationM": 80778,
+    "timesAroundEarth": 8.01,
+    "percentToMoon": 83.5,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 83.4,
-        "text": "83.4% of the way to the Moon",
+        "value": 83.5,
+        "text": "83.5% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -40,14 +40,14 @@
       },
       {
         "key": "nile",
-        "value": 48.2,
-        "text": "48.2× the length of the Nile",
+        "value": 48.3,
+        "text": "48.3× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
         "key": "transatlantic",
-        "value": 50.2,
-        "text": "50.2 return trips Berlin to New York",
+        "value": 50.3,
+        "text": "50.3 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26250,
+  "totalActivities": 26254,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 320719900,
-    "totalMovingTime": 90890207,
-    "totalElevation": 2350367.6
+    "totalDistance": 320959500,
+    "totalMovingTime": 90930647,
+    "totalElevation": 2351896.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10953900,
-    "totalMovingTime": 3151260,
-    "count": 933
+    "totalDistance": 11193500,
+    "totalMovingTime": 3191700,
+    "count": 938
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,35 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 304922.9,
+    "measuredDistanceKm": 305162.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21239567227",
-        "name": "Spaziergang am Nachmittag",
+        "athlete": "Manuel Zamora",
+        "athleteId": "27178448",
+        "activityId": "21240039593",
+        "name": "Caminata por la mañana",
         "date": "December 5, 2026",
-        "distanceKm": 1.4,
+        "distanceKm": 1.1,
         "stats": [
-          "1.4 km",
-          "20:04",
-          "13 m"
+          "1.1 km",
+          "15:43",
+          "28 m"
+        ]
+      },
+      {
+        "athlete": "Julian Klaas",
+        "athleteId": "157058434",
+        "activityId": "21240025056",
+        "name": "Lower A (Strength)",
+        "date": "December 5, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "57:24",
+          "0 m"
         ]
       },
       {
@@ -161,19 +174,6 @@
           "6:42:59",
           "402 m"
         ]
-      },
-      {
-        "athlete": "Herbert Tüns",
-        "athleteId": "42803858",
-        "activityId": "21239621001",
-        "name": "Gravel-Fahrt am Morgen",
-        "date": "December 5, 2026",
-        "distanceKm": 47,
-        "stats": [
-          "47.0 km",
-          "6:56:43",
-          "271 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 320719.9
+      "totalWithEstimatesKm": 320959.5
     }
   }
 }

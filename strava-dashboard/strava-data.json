@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T11:00:57.707Z",
+  "generatedAt": "2026-12-05T11:30:46.783Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 681091,
-    "percentComplete": 31.89,
+    "remainingKm": 681033,
+    "percentComplete": 31.9,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 9143,
-    "thisWeekActivities": 861,
-    "thisWeekHours": 770,
-    "thisWeekElevationM": 64912,
+    "thisWeekKm": 9200.6,
+    "thisWeekActivities": 863,
+    "thisWeekHours": 773,
+    "thisWeekElevationM": 65028,
     "timesAroundEarth": 7.96,
     "percentToMoon": 83,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 49.9,
-        "text": "49.9 return trips Berlin to New York",
+        "value": 50,
+        "text": "50 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26184,
+  "totalActivities": 26186,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 318909000,
-    "totalMovingTime": 90511967,
-    "totalElevation": 2336030.6
+    "totalDistance": 318966600,
+    "totalMovingTime": 90520067,
+    "totalElevation": 2336146.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9143000,
-    "totalMovingTime": 2773020,
-    "count": 861
+    "totalDistance": 9200600,
+    "totalMovingTime": 2781120,
+    "count": 863
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 303112,
+    "measuredDistanceKm": 303169.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,6 +124,32 @@
         ]
       },
       {
+        "athlete": "Jürgen Bootsmann",
+        "athleteId": "30645305",
+        "activityId": "21235971883",
+        "name": "Fahrt am Morgen",
+        "date": "December 5, 2026",
+        "distanceKm": 22,
+        "stats": [
+          "22.0 km",
+          "1:08:06",
+          "62 m"
+        ]
+      },
+      {
+        "athlete": "Ricardo Ferre",
+        "athleteId": "45223374",
+        "activityId": "21235755496",
+        "name": "Zwift - Openers",
+        "date": "December 5, 2026",
+        "distanceKm": 35.5,
+        "stats": [
+          "35.5 km",
+          "1:10:10",
+          "54 m"
+        ]
+      },
+      {
         "athlete": "Ulf Nuglisch",
         "athleteId": "62746305",
         "activityId": "21235435983",
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Jenny Heitschötter",
-        "athleteId": "769523801",
-        "activityId": "21235465687",
-        "name": "Circle Run Club⭕️",
-        "date": "December 5, 2026",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "1:00:09",
-          "37 m"
-        ]
-      },
-      {
         "athlete": "Rashed Hasan",
         "athleteId": "1762057357",
         "activityId": "21235184032",
@@ -160,19 +173,6 @@
           "9.1 km",
           "1:05:03",
           "50 m"
-        ]
-      },
-      {
-        "athlete": "Gemütlicher Radler (Loud Hub Safes Lives)",
-        "athleteId": "129712916",
-        "activityId": "21235163159",
-        "name": "Fahrt am Morgen",
-        "date": "December 5, 2026",
-        "distanceKm": 71.1,
-        "stats": [
-          "71.1 km",
-          "2:35:27",
-          "439 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 318909
+      "totalWithEstimatesKm": 318966.6
     }
   }
 }

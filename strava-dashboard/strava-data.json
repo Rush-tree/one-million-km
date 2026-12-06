@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T11:00:57.387Z",
+  "generatedAt": "2026-12-06T11:30:50.848Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 677819,
+    "remainingKm": 677850,
     "percentComplete": 32.22,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 12414.9,
-    "thisWeekActivities": 1024,
-    "thisWeekHours": 972,
-    "thisWeekElevationM": 88761,
+    "thisWeekKm": 12384.3,
+    "thisWeekActivities": 1030,
+    "thisWeekHours": 975,
+    "thisWeekElevationM": 89017,
     "timesAroundEarth": 8.04,
     "percentToMoon": 83.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26339,
+  "totalActivities": 26346,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 322180900,
-    "totalMovingTime": 91236587,
-    "totalElevation": 2359879.6
+    "totalDistance": 322150300,
+    "totalMovingTime": 91247567,
+    "totalElevation": 2360135.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 12414900,
-    "totalMovingTime": 3497640,
-    "count": 1024
+    "totalDistance": 12384300,
+    "totalMovingTime": 3508620,
+    "count": 1030
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 306383.9,
+    "measuredDistanceKm": 306353.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21248368451",
+        "name": "Lunch Workout",
+        "date": "December 6, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "22:47",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "René Sauer",
+        "athleteId": "190842154",
+        "activityId": "21248145284",
+        "name": "Mittagspaziergang",
+        "date": "December 6, 2026",
+        "distanceKm": 1.6,
+        "stats": [
+          "1.6 km",
+          "32:49",
+          "42 m"
+        ]
+      },
       {
         "athlete": "Susanne Liepert",
         "athleteId": "28515644",
@@ -124,29 +150,16 @@
         ]
       },
       {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21247490237",
-        "name": "Zwift - Grand Central Circuit in New York",
+        "athlete": "Jürgen Föll",
+        "athleteId": "41355823",
+        "activityId": "21247975508",
+        "name": "Training Dreikönigslauf",
         "date": "December 6, 2026",
-        "distanceKm": 7.2,
+        "distanceKm": 9.9,
         "stats": [
-          "7.2 km",
-          "17:39",
-          "146 m"
-        ]
-      },
-      {
-        "athlete": "Fabrice Clausse",
-        "athleteId": "162101062",
-        "activityId": "21247522277",
-        "name": "Marche le midi",
-        "date": "December 6, 2026",
-        "distanceKm": 2,
-        "stats": [
-          "2.0 km",
-          "27:03",
-          "14 m"
+          "9.9 km",
+          "56:30",
+          "79 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "32.1 km",
           "1:01:10",
           "283 m"
-        ]
-      },
-      {
-        "athlete": "Paweł Siergiej",
-        "athleteId": "147932574",
-        "activityId": "21247727709",
-        "name": "Poranne bieganie",
-        "date": "December 6, 2026",
-        "distanceKm": 16.6,
-        "stats": [
-          "16.6 km",
-          "1:39:19",
-          "93 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 322180.9
+      "totalWithEstimatesKm": 322150.3
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T20:30:50.916Z",
+  "generatedAt": "2026-12-06T21:00:56.045Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 676288,
-    "percentComplete": 32.37,
+    "remainingKm": 676247,
+    "percentComplete": 32.38,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 13946.1,
-    "thisWeekActivities": 1149,
-    "thisWeekHours": 1110,
-    "thisWeekElevationM": 102908,
+    "thisWeekKm": 13987,
+    "thisWeekActivities": 1152,
+    "thisWeekHours": 1112,
+    "thisWeekElevationM": 102942,
     "timesAroundEarth": 8.08,
     "percentToMoon": 84.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26464,
+  "totalActivities": 26467,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 323712100,
-    "totalMovingTime": 91734227,
-    "totalElevation": 2374026.6
+    "totalDistance": 323753000,
+    "totalMovingTime": 91743227,
+    "totalElevation": 2374060.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 13946100,
-    "totalMovingTime": 3995280,
-    "count": 1149
+    "totalDistance": 13987000,
+    "totalMovingTime": 4004280,
+    "count": 1152
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 307915.1,
+    "measuredDistanceKm": 307956,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21254506462",
+        "name": "Night Walk",
+        "date": "December 6, 2026",
+        "distanceKm": 0.8,
+        "stats": [
+          "0.8 km",
+          "26:36",
+          "34 m"
+        ]
+      },
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21254494309",
+        "name": "🏋️‍♀️ Entraînement aux poids by🌛✨",
+        "date": "December 6, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "33:38",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Laurent ROBERT",
         "athleteId": "139535489",
@@ -124,42 +150,16 @@
         ]
       },
       {
-        "athlete": "Georg Weinig",
-        "athleteId": "166650923",
-        "activityId": "21253672157",
-        "name": "Laufkallender Tag 6",
+        "athlete": "Sascha Gebel",
+        "athleteId": "19964716",
+        "activityId": "21254564379",
+        "name": "Abendradfahrt",
         "date": "December 6, 2026",
-        "distanceKm": 6,
+        "distanceKm": 40,
         "stats": [
-          "6.0 km",
-          "29:17",
-          "36 m"
-        ]
-      },
-      {
-        "athlete": "Brad Miyasato",
-        "athleteId": "53406668",
-        "activityId": "21253814031",
-        "name": "LAFR holiday streak day 6 in Prescott Preserve",
-        "date": "December 6, 2026",
-        "distanceKm": 4,
-        "stats": [
-          "4.0 km",
-          "49:42",
-          "4 m"
-        ]
-      },
-      {
-        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-        "athleteId": "12021648",
-        "activityId": "21253721385",
-        "name": "Evening Walk 🐶🏃🏾‍♂️‍➡️🔗💚❤️",
-        "date": "December 6, 2026",
-        "distanceKm": 3.5,
-        "stats": [
-          "3.5 km",
-          "45:46",
-          "74 m"
+          "40.0 km",
+          "1:37:08",
+          "0 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 323712.1
+      "totalWithEstimatesKm": 323753
     }
   }
 }

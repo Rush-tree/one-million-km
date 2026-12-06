@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T17:00:59.104Z",
+  "generatedAt": "2026-12-06T17:20:08.324Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 676720,
-    "percentComplete": 32.33,
+    "remainingKm": 676583,
+    "percentComplete": 32.34,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 13513.6,
-    "thisWeekActivities": 1124,
-    "thisWeekHours": 1079,
-    "thisWeekElevationM": 100091,
+    "thisWeekKm": 13650.7,
+    "thisWeekActivities": 1131,
+    "thisWeekHours": 1090,
+    "thisWeekElevationM": 101322,
     "timesAroundEarth": 8.07,
     "percentToMoon": 84.1,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 50.6,
-        "text": "50.6 return trips Berlin to New York",
+        "value": 50.7,
+        "text": "50.7 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26440,
+  "totalActivities": 26447,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 323279600,
-    "totalMovingTime": 91625027,
-    "totalElevation": 2371209.6
+    "totalDistance": 323416700,
+    "totalMovingTime": 91663367,
+    "totalElevation": 2372440.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 13513600,
-    "totalMovingTime": 3886080,
-    "count": 1124
+    "totalDistance": 13650700,
+    "totalMovingTime": 3924420,
+    "count": 1131
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 307482.6,
+    "measuredDistanceKm": 307619.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Travis Woulfe",
+        "athleteId": "24823170",
+        "activityId": "21252708152",
+        "name": "Morning Run",
+        "date": "December 6, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "37:51",
+          "76 m"
+        ]
+      },
       {
         "athlete": "Jasper Mermans",
         "athleteId": "25786886",
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Christopher Griebenouw 🇿🇦🏃🏻‍♂️👟🏌🏻⛳",
-        "athleteId": "28746307",
-        "activityId": "21252213696",
-        "name": "Afternoon Run",
+        "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
+        "athleteId": "78581066",
+        "activityId": "21252795609",
+        "name": "Weit weg wandern vom Weihnachtsmarkt(ge)wimmel",
         "date": "December 6, 2026",
-        "distanceKm": 4.2,
+        "distanceKm": 22.6,
         "stats": [
-          "4.2 km",
-          "33:22",
-          "87 m"
-        ]
-      },
-      {
-        "athlete": "Walter Donè",
-        "athleteId": "31420262",
-        "activityId": "21252185142",
-        "name": "Camminata pomeridiana",
-        "date": "December 6, 2026",
-        "distanceKm": 2.1,
-        "stats": [
-          "2.1 km",
-          "42:51",
-          "0 m"
+          "22.6 km",
+          "4:36:45",
+          "419 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 323279.6
+      "totalWithEstimatesKm": 323416.7
     }
   }
 }

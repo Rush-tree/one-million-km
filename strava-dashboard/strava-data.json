@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T10:01:02.575Z",
+  "generatedAt": "2026-12-06T10:30:49.506Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 678026,
+    "remainingKm": 677950,
     "percentComplete": 32.2,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 12207.6,
-    "thisWeekActivities": 1006,
-    "thisWeekHours": 958,
-    "thisWeekElevationM": 87136,
-    "timesAroundEarth": 8.03,
+    "thisWeekKm": 12283.6,
+    "thisWeekActivities": 1011,
+    "thisWeekHours": 963,
+    "thisWeekElevationM": 87373,
+    "timesAroundEarth": 8.04,
     "percentToMoon": 83.8,
     "comparisons": [
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26321,
+  "totalActivities": 26326,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 321973600,
-    "totalMovingTime": 91189367,
-    "totalElevation": 2358254.6
+    "totalDistance": 322049600,
+    "totalMovingTime": 91205447,
+    "totalElevation": 2358491.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 12207600,
-    "totalMovingTime": 3450420,
-    "count": 1006
+    "totalDistance": 12283600,
+    "totalMovingTime": 3466500,
+    "count": 1011
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,16 +105,29 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 306176.6,
+    "measuredDistanceKm": 306252.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
+        "athlete": "Phil Duffy",
+        "athleteId": "17634808",
+        "activityId": "21247229051",
+        "name": "Morning Ride",
+        "date": "December 6, 2026",
+        "distanceKm": 40.7,
+        "stats": [
+          "40.7 km",
+          "1:02:59",
+          "75 m"
+        ]
+      },
+      {
         "athlete": "Domenic Winges",
         "athleteId": "179823094",
         "activityId": "21246727191",
-        "name": "Lauf am Morgen",
+        "name": "10km Nikolauslauf",
         "date": "December 6, 2026",
         "distanceKm": 10.1,
         "stats": [
@@ -137,42 +150,29 @@
         ]
       },
       {
-        "athlete": "Rashed Hasan",
-        "athleteId": "1762057357",
-        "activityId": "21246601005",
-        "name": "Morning Run 🥶",
+        "athlete": "René Rosenberger",
+        "athleteId": "757098365",
+        "activityId": "21247308880",
+        "name": "Lauf am Morgen",
         "date": "December 6, 2026",
-        "distanceKm": 10.3,
+        "distanceKm": 12,
         "stats": [
-          "10.3 km",
-          "1:17:39",
-          "57 m"
+          "12.0 km",
+          "1:16:10",
+          "37 m"
         ]
       },
       {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21246629262",
-        "name": "Longrun Sunday - Grundlage",
+        "athlete": "Jasper Mermans",
+        "athleteId": "25786886",
+        "activityId": "21246992439",
+        "name": "W",
         "date": "December 6, 2026",
-        "distanceKm": 15.5,
+        "distanceKm": 4.7,
         "stats": [
-          "15.5 km",
-          "1:25:21",
-          "137 m"
-        ]
-      },
-      {
-        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
-        "athleteId": "72351185",
-        "activityId": "21246478298",
-        "name": "Afternoon Walk",
-        "date": "December 6, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0.0 km",
-          "3:12",
-          "7 m"
+          "4.7 km",
+          "1:18:31",
+          "18 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 321973.6
+      "totalWithEstimatesKm": 322049.6
     }
   }
 }

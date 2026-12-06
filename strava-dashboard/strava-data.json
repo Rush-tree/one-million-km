@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T16:30:51.721Z",
+  "generatedAt": "2026-12-06T17:00:59.104Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 676750,
+    "remainingKm": 676720,
     "percentComplete": 32.33,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 13484,
-    "thisWeekActivities": 1118,
-    "thisWeekHours": 1074,
-    "thisWeekElevationM": 99706,
+    "thisWeekKm": 13513.6,
+    "thisWeekActivities": 1124,
+    "thisWeekHours": 1079,
+    "thisWeekElevationM": 100091,
     "timesAroundEarth": 8.07,
     "percentToMoon": 84.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26434,
+  "totalActivities": 26440,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 323250000,
-    "totalMovingTime": 91606667,
-    "totalElevation": 2370824.6
+    "totalDistance": 323279600,
+    "totalMovingTime": 91625027,
+    "totalElevation": 2371209.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 13484000,
-    "totalMovingTime": 3867720,
-    "count": 1118
+    "totalDistance": 13513600,
+    "totalMovingTime": 3886080,
+    "count": 1124
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 307453,
+    "measuredDistanceKm": 307482.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Ricardo Ferre",
-        "athleteId": "45223374",
-        "activityId": "21251973862",
-        "name": "Zwift - Seafoam Circuit in Watopia",
+        "athlete": "Jasper Mermans",
+        "athleteId": "25786886",
+        "activityId": "21252606900",
+        "name": "Weekske afsluiten",
         "date": "December 6, 2026",
-        "distanceKm": 5.4,
+        "distanceKm": 2.5,
         "stats": [
-          "5.4 km",
-          "11:06",
-          "21 m"
+          "2.5 km",
+          "32:48",
+          "2 m"
+        ]
+      },
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21252486657",
+        "name": "Afternoon Walk",
+        "date": "December 6, 2026",
+        "distanceKm": 1.9,
+        "stats": [
+          "1.9 km",
+          "34:21",
+          "16 m"
+        ]
+      },
+      {
+        "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
+        "athleteId": "10923773",
+        "activityId": "21252450527",
+        "name": "Zwift - Hilltop Hustle in Watopia",
+        "date": "December 6, 2026",
+        "distanceKm": 16.1,
+        "stats": [
+          "16.1 km",
+          "45:22",
+          "349 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "42:51",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
-        "athleteId": "10923773",
-        "activityId": "21251867781",
-        "name": "Zwift - The Epiloch in Scotland",
-        "date": "December 6, 2026",
-        "distanceKm": 10.6,
-        "stats": [
-          "10.6 km",
-          "18:35",
-          "88 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21252147479",
-        "name": "Nelson 🦮 On Duty 🐾🍂🍁",
-        "date": "December 6, 2026",
-        "distanceKm": 3.7,
-        "stats": [
-          "3.7 km",
-          "47:29",
-          "32 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 323250
+      "totalWithEstimatesKm": 323279.6
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:00:56.302Z",
+  "generatedAt": "2026-12-06T22:30:52.364Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 13965.6,
-    "thisWeekActivities": 1154,
+    "thisWeekKm": 13965.9,
+    "thisWeekActivities": 1155,
     "thisWeekHours": 1113,
-    "thisWeekElevationM": 102951,
+    "thisWeekElevationM": 102959,
     "timesAroundEarth": 8.08,
     "percentToMoon": 84.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26470,
+  "totalActivities": 26471,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 323731600,
-    "totalMovingTime": 91746587,
-    "totalElevation": 2374069.6
+    "totalDistance": 323731900,
+    "totalMovingTime": 91746827,
+    "totalElevation": 2374077.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 13965600,
-    "totalMovingTime": 4007640,
-    "count": 1154
+    "totalDistance": 13965900,
+    "totalMovingTime": 4007880,
+    "count": 1155
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 307934.6,
+    "measuredDistanceKm": 307934.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Flávio Pecorari Júnior .'.",
+        "athleteId": "6261934",
+        "activityId": "21255208212",
+        "name": "Caminhada ao entardecer",
+        "date": "December 6, 2026",
+        "distanceKm": 0.2,
+        "stats": [
+          "0.2 km",
+          "10:58",
+          "8 m"
+        ]
+      },
       {
         "athlete": "Laurent ROBERT",
         "athleteId": "139535489",
@@ -121,19 +134,6 @@
           "5.2 km",
           "14:33",
           "5 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21254494309",
-        "name": "🏋️‍♀️ Entraînement aux poids by🌛✨",
-        "date": "December 6, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "33:38",
-          "0 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 323731.6
+      "totalWithEstimatesKm": 323731.9
     }
   }
 }

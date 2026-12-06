@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T16:00:56.727Z",
+  "generatedAt": "2026-12-06T16:30:51.721Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 676768,
-    "percentComplete": 32.32,
+    "remainingKm": 676750,
+    "percentComplete": 32.33,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 13466.4,
-    "thisWeekActivities": 1114,
-    "thisWeekHours": 1071,
-    "thisWeekElevationM": 99527,
+    "thisWeekKm": 13484,
+    "thisWeekActivities": 1118,
+    "thisWeekHours": 1074,
+    "thisWeekElevationM": 99706,
     "timesAroundEarth": 8.07,
     "percentToMoon": 84.1,
     "comparisons": [
@@ -34,8 +34,8 @@
       },
       {
         "key": "greatwall",
-        "value": 15.2,
-        "text": "15.2× the Great Wall of China",
+        "value": 15.3,
+        "text": "15.3× the Great Wall of China",
         "detail": "21,196 km end to end."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26430,
+  "totalActivities": 26434,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 323232400,
-    "totalMovingTime": 91593707,
-    "totalElevation": 2370645.6
+    "totalDistance": 323250000,
+    "totalMovingTime": 91606667,
+    "totalElevation": 2370824.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 13466400,
-    "totalMovingTime": 3854760,
-    "count": 1114
+    "totalDistance": 13484000,
+    "totalMovingTime": 3867720,
+    "count": 1118
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 307435.4,
+    "measuredDistanceKm": 307453,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,16 +124,29 @@
         ]
       },
       {
-        "athlete": "Ricardo Ferre",
-        "athleteId": "45223374",
-        "activityId": "21251820428",
-        "name": "Zwift - Caldera Coaster in Watopia",
+        "athlete": "Christopher Griebenouw 🇿🇦🏃🏻‍♂️👟🏌🏻⛳",
+        "athleteId": "28746307",
+        "activityId": "21252213696",
+        "name": "Afternoon Run",
         "date": "December 6, 2026",
         "distanceKm": 4.2,
         "stats": [
           "4.2 km",
-          "8:40",
-          "13 m"
+          "33:22",
+          "87 m"
+        ]
+      },
+      {
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21252185142",
+        "name": "Camminata pomeridiana",
+        "date": "December 6, 2026",
+        "distanceKm": 2.1,
+        "stats": [
+          "2.1 km",
+          "42:51",
+          "0 m"
         ]
       },
       {
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Ricardo Ferre",
-        "athleteId": "45223374",
-        "activityId": "21251692857",
-        "name": "Zwift - The Epiloch in Scotland",
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21252147479",
+        "name": "Nelson 🦮 On Duty 🐾🍂🍁",
         "date": "December 6, 2026",
-        "distanceKm": 9.6,
+        "distanceKm": 3.7,
         "stats": [
-          "9.6 km",
-          "18:27",
-          "77 m"
-        ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21251680560",
-        "name": "Spaziergang am Nachmittag",
-        "date": "December 6, 2026",
-        "distanceKm": 3,
-        "stats": [
-          "3.0 km",
-          "1:12:32",
-          "9 m"
+          "3.7 km",
+          "47:29",
+          "32 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 323232.4
+      "totalWithEstimatesKm": 323250
     }
   }
 }

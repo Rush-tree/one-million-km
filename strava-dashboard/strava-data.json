@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T21:30:46.418Z",
+  "generatedAt": "2026-12-06T22:00:56.302Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 676239,
-    "percentComplete": 32.38,
+    "remainingKm": 676268,
+    "percentComplete": 32.37,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
     "avgDayKm": 2141.4,
@@ -13,7 +13,7 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 13994.6,
+    "thisWeekKm": 13965.6,
     "thisWeekActivities": 1154,
     "thisWeekHours": 1113,
     "thisWeekElevationM": 102951,
@@ -70,8 +70,8 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 323760600,
-    "totalMovingTime": 91746947,
+    "totalDistance": 323731600,
+    "totalMovingTime": 91746587,
     "totalElevation": 2374069.6
   },
   "monthStats": {
@@ -80,8 +80,8 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 13994600,
-    "totalMovingTime": 4008000,
+    "totalDistance": 13965600,
+    "totalMovingTime": 4007640,
     "count": 1154
   },
   "lastWeekStats": {
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 307963.6,
+    "measuredDistanceKm": 307934.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,19 +121,6 @@
           "5.2 km",
           "14:33",
           "5 m"
-        ]
-      },
-      {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21254506462",
-        "name": "Night Walk",
-        "date": "December 6, 2026",
-        "distanceKm": 0.8,
-        "stats": [
-          "0.8 km",
-          "26:36",
-          "34 m"
         ]
       },
       {
@@ -174,6 +161,19 @@
           "1:37:08",
           "0 m"
         ]
+      },
+      {
+        "athlete": "Ulf Nuglisch",
+        "athleteId": "62746305",
+        "activityId": "21254946407",
+        "name": "Kleine City Runde",
+        "date": "December 6, 2026",
+        "distanceKm": 3.5,
+        "stats": [
+          "3.5 km",
+          "10:04:04",
+          "54 m"
+        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 323760.6
+      "totalWithEstimatesKm": 323731.6
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T07:30:47.738Z",
+  "generatedAt": "2026-12-06T07:56:06.287Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 678347,
+    "remainingKm": 678331,
     "percentComplete": 32.17,
     "paceBasisWeeks": 11,
     "avgWeekKm": 14989.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.4,
     "activitiesPerWeek": 1170,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 11886.9,
-    "thisWeekActivities": 984,
+    "thisWeekKm": 11902.6,
+    "thisWeekActivities": 986,
     "thisWeekHours": 942,
-    "thisWeekElevationM": 85647,
+    "thisWeekElevationM": 85865,
     "timesAroundEarth": 8.03,
     "percentToMoon": 83.7,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26299,
+  "totalActivities": 26301,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 321652900,
-    "totalMovingTime": 91128767,
-    "totalElevation": 2356765.6
+    "totalDistance": 321668600,
+    "totalMovingTime": 91130867,
+    "totalElevation": 2356983.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11886900,
-    "totalMovingTime": 3389820,
-    "count": 984
+    "totalDistance": 11902600,
+    "totalMovingTime": 3391920,
+    "count": 986
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 305855.9,
+    "measuredDistanceKm": 305871.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21245725436",
+        "name": "Zwift - Grand Central Circuit in New York",
+        "date": "December 6, 2026",
+        "distanceKm": 7.2,
+        "stats": [
+          "7.2 km",
+          "19:03",
+          "147 m"
+        ]
+      },
       {
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
@@ -161,19 +174,6 @@
           "4:09:46",
           "24 m"
         ]
-      },
-      {
-        "athlete": "Shivansh | SunChazers",
-        "athleteId": "28881978",
-        "activityId": "21245126827",
-        "name": "I was addicted to the hokey pokey but then I turned myself around",
-        "date": "December 6, 2026",
-        "distanceKm": 51.2,
-        "stats": [
-          "51.2 km",
-          "2:14:35",
-          "128 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 321652.9
+      "totalWithEstimatesKm": 321668.6
     }
   }
 }

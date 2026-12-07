@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T10:00:56.211Z",
+  "generatedAt": "2026-12-07T10:30:47.478Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 675951,
-    "percentComplete": 32.4,
+    "remainingKm": 675938,
+    "percentComplete": 32.41,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 317.6,
-    "thisWeekActivities": 29,
-    "thisWeekHours": 26,
-    "thisWeekElevationM": 1706,
+    "thisWeekKm": 330.6,
+    "thisWeekActivities": 35,
+    "thisWeekHours": 31,
+    "thisWeekElevationM": 1798,
     "timesAroundEarth": 8.09,
     "percentToMoon": 84.3,
     "comparisons": [
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 24.5,
-        "text": "24.5× the German autobahn network",
+        "value": 24.6,
+        "text": "24.6× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26500,
+  "totalActivities": 26507,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 324049500,
-    "totalMovingTime": 91841987,
-    "totalElevation": 2375783.6
+    "totalDistance": 324062500,
+    "totalMovingTime": 91859027,
+    "totalElevation": 2375875.6
   },
   "monthStats": {
-    "totalDistance": 317600,
-    "totalMovingTime": 95160,
+    "totalDistance": 330600,
+    "totalMovingTime": 112200,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 317600,
-    "totalMovingTime": 95160,
-    "count": 29
+    "totalDistance": 330600,
+    "totalMovingTime": 112200,
+    "count": 35
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 308252.5,
+    "measuredDistanceKm": 308265.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21258597874",
+        "name": "Corrida matinal",
+        "date": "December 7, 2026",
+        "distanceKm": 8,
+        "stats": [
+          "8.0 km",
+          "46:44",
+          "34 m"
+        ]
+      },
+      {
+        "athlete": "Nathalie Reichard",
+        "athleteId": "129991187",
+        "activityId": "21258148131",
+        "name": "Das quält meinen inneren Monk…😆",
+        "date": "December 7, 2026",
+        "distanceKm": 4.9,
+        "stats": [
+          "4.9 km",
+          "31:46",
+          "58 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -124,16 +150,16 @@
         ]
       },
       {
-        "athlete": "Tim Siber",
-        "athleteId": "91630363",
-        "activityId": "21257696731",
-        "name": "Morning Ride",
+        "athlete": "Nathalie Reichard",
+        "athleteId": "129991187",
+        "activityId": "21257851361",
+        "name": "Während ich mich quäle…",
         "date": "December 7, 2026",
-        "distanceKm": 11.2,
+        "distanceKm": 0,
         "stats": [
-          "11.2 km",
-          "47:37",
-          "76 m"
+          "0 km",
+          "36:07",
+          "0 m"
         ]
       },
       {
@@ -147,32 +173,6 @@
           "2.0 km",
           "1:55:32",
           "4 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21257472755",
-        "name": "Mobi und Stabi für den Start in den Tag 🧘🏻‍♂️🧘🏻‍♂️🧘🏻‍♂️ …",
-        "date": "December 7, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "18:50",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Bärbel Unser",
-        "athleteId": "73612084",
-        "activityId": "21257416656",
-        "name": "Spaziergang am Morgen",
-        "date": "December 7, 2026",
-        "distanceKm": 0.9,
-        "stats": [
-          "0.9 km",
-          "10:42",
-          "11 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 324049.5
+      "totalWithEstimatesKm": 324062.5
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T11:01:00.794Z",
+  "generatedAt": "2026-12-07T11:30:46.486Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 675917,
+    "remainingKm": 675885,
     "percentComplete": 32.41,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 350.7,
-    "thisWeekActivities": 38,
-    "thisWeekHours": 33,
-    "thisWeekElevationM": 1849,
+    "thisWeekKm": 383.3,
+    "thisWeekActivities": 44,
+    "thisWeekHours": 39,
+    "thisWeekElevationM": 2453,
     "timesAroundEarth": 8.09,
     "percentToMoon": 84.3,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26510,
+  "totalActivities": 26516,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 324082600,
-    "totalMovingTime": 91866767,
-    "totalElevation": 2375926.6
+    "totalDistance": 324115200,
+    "totalMovingTime": 91885787,
+    "totalElevation": 2376530.6
   },
   "monthStats": {
-    "totalDistance": 350700,
-    "totalMovingTime": 119940,
+    "totalDistance": 383300,
+    "totalMovingTime": 138960,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 350700,
-    "totalMovingTime": 119940,
-    "count": 38
+    "totalDistance": 383300,
+    "totalMovingTime": 138960,
+    "count": 44
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 308285.6,
+    "measuredDistanceKm": 308318.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -114,13 +114,39 @@
         "athlete": "Alex 3R",
         "athleteId": "89054684",
         "activityId": "21259031245",
-        "name": "Mittagslauf",
+        "name": "Kurz, knackig, kalt",
         "date": "December 7, 2026",
         "distanceKm": 10,
         "stats": [
           "10.0 km",
           "39:29",
           "29 m"
+        ]
+      },
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21259209704",
+        "name": "Lunch Walk",
+        "date": "December 7, 2026",
+        "distanceKm": 3,
+        "stats": [
+          "3.0 km",
+          "1:06:04",
+          "48 m"
+        ]
+      },
+      {
+        "athlete": "Jürgen Föll",
+        "athleteId": "41355823",
+        "activityId": "21259141763",
+        "name": "E-Bike-Fahrt zur Mittagszeit",
+        "date": "December 7, 2026",
+        "distanceKm": 19,
+        "stats": [
+          "19.0 km",
+          "1:08:31",
+          "456 m"
         ]
       },
       {
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Nathalie Reichard",
-        "athleteId": "129991187",
-        "activityId": "21258148131",
-        "name": "Das quält meinen inneren Monk…😆",
+        "athlete": "Hanna Greß",
+        "athleteId": "75797079",
+        "activityId": "21259127624",
+        "name": "Spaziergang am Morgen",
         "date": "December 7, 2026",
-        "distanceKm": 4.9,
+        "distanceKm": 5.4,
         "stats": [
-          "4.9 km",
-          "31:46",
-          "58 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21258065231",
-        "name": "Morning Workout",
-        "date": "December 7, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "48:21",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21258089763",
-        "name": "Lunch Walk",
-        "date": "December 7, 2026",
-        "distanceKm": 2,
-        "stats": [
-          "2.0 km",
-          "1:55:32",
-          "4 m"
+          "5.4 km",
+          "2:59:02",
+          "87 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 324082.6
+      "totalWithEstimatesKm": 324115.2
     }
   }
 }

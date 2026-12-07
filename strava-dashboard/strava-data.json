@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T12:30:50.806Z",
+  "generatedAt": "2026-12-07T13:01:09.843Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 675756,
-    "percentComplete": 32.42,
+    "remainingKm": 675746,
+    "percentComplete": 32.43,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 512.5,
-    "thisWeekActivities": 49,
-    "thisWeekHours": 46,
-    "thisWeekElevationM": 5217,
+    "thisWeekKm": 522.6,
+    "thisWeekActivities": 51,
+    "thisWeekHours": 48,
+    "thisWeekElevationM": 5234,
     "timesAroundEarth": 8.09,
     "percentToMoon": 84.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26521,
+  "totalActivities": 26523,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 324244400,
-    "totalMovingTime": 91913867,
-    "totalElevation": 2379294.6
+    "totalDistance": 324254500,
+    "totalMovingTime": 91920287,
+    "totalElevation": 2379311.6
   },
   "monthStats": {
-    "totalDistance": 512500,
-    "totalMovingTime": 167040,
+    "totalDistance": 522600,
+    "totalMovingTime": 173460,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 512500,
-    "totalMovingTime": 167040,
-    "count": 49
+    "totalDistance": 522600,
+    "totalMovingTime": 173460,
+    "count": 51
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 308447.4,
+    "measuredDistanceKm": 308457.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Ulf Nuglisch",
+        "athleteId": "62746305",
+        "activityId": "21260211594",
+        "name": "CARDIO ERWÄRMUNG",
+        "date": "December 7, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "25:06",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Mangala Pai",
         "athleteId": "118301293",
@@ -137,29 +150,16 @@
         ]
       },
       {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21259209704",
-        "name": "Lunch Walk",
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21260155780",
+        "name": "Corsa mattutina",
         "date": "December 7, 2026",
-        "distanceKm": 3,
+        "distanceKm": 10,
         "stats": [
-          "3.0 km",
-          "1:06:04",
-          "48 m"
-        ]
-      },
-      {
-        "athlete": "Jürgen Föll",
-        "athleteId": "41355823",
-        "activityId": "21259141763",
-        "name": "Fahrt über den Kirgel.",
-        "date": "December 7, 2026",
-        "distanceKm": 19,
-        "stats": [
-          "19.0 km",
-          "1:08:31",
-          "456 m"
+          "10.0 km",
+          "3:37:27",
+          "17 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 324244.4
+      "totalWithEstimatesKm": 324254.5
     }
   }
 }

@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-07T06:01:02.039Z",
+  "generatedAt": "2026-12-07T06:30:47.646Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 244,
-  "memberCountUpdatedAt": "2026-12-07T06:01:02.039Z",
+  "memberCountUpdatedAt": "2026-12-07T06:30:47.646Z",
   "currentWeek": {
     "week": "Dec 7, 2026 - Dec 13, 2026",
-    "activities": 17,
-    "distanceKm": 234.9,
-    "elevationM": 816,
-    "movingSeconds": 68400,
+    "activities": 20,
+    "distanceKm": 270.3,
+    "elevationM": 1150,
+    "movingSeconds": 74400,
     "raw": {
-      "activities": "17",
-      "distance": "234.9 km",
-      "time": "19 h 0 m",
-      "elevation": "816 m"
+      "activities": "20",
+      "distance": "270.3 km",
+      "time": "20 h 40 m",
+      "elevation": "1,150 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "Benny Pos",
+      "athleteId": "85148884",
+      "activityId": "21257172167",
+      "name": "Gravel",
+      "date": "December 7, 2026",
+      "distanceKm": 3.8,
+      "stats": [
+        "3.8 km",
+        "13:24",
+        "32 m"
+      ]
+    },
     {
       "athlete": "Laurent ROBERT",
       "athleteId": "139535489",
@@ -69,19 +82,6 @@
         "1:31:54",
         "50 m"
       ]
-    },
-    {
-      "athlete": "Louis Mwanja",
-      "athleteId": "14992965",
-      "activityId": "21257012364",
-      "name": "Morning Run",
-      "date": "December 7, 2026",
-      "distanceKm": 12.7,
-      "stats": [
-        "12.7 km",
-        "2:02:55",
-        "225 m"
-      ]
     }
   ],
   "baseline": {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 185161.7,
-  "totalDistanceKm": 308169.8,
+  "observedWeeksKm": 185197.1,
+  "totalDistanceKm": 308205.2,
   "weeksTracked": 14,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 323966.8
+    "totalWithEstimatesKm": 324002.2
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T11:01:02.772Z",
+  "generatedAt": "2026-12-08T11:30:47.034Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 674501,
+    "remainingKm": 674481,
     "percentComplete": 32.55,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1767,
-    "thisWeekActivities": 192,
-    "thisWeekHours": 160,
-    "thisWeekElevationM": 12772,
+    "thisWeekKm": 1786.7,
+    "thisWeekActivities": 198,
+    "thisWeekHours": 165,
+    "thisWeekElevationM": 12922,
     "timesAroundEarth": 8.12,
     "percentToMoon": 84.7,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 48.9,
-        "text": "48.9× the length of the Nile",
+        "value": 49,
+        "text": "49× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26667,
+  "totalActivities": 26674,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 325498900,
-    "totalMovingTime": 92324027,
-    "totalElevation": 2386849.6
+    "totalDistance": 325518600,
+    "totalMovingTime": 92341547,
+    "totalElevation": 2386999.6
   },
   "monthStats": {
-    "totalDistance": 1767000,
-    "totalMovingTime": 577200,
+    "totalDistance": 1786700,
+    "totalMovingTime": 594720,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1767000,
-    "totalMovingTime": 577200,
-    "count": 192
+    "totalDistance": 1786700,
+    "totalMovingTime": 594720,
+    "count": 198
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 309701.9,
+    "measuredDistanceKm": 309721.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21271473659",
+        "name": "Morning Walk",
+        "date": "December 8, 2026",
+        "distanceKm": 0.7,
+        "stats": [
+          "0.7 km",
+          "12:38",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Ulf Nuglisch",
+        "athleteId": "62746305",
+        "activityId": "21271328064",
+        "name": "Mittagspaziergang",
+        "date": "December 8, 2026",
+        "distanceKm": 1.5,
+        "stats": [
+          "1.5 km",
+          "57:12",
+          "4 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -124,42 +150,16 @@
         ]
       },
       {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21270543311",
-        "name": "Fahrt am Morgen",
+        "athlete": "Goro Shigeno",
+        "athleteId": "37029557",
+        "activityId": "21271546793",
+        "name": "Afternoon Run",
         "date": "December 8, 2026",
-        "distanceKm": 0,
+        "distanceKm": 7.7,
         "stats": [
-          "0 km",
-          "50:32",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21270400226",
-        "name": "Morning Workout",
-        "date": "December 8, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:31:13",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21269409257",
-        "name": "Yoga am Morgen",
-        "date": "December 8, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "33:37",
-          "0 m"
+          "7.7 km",
+          "3:00:04",
+          "58 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 325498.9
+      "totalWithEstimatesKm": 325518.6
     }
   }
 }

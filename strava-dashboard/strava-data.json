@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T07:30:47.923Z",
+  "generatedAt": "2026-12-08T08:01:00.634Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 674546,
-    "percentComplete": 32.55,
+    "remainingKm": 674551,
+    "percentComplete": 32.54,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1722.3,
+    "thisWeekKm": 1716.9,
     "thisWeekActivities": 183,
     "thisWeekHours": 153,
-    "thisWeekElevationM": 12619,
+    "thisWeekElevationM": 12585,
     "timesAroundEarth": 8.12,
     "percentToMoon": 84.7,
     "comparisons": [
@@ -70,17 +70,17 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 325454200,
+    "totalDistance": 325448800,
     "totalMovingTime": 92296547,
-    "totalElevation": 2386696.6
+    "totalElevation": 2386662.6
   },
   "monthStats": {
-    "totalDistance": 1722300,
+    "totalDistance": 1716900,
     "totalMovingTime": 549720,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1722300,
+    "totalDistance": 1716900,
     "totalMovingTime": 549720,
     "count": 183
   },
@@ -105,24 +105,11 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 309657.2,
+    "measuredDistanceKm": 309651.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
-      {
-        "athlete": "Tim Siber",
-        "athleteId": "91630363",
-        "activityId": "21269449873",
-        "name": "Morning Ride",
-        "date": "December 8, 2026",
-        "distanceKm": 6.2,
-        "stats": [
-          "6.2 km",
-          "20:18",
-          "51 m"
-        ]
-      },
       {
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
@@ -174,6 +161,19 @@
           "38:14",
           "95 m"
         ]
+      },
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21269024148",
+        "name": "Frühstücksservice",
+        "date": "December 8, 2026",
+        "distanceKm": 4.8,
+        "stats": [
+          "4.8 km",
+          "16:50",
+          "54 m"
+        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 325454.2
+      "totalWithEstimatesKm": 325448.8
     }
   }
 }

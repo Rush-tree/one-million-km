@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T19:30:47.919Z",
+  "generatedAt": "2026-12-08T20:00:55.269Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 673282,
-    "percentComplete": 32.67,
+    "remainingKm": 673223,
+    "percentComplete": 32.68,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 2985.8,
-    "thisWeekActivities": 303,
-    "thisWeekHours": 260,
-    "thisWeekElevationM": 21236,
+    "thisWeekKm": 3045.6,
+    "thisWeekActivities": 314,
+    "thisWeekHours": 268,
+    "thisWeekElevationM": 21620,
     "timesAroundEarth": 8.15,
     "percentToMoon": 85,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26780,
+  "totalActivities": 26791,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 326717700,
-    "totalMovingTime": 92682887,
-    "totalElevation": 2395313.6
+    "totalDistance": 326777500,
+    "totalMovingTime": 92712167,
+    "totalElevation": 2395697.6
   },
   "monthStats": {
-    "totalDistance": 2985800,
-    "totalMovingTime": 936060,
+    "totalDistance": 3045600,
+    "totalMovingTime": 965340,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2985800,
-    "totalMovingTime": 936060,
-    "count": 303
+    "totalDistance": 3045600,
+    "totalMovingTime": 965340,
+    "count": 314
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 310920.7,
+    "measuredDistanceKm": 310980.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21277644877",
+        "name": "Evening Run",
+        "date": "December 8, 2026",
+        "distanceKm": 7,
+        "stats": [
+          "7.0 km",
+          "43:08",
+          "19 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -124,54 +137,41 @@
         ]
       },
       {
-        "athlete": "Cosima Renner",
-        "athleteId": "32997490",
-        "activityId": "21277143685",
-        "name": "Yoga am Abend",
+        "athlete": "Tim Siber",
+        "athleteId": "91630363",
+        "activityId": "21277648694",
+        "name": "Evening Rock Climb",
         "date": "December 8, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
-          "40:47",
+          "1:42:14",
           "0 m"
         ]
       },
       {
-        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
-        "athleteId": "9696032",
-        "activityId": "21277097298",
-        "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Womens Mint Dev League Division 1 - Race 4 (C)",
+        "athlete": "Marisa Funk",
+        "athleteId": "157343980",
+        "activityId": "21277690011",
+        "name": "Abendschwimmen",
         "date": "December 8, 2026",
-        "distanceKm": 23.2,
+        "distanceKm": 1.7,
         "stats": [
-          "23.2 km",
-          "50:04",
-          "175 m"
+          "1.7 km",
+          "1:03:17",
+          "0 m"
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21277150919",
-        "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Open Lime League Division 4 - Race 4 (B)",
-        "date": "December 8, 2026",
-        "distanceKm": 37.2,
-        "stats": [
-          "37.2 km",
-          "1:03:23",
-          "280 m"
-        ]
-      },
-      {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21277135865",
+        "athlete": "Nico Hoßfeld",
+        "athleteId": "177308499",
+        "activityId": "21277586555",
         "name": "Gewichtstraining am Abend",
         "date": "December 8, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
-          "1:28:31",
+          "49:59",
           "0 m"
         ]
       }
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 326717.7
+      "totalWithEstimatesKm": 326777.5
     }
   }
 }

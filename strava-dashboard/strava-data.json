@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T04:30:48.532Z",
+  "generatedAt": "2026-12-08T05:01:02.750Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 674651,
-    "percentComplete": 32.53,
+    "remainingKm": 674639,
+    "percentComplete": 32.54,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1617.6,
-    "thisWeekActivities": 170,
-    "thisWeekHours": 145,
-    "thisWeekElevationM": 11693,
+    "thisWeekKm": 1629.6,
+    "thisWeekActivities": 171,
+    "thisWeekHours": 146,
+    "thisWeekElevationM": 11725,
     "timesAroundEarth": 8.12,
     "percentToMoon": 84.6,
     "comparisons": [
@@ -34,8 +34,8 @@
       },
       {
         "key": "greatwall",
-        "value": 15.3,
-        "text": "15.3× the Great Wall of China",
+        "value": 15.4,
+        "text": "15.4× the Great Wall of China",
         "detail": "21,196 km end to end."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26644,
+  "totalActivities": 26645,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 325349500,
-    "totalMovingTime": 92268467,
-    "totalElevation": 2385770.6
+    "totalDistance": 325361500,
+    "totalMovingTime": 92272607,
+    "totalElevation": 2385802.6
   },
   "monthStats": {
-    "totalDistance": 1617600,
-    "totalMovingTime": 521640,
+    "totalDistance": 1629600,
+    "totalMovingTime": 525780,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1617600,
-    "totalMovingTime": 521640,
-    "count": 170
+    "totalDistance": 1629600,
+    "totalMovingTime": 525780,
+    "count": 171
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 309552.5,
+    "measuredDistanceKm": 309564.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Amit Zadka",
+        "athleteId": "25927820",
+        "activityId": "21268690031",
+        "name": "Morning Run",
+        "date": "December 8, 2026",
+        "distanceKm": 12,
+        "stats": [
+          "12.0 km",
+          "1:12:30",
+          "32 m"
+        ]
+      },
       {
         "athlete": "Mangala Pai",
         "athleteId": "118301293",
@@ -133,19 +146,6 @@
         "stats": [
           "0 km",
           "51:18",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21268296846",
-        "name": "Morning HIIT",
-        "date": "December 8, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "17:02",
           "0 m"
         ]
       },
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 325349.5
+      "totalWithEstimatesKm": 325361.5
     }
   }
 }

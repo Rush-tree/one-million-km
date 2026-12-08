@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T06:00:54.069Z",
+  "generatedAt": "2026-12-08T06:30:48.040Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 674606,
+    "remainingKm": 674582,
     "percentComplete": 32.54,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1661.8,
-    "thisWeekActivities": 175,
-    "thisWeekHours": 149,
-    "thisWeekElevationM": 12170,
+    "thisWeekKm": 1685.8,
+    "thisWeekActivities": 177,
+    "thisWeekHours": 150,
+    "thisWeekElevationM": 12456,
     "timesAroundEarth": 8.12,
-    "percentToMoon": 84.6,
+    "percentToMoon": 84.7,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 84.6,
-        "text": "84.6% of the way to the Moon",
+        "value": 84.7,
+        "text": "84.7% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26650,
+  "totalActivities": 26652,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 325393700,
-    "totalMovingTime": 92281427,
-    "totalElevation": 2386247.6
+    "totalDistance": 325417700,
+    "totalMovingTime": 92286287,
+    "totalElevation": 2386533.6
   },
   "monthStats": {
-    "totalDistance": 1661800,
-    "totalMovingTime": 534600,
+    "totalDistance": 1685800,
+    "totalMovingTime": 539460,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1661800,
-    "totalMovingTime": 534600,
-    "count": 175
+    "totalDistance": 1685800,
+    "totalMovingTime": 539460,
+    "count": 177
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 309596.7,
+    "measuredDistanceKm": 309620.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21269024148",
+        "name": "Frühstücksservice",
+        "date": "December 8, 2026",
+        "distanceKm": 4.8,
+        "stats": [
+          "4.8 km",
+          "16:50",
+          "54 m"
+        ]
+      },
       {
         "athlete": "Justin Mwenda",
         "athleteId": "160236798",
@@ -150,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Meenu Nagori",
-        "athleteId": "69685863",
-        "activityId": "21268450183",
-        "name": "Gym workout",
-        "date": "December 8, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "51:18",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Fabio Martins Queiroga",
         "athleteId": "108341050",
         "activityId": "21268533789",
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 325393.7
+      "totalWithEstimatesKm": 325417.7
     }
   }
 }

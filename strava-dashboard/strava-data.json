@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-08T16:01:01.478Z",
+  "generatedAt": "2026-12-08T16:30:50.458Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 673903,
+    "remainingKm": 673882,
     "percentComplete": 32.61,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
     "weeksToGoal": 45,
-    "projectedDate": "2027-10-21",
+    "projectedDate": "2027-10-20",
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 2365.6,
-    "thisWeekActivities": 243,
-    "thisWeekHours": 209,
-    "thisWeekElevationM": 17224,
+    "thisWeekKm": 2386,
+    "thisWeekActivities": 248,
+    "thisWeekHours": 213,
+    "thisWeekElevationM": 17334,
     "timesAroundEarth": 8.14,
     "percentToMoon": 84.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26719,
+  "totalActivities": 26724,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 326097500,
-    "totalMovingTime": 92498087,
-    "totalElevation": 2391301.6
+    "totalDistance": 326117900,
+    "totalMovingTime": 92513807,
+    "totalElevation": 2391411.6
   },
   "monthStats": {
-    "totalDistance": 2365600,
-    "totalMovingTime": 751260,
+    "totalDistance": 2386000,
+    "totalMovingTime": 766980,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2365600,
-    "totalMovingTime": 751260,
-    "count": 243
+    "totalDistance": 2386000,
+    "totalMovingTime": 766980,
+    "count": 248
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 310300.5,
+    "measuredDistanceKm": 310320.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Jasper Mermans",
+        "athleteId": "25786886",
+        "activityId": "21275006075",
+        "name": "Zwift - The Epiloch in Scotland",
+        "date": "December 8, 2026",
+        "distanceKm": 8.2,
+        "stats": [
+          "8.2 km",
+          "15:21",
+          "71 m"
+        ]
+      },
       {
         "athlete": "Jasper Mermans",
         "athleteId": "25786886",
@@ -137,15 +150,15 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21274522743",
-        "name": "20 min 2010s Ride with Emma Lovewell",
+        "athlete": "Julian Klaas",
+        "athleteId": "157058434",
+        "activityId": "21275103711",
+        "name": "Lower A (Strength)",
         "date": "December 8, 2026",
-        "distanceKm": 6.9,
+        "distanceKm": 0,
         "stats": [
-          "6.9 km",
-          "20:00",
+          "0 km",
+          "55:28",
           "0 m"
         ]
       },
@@ -160,19 +173,6 @@
           "22.4 km",
           "1:01:52",
           "46 m"
-        ]
-      },
-      {
-        "athlete": "Hanna Greß",
-        "athleteId": "75797079",
-        "activityId": "21274463093",
-        "name": "Lauf am Nachmittag",
-        "date": "December 8, 2026",
-        "distanceKm": 8,
-        "stats": [
-          "8.0 km",
-          "48:52",
-          "113 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 326097.5
+      "totalWithEstimatesKm": 326117.9
     }
   }
 }

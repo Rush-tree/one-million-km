@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T11:30:47.034Z",
+  "generatedAt": "2026-12-08T12:00:55.658Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 674481,
+    "remainingKm": 674466,
     "percentComplete": 32.55,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1786.7,
-    "thisWeekActivities": 198,
-    "thisWeekHours": 165,
-    "thisWeekElevationM": 12922,
+    "thisWeekKm": 1801.7,
+    "thisWeekActivities": 200,
+    "thisWeekHours": 167,
+    "thisWeekElevationM": 12990,
     "timesAroundEarth": 8.12,
     "percentToMoon": 84.7,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26674,
+  "totalActivities": 26676,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 325518600,
-    "totalMovingTime": 92341547,
-    "totalElevation": 2386999.6
+    "totalDistance": 325533600,
+    "totalMovingTime": 92347847,
+    "totalElevation": 2387067.6
   },
   "monthStats": {
-    "totalDistance": 1786700,
-    "totalMovingTime": 594720,
+    "totalDistance": 1801700,
+    "totalMovingTime": 601020,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1786700,
-    "totalMovingTime": 594720,
-    "count": 198
+    "totalDistance": 1801700,
+    "totalMovingTime": 601020,
+    "count": 200
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 309721.6,
+    "measuredDistanceKm": 309736.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,10 +124,23 @@
         ]
       },
       {
+        "athlete": "Alex 3R",
+        "athleteId": "89054684",
+        "activityId": "21271985136",
+        "name": "🏃🏻‍♀️🏳️‍🌈❤️😥",
+        "date": "December 8, 2026",
+        "distanceKm": 15,
+        "stats": [
+          "15.0 km",
+          "1:28:52",
+          "68 m"
+        ]
+      },
+      {
         "athlete": "Ulf Nuglisch",
         "athleteId": "62746305",
         "activityId": "21271328064",
-        "name": "Mittagspaziergang",
+        "name": "Kleine Runde um den Block",
         "date": "December 8, 2026",
         "distanceKm": 1.5,
         "stats": [
@@ -161,19 +174,6 @@
           "3:00:04",
           "58 m"
         ]
-      },
-      {
-        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
-        "athleteId": "72351185",
-        "activityId": "21270943625",
-        "name": "Morning ride with GreenRiders & Forest Minister Mr. Pravin Mali turned into an opportunity to complete Sunday’s pending target. 🚴‍♂️",
-        "date": "December 8, 2026",
-        "distanceKm": 158.9,
-        "stats": [
-          "158.9 km",
-          "10:26:11",
-          "472 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 325518.6
+      "totalWithEstimatesKm": 325533.6
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T06:30:48.040Z",
+  "generatedAt": "2026-12-08T07:00:57.280Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 674582,
+    "remainingKm": 674552,
     "percentComplete": 32.54,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 1685.8,
-    "thisWeekActivities": 177,
-    "thisWeekHours": 150,
-    "thisWeekElevationM": 12456,
+    "thisWeekKm": 1716.1,
+    "thisWeekActivities": 180,
+    "thisWeekHours": 151,
+    "thisWeekElevationM": 12568,
     "timesAroundEarth": 8.12,
     "percentToMoon": 84.7,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26652,
+  "totalActivities": 26655,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 325417700,
-    "totalMovingTime": 92286287,
-    "totalElevation": 2386533.6
+    "totalDistance": 325448000,
+    "totalMovingTime": 92291987,
+    "totalElevation": 2386645.6
   },
   "monthStats": {
-    "totalDistance": 1685800,
-    "totalMovingTime": 539460,
+    "totalDistance": 1716100,
+    "totalMovingTime": 545160,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1685800,
-    "totalMovingTime": 539460,
-    "count": 177
+    "totalDistance": 1716100,
+    "totalMovingTime": 545160,
+    "count": 180
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 309620.7,
+    "measuredDistanceKm": 309651,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Adriano Perri",
+        "athleteId": "99629318",
+        "activityId": "21269245684",
+        "name": "Morning Run",
+        "date": "December 8, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "26:59",
+          "5 m"
+        ]
+      },
+      {
+        "athlete": "heike moschel",
+        "athleteId": "79094374",
+        "activityId": "21269206801",
+        "name": "Zwift - Group Ride: EVO CC Flux Ride [1.8 - 2.0w/kg avg] (D)",
+        "date": "December 7, 2026",
+        "distanceKm": 20.1,
+        "stats": [
+          "20.1 km",
+          "38:14",
+          "95 m"
+        ]
+      },
       {
         "athlete": "Benny Pos",
         "athleteId": "85148884",
@@ -148,32 +174,6 @@
           "1:12:30",
           "32 m"
         ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21268512921",
-        "name": "Morning Yoga",
-        "date": "December 8, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "54:24",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Fabio Martins Queiroga",
-        "athleteId": "108341050",
-        "activityId": "21268533789",
-        "name": "Vale do Assu",
-        "date": "December 7, 2026",
-        "distanceKm": 60.9,
-        "stats": [
-          "60.9 km",
-          "4:54:25",
-          "340 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 325417.7
+      "totalWithEstimatesKm": 325448
     }
   }
 }

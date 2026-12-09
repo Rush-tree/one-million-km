@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T12:01:03.755Z",
+  "generatedAt": "2026-12-09T12:30:51.895Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 672799,
-    "percentComplete": 32.72,
+    "remainingKm": 672669,
+    "percentComplete": 32.73,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3469,
-    "thisWeekActivities": 371,
-    "thisWeekHours": 313,
-    "thisWeekElevationM": 24574,
-    "timesAroundEarth": 8.16,
-    "percentToMoon": 85.1,
+    "thisWeekKm": 3598.8,
+    "thisWeekActivities": 375,
+    "thisWeekHours": 320,
+    "thisWeekElevationM": 26108,
+    "timesAroundEarth": 8.17,
+    "percentToMoon": 85.2,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 85.1,
-        "text": "85.1% of the way to the Moon",
+        "value": 85.2,
+        "text": "85.2% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 51.2,
-        "text": "51.2 return trips Berlin to New York",
+        "value": 51.3,
+        "text": "51.3 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26850,
+  "totalActivities": 26853,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 327200900,
-    "totalMovingTime": 92874227,
-    "totalElevation": 2398651.6
+    "totalDistance": 327330700,
+    "totalMovingTime": 92898647,
+    "totalElevation": 2400185.6
   },
   "monthStats": {
-    "totalDistance": 3469000,
-    "totalMovingTime": 1127400,
+    "totalDistance": 3598800,
+    "totalMovingTime": 1151820,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3469000,
-    "totalMovingTime": 1127400,
-    "count": 371
+    "totalDistance": 3598800,
+    "totalMovingTime": 1151820,
+    "count": 375
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 311403.9,
+    "measuredDistanceKm": 311533.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21284966023",
+        "name": "Lunch Walk",
+        "date": "December 9, 2026",
+        "distanceKm": 2.6,
+        "stats": [
+          "2.6 km",
+          "47:07",
+          "14 m"
+        ]
+      },
       {
         "athlete": "Nathalie Reichard",
         "athleteId": "129991187",
@@ -137,29 +150,16 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21283815887",
-        "name": "Morning Walk",
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21284783047",
+        "name": "Ciclismo mattutino",
         "date": "December 9, 2026",
-        "distanceKm": 3,
+        "distanceKm": 24.4,
         "stats": [
-          "3.0 km",
-          "45:16",
-          "23 m"
-        ]
-      },
-      {
-        "athlete": "Ulf Nuglisch",
-        "athleteId": "62746305",
-        "activityId": "21283632363",
-        "name": "Spaziergang am Morgen",
-        "date": "December 9, 2026",
-        "distanceKm": 1.7,
-        "stats": [
-          "1.7 km",
-          "2:26:19",
-          "44 m"
+          "24.4 km",
+          "3:37:15",
+          "31 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 327200.9
+      "totalWithEstimatesKm": 327330.7
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T15:31:01.520Z",
+  "generatedAt": "2026-12-09T16:01:00.805Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 672446,
+    "remainingKm": 672409,
     "percentComplete": 32.76,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3821.8,
-    "thisWeekActivities": 398,
-    "thisWeekHours": 338,
-    "thisWeekElevationM": 26760,
+    "thisWeekKm": 3859.4,
+    "thisWeekActivities": 402,
+    "thisWeekHours": 340,
+    "thisWeekElevationM": 27232,
     "timesAroundEarth": 8.17,
     "percentToMoon": 85.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26877,
+  "totalActivities": 26881,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 327553700,
-    "totalMovingTime": 92963327,
-    "totalElevation": 2400837.6
+    "totalDistance": 327591300,
+    "totalMovingTime": 92972027,
+    "totalElevation": 2401309.6
   },
   "monthStats": {
-    "totalDistance": 3821800,
-    "totalMovingTime": 1216500,
+    "totalDistance": 3859400,
+    "totalMovingTime": 1225200,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3821800,
-    "totalMovingTime": 1216500,
-    "count": 398
+    "totalDistance": 3859400,
+    "totalMovingTime": 1225200,
+    "count": 402
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 311756.7,
+    "measuredDistanceKm": 311794.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21287051957",
+        "name": "Zwift - Cobbled Climbs in Richmond",
+        "date": "December 9, 2026",
+        "distanceKm": 10.1,
+        "stats": [
+          "10.1 km",
+          "24:21",
+          "145 m"
+        ]
+      },
       {
         "athlete": "David Rondon",
         "athleteId": "1002628",
@@ -137,16 +150,16 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21286510198",
-        "name": "5 min Cool Down Ride with Jenn Sherman",
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21286968394",
+        "name": "Lauf am Nachmittag",
         "date": "December 9, 2026",
-        "distanceKm": 1.9,
+        "distanceKm": 10,
         "stats": [
-          "1.9 km",
-          "5:00",
-          "0 m"
+          "10.0 km",
+          "53:10",
+          "123 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "10.0 km",
           "45:53",
           "107 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21286669603",
-        "name": "Afternoon Walk",
-        "date": "December 9, 2026",
-        "distanceKm": 1.6,
-        "stats": [
-          "1.6 km",
-          "1:00:57",
-          "3 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 327553.7
+      "totalWithEstimatesKm": 327591.3
     }
   }
 }

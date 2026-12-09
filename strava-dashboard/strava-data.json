@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T23:00:59.470Z",
+  "generatedAt": "2026-12-09T23:30:45.695Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671787,
+    "remainingKm": 671777,
     "percentComplete": 32.82,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4481.5,
-    "thisWeekActivities": 458,
-    "thisWeekHours": 385,
-    "thisWeekElevationM": 30613,
+    "thisWeekKm": 4491,
+    "thisWeekActivities": 463,
+    "thisWeekHours": 389,
+    "thisWeekElevationM": 30794,
     "timesAroundEarth": 8.19,
     "percentToMoon": 85.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26938,
+  "totalActivities": 26943,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328213400,
-    "totalMovingTime": 93131927,
-    "totalElevation": 2404690.6
+    "totalDistance": 328222900,
+    "totalMovingTime": 93146867,
+    "totalElevation": 2404871.6
   },
   "monthStats": {
-    "totalDistance": 4481500,
-    "totalMovingTime": 1385100,
+    "totalDistance": 4491000,
+    "totalMovingTime": 1400040,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4481500,
-    "totalMovingTime": 1385100,
-    "count": 458
+    "totalDistance": 4491000,
+    "totalMovingTime": 1400040,
+    "count": 463
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312416.4,
+    "measuredDistanceKm": 312425.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21291369516",
+        "name": "Musculação ao entardecer",
+        "date": "December 9, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:15:49",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -140,7 +153,7 @@
         "athlete": "Marisa Funk",
         "athleteId": "157343980",
         "activityId": "21291357774",
-        "name": "Yoga in der Nacht",
+        "name": "Yoga am Abend",
         "date": "December 9, 2026",
         "distanceKm": 0,
         "stats": [
@@ -160,19 +173,6 @@
           "9.2 km",
           "50:40",
           "56 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21290069794",
-        "name": "Evening Walk",
-        "date": "December 9, 2026",
-        "distanceKm": 1.2,
-        "stats": [
-          "1.2 km",
-          "44:57",
-          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328213.4
+      "totalWithEstimatesKm": 328222.9
     }
   }
 }

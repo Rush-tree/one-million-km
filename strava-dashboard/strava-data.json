@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T21:00:54.861Z",
+  "generatedAt": "2026-12-09T21:30:46.186Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671837,
+    "remainingKm": 671788,
     "percentComplete": 32.82,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4430.7,
-    "thisWeekActivities": 453,
-    "thisWeekHours": 381,
-    "thisWeekElevationM": 30506,
+    "thisWeekKm": 4479.8,
+    "thisWeekActivities": 455,
+    "thisWeekHours": 383,
+    "thisWeekElevationM": 30605,
     "timesAroundEarth": 8.19,
     "percentToMoon": 85.4,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 49.3,
-        "text": "49.3× the length of the Nile",
+        "value": 49.4,
+        "text": "49.4× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26932,
+  "totalActivities": 26934,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328162600,
-    "totalMovingTime": 93119267,
-    "totalElevation": 2404583.6
+    "totalDistance": 328211700,
+    "totalMovingTime": 93126827,
+    "totalElevation": 2404682.6
   },
   "monthStats": {
-    "totalDistance": 4430700,
-    "totalMovingTime": 1372440,
+    "totalDistance": 4479800,
+    "totalMovingTime": 1380000,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4430700,
-    "totalMovingTime": 1372440,
-    "count": 453
+    "totalDistance": 4479800,
+    "totalMovingTime": 1380000,
+    "count": 455
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312365.6,
+    "measuredDistanceKm": 312414.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21290495123",
+        "name": "Corrida da tarde",
+        "date": "December 9, 2026",
+        "distanceKm": 6,
+        "stats": [
+          "6.0 km",
+          "31:22",
+          "27 m"
+        ]
+      },
       {
         "athlete": "Georg Weinig",
         "athleteId": "166650923",
@@ -161,19 +174,6 @@
           "2:48:20",
           "221 m"
         ]
-      },
-      {
-        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
-        "athleteId": "72351185",
-        "activityId": "21289402097",
-        "name": "Night Ride",
-        "date": "December 9, 2026",
-        "distanceKm": 50,
-        "stats": [
-          "50.0 km",
-          "2:09:34",
-          "135 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328162.6
+      "totalWithEstimatesKm": 328211.7
     }
   }
 }

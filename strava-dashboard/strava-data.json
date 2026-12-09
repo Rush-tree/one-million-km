@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T20:00:54.510Z",
+  "generatedAt": "2026-12-09T20:30:48.058Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671896,
-    "percentComplete": 32.81,
+    "remainingKm": 671847,
+    "percentComplete": 32.82,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4371.7,
-    "thisWeekActivities": 447,
-    "thisWeekHours": 376,
-    "thisWeekElevationM": 30116,
+    "thisWeekKm": 4421.4,
+    "thisWeekActivities": 452,
+    "thisWeekHours": 380,
+    "thisWeekElevationM": 30450,
     "timesAroundEarth": 8.19,
     "percentToMoon": 85.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26926,
+  "totalActivities": 26931,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328103600,
-    "totalMovingTime": 93100727,
-    "totalElevation": 2404193.6
+    "totalDistance": 328153300,
+    "totalMovingTime": 93116267,
+    "totalElevation": 2404527.6
   },
   "monthStats": {
-    "totalDistance": 4371700,
-    "totalMovingTime": 1353900,
+    "totalDistance": 4421400,
+    "totalMovingTime": 1369440,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4371700,
-    "totalMovingTime": 1353900,
-    "count": 447
+    "totalDistance": 4421400,
+    "totalMovingTime": 1369440,
+    "count": 452
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,16 +105,29 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312306.6,
+    "measuredDistanceKm": 312356.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21290069794",
+        "name": "Evening Walk",
+        "date": "December 9, 2026",
+        "distanceKm": 1.2,
+        "stats": [
+          "1.2 km",
+          "44:57",
+          "0 m"
+        ]
+      },
+      {
         "athlete": "Domenic Winges",
         "athleteId": "179823094",
         "activityId": "21289684231",
-        "name": "Gewichtstraining am Abend",
+        "name": "Pullday",
         "date": "December 9, 2026",
         "distanceKm": 0,
         "stats": [
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "Marcel Gehrer",
-        "athleteId": "135991683",
-        "activityId": "21289730711",
-        "name": "Gewichtstraining am Abend",
+        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
+        "athleteId": "47897742",
+        "activityId": "21289870603",
+        "name": "Akşam Koşu",
         "date": "December 9, 2026",
-        "distanceKm": 0,
+        "distanceKm": 25.2,
         "stats": [
-          "0 km",
-          "30:22",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "David Frerichs",
-        "athleteId": "41924749",
-        "activityId": "21288968174",
-        "name": "Abendradfahrt",
-        "date": "December 9, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "48:40",
-          "0 m"
+          "25.2 km",
+          "2:48:20",
+          "221 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328103.6
+      "totalWithEstimatesKm": 328153.3
     }
   }
 }

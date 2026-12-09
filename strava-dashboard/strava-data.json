@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T07:30:52.920Z",
+  "generatedAt": "2026-12-09T08:00:54.940Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 672923,
+    "remainingKm": 672899,
     "percentComplete": 32.71,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 3345.6,
-    "thisWeekActivities": 349,
-    "thisWeekHours": 297,
-    "thisWeekElevationM": 23811,
+    "thisWeekKm": 3368.7,
+    "thisWeekActivities": 353,
+    "thisWeekHours": 300,
+    "thisWeekElevationM": 23889,
     "timesAroundEarth": 8.16,
     "percentToMoon": 85.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26827,
+  "totalActivities": 26831,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 327077500,
-    "totalMovingTime": 92817767,
-    "totalElevation": 2397888.6
+    "totalDistance": 327100600,
+    "totalMovingTime": 92827007,
+    "totalElevation": 2397966.6
   },
   "monthStats": {
-    "totalDistance": 3345600,
-    "totalMovingTime": 1070940,
+    "totalDistance": 3368700,
+    "totalMovingTime": 1080180,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3345600,
-    "totalMovingTime": 1070940,
-    "count": 349
+    "totalDistance": 3368700,
+    "totalMovingTime": 1080180,
+    "count": 353
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 311280.5,
+    "measuredDistanceKm": 311303.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Tim Siber",
+        "athleteId": "91630363",
+        "activityId": "21282417418",
+        "name": "Morning Ride",
+        "date": "December 9, 2026",
+        "distanceKm": 6.1,
+        "stats": [
+          "6.1 km",
+          "23:31",
+          "56 m"
+        ]
+      },
       {
         "athlete": "David Rondon",
         "athleteId": "1002628",
@@ -121,6 +134,19 @@
           "4.4 km",
           "18:31",
           "53 m"
+        ]
+      },
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21282394495",
+        "name": "Yoga am Morgen",
+        "date": "December 9, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "45:26",
+          "0 m"
         ]
       },
       {
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21282005552",
-        "name": "Spaziergang am Morgen",
+        "athlete": "# MarshmallowBen",
+        "athleteId": "114783849",
+        "activityId": "21282439496",
+        "name": "Morgenausfahrt",
         "date": "December 9, 2026",
-        "distanceKm": 2.9,
+        "distanceKm": 16.8,
         "stats": [
-          "2.9 km",
-          "31:19",
-          "52 m"
-        ]
-      },
-      {
-        "athlete": "Irene Adkins",
-        "athleteId": "51333291",
-        "activityId": "21282001027",
-        "name": "Lauf am Morgen",
-        "date": "December 9, 2026",
-        "distanceKm": 7.4,
-        "stats": [
-          "7.4 km",
-          "52:22",
-          "59 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21282015508",
-        "name": "Morning Walk",
-        "date": "December 9, 2026",
-        "distanceKm": 2.8,
-        "stats": [
-          "2.8 km",
-          "1:11:02",
-          "25 m"
+          "16.8 km",
+          "41:26",
+          "22 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 327077.5
+      "totalWithEstimatesKm": 327100.6
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T20:30:55.617Z",
+  "generatedAt": "2026-12-10T21:00:56.893Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 670350,
+    "remainingKm": 670329,
     "percentComplete": 32.97,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 5918.1,
-    "thisWeekActivities": 607,
-    "thisWeekHours": 501,
-    "thisWeekElevationM": 38558,
+    "thisWeekKm": 5939.5,
+    "thisWeekActivities": 611,
+    "thisWeekHours": 503,
+    "thisWeekElevationM": 38737,
     "timesAroundEarth": 8.23,
     "percentToMoon": 85.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27089,
+  "totalActivities": 27094,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 329650000,
-    "totalMovingTime": 93550667,
-    "totalElevation": 2412635.6
+    "totalDistance": 329671400,
+    "totalMovingTime": 93558947,
+    "totalElevation": 2412814.6
   },
   "monthStats": {
-    "totalDistance": 5918100,
-    "totalMovingTime": 1803840,
+    "totalDistance": 5939500,
+    "totalMovingTime": 1812120,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5918100,
-    "totalMovingTime": 1803840,
-    "count": 607
+    "totalDistance": 5939500,
+    "totalMovingTime": 1812120,
+    "count": 611
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 313853,
+    "measuredDistanceKm": 313874.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21301595046",
+        "name": "Sortie vélo de nuit",
+        "date": "December 10, 2026",
+        "distanceKm": 5.1,
+        "stats": [
+          "5.1 km",
+          "14:38",
+          "11 m"
+        ]
+      },
+      {
+        "athlete": "Gilbert Schwartmann",
+        "athleteId": "147030966",
+        "activityId": "21301544039",
+        "name": "Spätes Ründchen",
+        "date": "December 10, 2026",
+        "distanceKm": 5.1,
+        "stats": [
+          "5.1 km",
+          "32:03",
+          "32 m"
+        ]
+      },
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21301413178",
+        "name": "Entraînement aux poids de nuit",
+        "date": "December 10, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "32:07",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Laurent ROBERT",
         "athleteId": "139535489",
@@ -135,45 +174,6 @@
           "42:29",
           "32 m"
         ]
-      },
-      {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21300737204",
-        "name": "Evening Workout",
-        "date": "December 10, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "23:22",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Paweł Siergiej",
-        "athleteId": "147932574",
-        "activityId": "21300943673",
-        "name": "Wieczorne bieganie",
-        "date": "December 10, 2026",
-        "distanceKm": 9.4,
-        "stats": [
-          "9.4 km",
-          "56:33",
-          "74 m"
-        ]
-      },
-      {
-        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
-        "athleteId": "72351185",
-        "activityId": "21300990752",
-        "name": "Night Ride",
-        "date": "December 10, 2026",
-        "distanceKm": 35.4,
-        "stats": [
-          "35.4 km",
-          "4:15:52",
-          "101 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 329650
+      "totalWithEstimatesKm": 329671.4
     }
   }
 }

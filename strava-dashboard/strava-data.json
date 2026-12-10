@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T16:00:59.932Z",
+  "generatedAt": "2026-12-10T16:30:56.649Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671052,
-    "percentComplete": 32.89,
+    "remainingKm": 670925,
+    "percentComplete": 32.91,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 5215.9,
-    "thisWeekActivities": 542,
-    "thisWeekHours": 451,
-    "thisWeekElevationM": 34635,
+    "thisWeekKm": 5343.6,
+    "thisWeekActivities": 552,
+    "thisWeekHours": 460,
+    "thisWeekElevationM": 35188,
     "timesAroundEarth": 8.21,
     "percentToMoon": 85.6,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27024,
+  "totalActivities": 27034,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328947800,
-    "totalMovingTime": 93370847,
-    "totalElevation": 2408712.6
+    "totalDistance": 329075500,
+    "totalMovingTime": 93401747,
+    "totalElevation": 2409265.6
   },
   "monthStats": {
-    "totalDistance": 5215900,
-    "totalMovingTime": 1624020,
+    "totalDistance": 5343600,
+    "totalMovingTime": 1654920,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5215900,
-    "totalMovingTime": 1624020,
-    "count": 542
+    "totalDistance": 5343600,
+    "totalMovingTime": 1654920,
+    "count": 552
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 313150.8,
+    "measuredDistanceKm": 313278.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
+        "athleteId": "10923773",
+        "activityId": "21298809911",
+        "name": "Zwift - Innsbruckring in Innsbruck",
+        "date": "December 10, 2026",
+        "distanceKm": 10.7,
+        "stats": [
+          "10.7 km",
+          "21:02",
+          "83 m"
+        ]
+      },
+      {
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21298757334",
+        "name": "Gewichtstraining am Nachmittag",
+        "date": "December 10, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "22:30",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
         "athleteId": "10923773",
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
-        "athleteId": "10923773",
-        "activityId": "21298343578",
-        "name": "Zwift - Croissant in France",
+        "athlete": "Cathi Caesar",
+        "athleteId": "74482280",
+        "activityId": "21298813425",
+        "name": "Crosstrainer-Einheit am Nachmittag",
         "date": "December 10, 2026",
-        "distanceKm": 12.6,
+        "distanceKm": 0,
         "stats": [
-          "12.6 km",
-          "25:02",
-          "73 m"
-        ]
-      },
-      {
-        "athlete": "André Brune",
-        "athleteId": "4536289",
-        "activityId": "21298348569",
-        "name": "🌧 Gravel-Fahrt am Nachmittag",
-        "date": "December 10, 2026",
-        "distanceKm": 26.2,
-        "stats": [
-          "26.2 km",
-          "1:14:54",
-          "95 m"
-        ]
-      },
-      {
-        "athlete": "Walter Donè",
-        "athleteId": "31420262",
-        "activityId": "21298348664",
-        "name": "Ciclismo all’ora di pranzo",
-        "date": "December 10, 2026",
-        "distanceKm": 53.5,
-        "stats": [
-          "53.5 km",
-          "5:03:48",
-          "73 m"
+          "0 km",
+          "1:04:51",
+          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328947.8
+      "totalWithEstimatesKm": 329075.5
     }
   }
 }

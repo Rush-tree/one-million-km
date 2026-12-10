@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T06:00:56.595Z",
+  "generatedAt": "2026-12-10T06:30:53.079Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671502,
+    "remainingKm": 671477,
     "percentComplete": 32.85,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4766.1,
-    "thisWeekActivities": 482,
-    "thisWeekHours": 409,
-    "thisWeekElevationM": 31623,
+    "thisWeekKm": 4790.8,
+    "thisWeekActivities": 487,
+    "thisWeekHours": 412,
+    "thisWeekElevationM": 31888,
     "timesAroundEarth": 8.2,
     "percentToMoon": 85.5,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 51.4,
-        "text": "51.4 return trips Berlin to New York",
+        "value": 51.5,
+        "text": "51.5 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26962,
+  "totalActivities": 26967,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328498000,
-    "totalMovingTime": 93220067,
-    "totalElevation": 2405700.6
+    "totalDistance": 328522700,
+    "totalMovingTime": 93229427,
+    "totalElevation": 2405965.6
   },
   "monthStats": {
-    "totalDistance": 4766100,
-    "totalMovingTime": 1473240,
+    "totalDistance": 4790800,
+    "totalMovingTime": 1482600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4766100,
-    "totalMovingTime": 1473240,
-    "count": 482
+    "totalDistance": 4790800,
+    "totalMovingTime": 1482600,
+    "count": 487
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312701,
+    "measuredDistanceKm": 312725.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21293745660",
+        "name": "Frühstücksservice",
+        "date": "December 10, 2026",
+        "distanceKm": 4.1,
+        "stats": [
+          "4.1 km",
+          "14:49",
+          "37 m"
+        ]
+      },
+      {
+        "athlete": "Silvio Lazzarin",
+        "athleteId": "139275594",
+        "activityId": "21293708849",
+        "name": "Allenamento mattutino",
+        "date": "December 10, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "22:28",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Cosima Renner",
         "athleteId": "32997490",
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21293525494",
-        "name": "Mobi und Stabi für den Start in den Tag 🧘🏻‍♂️🧘🏻‍♂️🧘🏻‍♂️ …",
-        "date": "December 10, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "19:28",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Silvio Lazzarin",
         "athleteId": "139275594",
         "activityId": "21293577803",
@@ -160,19 +173,6 @@
           "14.3 km",
           "1:15:14",
           "24 m"
-        ]
-      },
-      {
-        "athlete": "Justin Mwenda",
-        "athleteId": "160236798",
-        "activityId": "21293511263",
-        "name": "Morning Walk",
-        "date": "December 10, 2026",
-        "distanceKm": 6.5,
-        "stats": [
-          "6.5 km",
-          "1:23:05",
-          "141 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328498
+      "totalWithEstimatesKm": 328522.7
     }
   }
 }

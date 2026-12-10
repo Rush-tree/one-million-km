@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T12:30:53.887Z",
+  "generatedAt": "2026-12-10T13:00:59.290Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671361,
-    "percentComplete": 32.86,
+    "remainingKm": 671329,
+    "percentComplete": 32.87,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4907.4,
-    "thisWeekActivities": 509,
-    "thisWeekHours": 427,
-    "thisWeekElevationM": 33082,
+    "thisWeekKm": 4938.8,
+    "thisWeekActivities": 512,
+    "thisWeekHours": 429,
+    "thisWeekElevationM": 33290,
     "timesAroundEarth": 8.2,
     "percentToMoon": 85.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26990,
+  "totalActivities": 26993,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328639300,
-    "totalMovingTime": 93283367,
-    "totalElevation": 2407159.6
+    "totalDistance": 328670700,
+    "totalMovingTime": 93290507,
+    "totalElevation": 2407367.6
   },
   "monthStats": {
-    "totalDistance": 4907400,
-    "totalMovingTime": 1536540,
+    "totalDistance": 4938800,
+    "totalMovingTime": 1543680,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4907400,
-    "totalMovingTime": 1536540,
-    "count": 509
+    "totalDistance": 4938800,
+    "totalMovingTime": 1543680,
+    "count": 512
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312842.3,
+    "measuredDistanceKm": 312873.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21296707037",
+        "name": "Afternoon Walk",
+        "date": "December 10, 2026",
+        "distanceKm": 1.3,
+        "stats": [
+          "1.3 km",
+          "12:26",
+          "25 m"
+        ]
+      },
+      {
+        "athlete": "Alfonso Contreras Calderón",
+        "athleteId": "123434994",
+        "activityId": "21296759949",
+        "name": "Carrera a la hora del almuerzo",
+        "date": "December 10, 2026",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "55:24",
+          "129 m"
+        ]
+      },
       {
         "athlete": "Sascha Gebel",
         "athleteId": "19964716",
@@ -121,32 +147,6 @@
           "7.1 km",
           "35:54",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21296605906",
-        "name": "Mittagspaziergang",
-        "date": "December 10, 2026",
-        "distanceKm": 3.1,
-        "stats": [
-          "3.1 km",
-          "37:02",
-          "5 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21296030435",
-        "name": "Morning Walk",
-        "date": "December 10, 2026",
-        "distanceKm": 1.8,
-        "stats": [
-          "1.8 km",
-          "45:32",
-          "3 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Alex 3R",
-        "athleteId": "89054684",
-        "activityId": "21295980952",
-        "name": "Lauf am Morgen",
+        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
+        "athleteId": "12021648",
+        "activityId": "21296697391",
+        "name": "Terrific Tempo 🦬🔗🦂🏃🏾‍♂️‍➡️🚀😈",
         "date": "December 10, 2026",
-        "distanceKm": 17,
+        "distanceKm": 9,
         "stats": [
-          "17.0 km",
-          "1:29:10",
-          "44 m"
+          "9.0 km",
+          "41:35",
+          "14 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328639.3
+      "totalWithEstimatesKm": 328670.7
     }
   }
 }

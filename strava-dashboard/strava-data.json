@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T14:00:59.579Z",
+  "generatedAt": "2026-12-10T14:30:55.339Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671293,
+    "remainingKm": 671261,
     "percentComplete": 32.87,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4975.6,
-    "thisWeekActivities": 520,
-    "thisWeekHours": 434,
-    "thisWeekElevationM": 33395,
+    "thisWeekKm": 5006.7,
+    "thisWeekActivities": 524,
+    "thisWeekHours": 436,
+    "thisWeekElevationM": 33490,
     "timesAroundEarth": 8.2,
     "percentToMoon": 85.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27001,
+  "totalActivities": 27006,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328707500,
-    "totalMovingTime": 93308087,
-    "totalElevation": 2407472.6
+    "totalDistance": 328738600,
+    "totalMovingTime": 93316307,
+    "totalElevation": 2407567.6
   },
   "monthStats": {
-    "totalDistance": 4975600,
-    "totalMovingTime": 1561260,
+    "totalDistance": 5006700,
+    "totalMovingTime": 1569480,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4975600,
-    "totalMovingTime": 1561260,
-    "count": 520
+    "totalDistance": 5006700,
+    "totalMovingTime": 1569480,
+    "count": 524
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312910.5,
+    "measuredDistanceKm": 312941.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21297783479",
+        "name": "5 min Cool Down Ride with Robin Arzón",
+        "date": "December 10, 2026",
+        "distanceKm": 1.9,
+        "stats": [
+          "1.9 km",
+          "5:00",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21297736815",
+        "name": "30 min 80s Ride with Robin Arzón",
+        "date": "December 10, 2026",
+        "distanceKm": 11.8,
+        "stats": [
+          "11.8 km",
+          "30:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Jasper Mermans",
         "athleteId": "25786886",
@@ -126,19 +152,6 @@
       {
         "athlete": "James White",
         "athleteId": "81513205",
-        "activityId": "21297447652",
-        "name": "30 min Intervals Ride with Cody Rigsby",
-        "date": "December 10, 2026",
-        "distanceKm": 10.9,
-        "stats": [
-          "10.9 km",
-          "30:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
         "activityId": "21297466220",
         "name": "Morning Ride",
         "date": "December 10, 2026",
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
-        "athleteId": "78581066",
-        "activityId": "21297404636",
-        "name": "Gewichtstraining am Nachmittag",
+        "athlete": "Goro Shigeno",
+        "athleteId": "37029557",
+        "activityId": "21297746867",
+        "name": "Evening Walk",
         "date": "December 10, 2026",
-        "distanceKm": 0,
+        "distanceKm": 9.5,
         "stats": [
-          "0 km",
-          "1:12:52",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Cristian Stănciulescu",
-        "athleteId": "67352997",
-        "activityId": "21297355491",
-        "name": "Afternoon Walk",
-        "date": "December 10, 2026",
-        "distanceKm": 3.7,
-        "stats": [
-          "3.7 km",
-          "1:38:02",
-          "7 m"
+          "9.5 km",
+          "2:20:44",
+          "62 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328707.5
+      "totalWithEstimatesKm": 328738.6
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T20:00:57.230Z",
+  "generatedAt": "2026-12-10T20:30:55.617Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 670373,
-    "percentComplete": 32.96,
+    "remainingKm": 670350,
+    "percentComplete": 32.97,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 5895.3,
-    "thisWeekActivities": 604,
-    "thisWeekHours": 498,
-    "thisWeekElevationM": 38519,
+    "thisWeekKm": 5918.1,
+    "thisWeekActivities": 607,
+    "thisWeekHours": 501,
+    "thisWeekElevationM": 38558,
     "timesAroundEarth": 8.23,
     "percentToMoon": 85.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27086,
+  "totalActivities": 27089,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 329627200,
-    "totalMovingTime": 93540647,
-    "totalElevation": 2412596.6
+    "totalDistance": 329650000,
+    "totalMovingTime": 93550667,
+    "totalElevation": 2412635.6
   },
   "monthStats": {
-    "totalDistance": 5895300,
-    "totalMovingTime": 1793820,
+    "totalDistance": 5918100,
+    "totalMovingTime": 1803840,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5895300,
-    "totalMovingTime": 1793820,
-    "count": 604
+    "totalDistance": 5918100,
+    "totalMovingTime": 1803840,
+    "count": 607
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 313830.2,
+    "measuredDistanceKm": 313853,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21301093224",
+        "name": "🚴Ride to Renfo 🏋️‍♀️🌛",
+        "date": "December 10, 2026",
+        "distanceKm": 2.8,
+        "stats": [
+          "2.8 km",
+          "8:03",
+          "7 m"
+        ]
+      },
+      {
+        "athlete": "Hanna Greß",
+        "athleteId": "75797079",
+        "activityId": "21301334942",
+        "name": "Zwift - Tempus Fugit in Watopia",
+        "date": "December 10, 2026",
+        "distanceKm": 19.9,
+        "stats": [
+          "19.9 km",
+          "42:29",
+          "32 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -134,32 +160,6 @@
           "9.4 km",
           "56:33",
           "74 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21300599013",
-        "name": "Abendlauf",
-        "date": "December 10, 2026",
-        "distanceKm": 10.4,
-        "stats": [
-          "10.4 km",
-          "1:07:22",
-          "106 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21300656885",
-        "name": "Weihnachtsmarkt in Dresden",
-        "date": "December 10, 2026",
-        "distanceKm": 11.8,
-        "stats": [
-          "11.8 km",
-          "9:07:15",
-          "29 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 329627.2
+      "totalWithEstimatesKm": 329650
     }
   }
 }

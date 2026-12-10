@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T06:30:53.079Z",
+  "generatedAt": "2026-12-10T07:00:58.609Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671477,
+    "remainingKm": 671457,
     "percentComplete": 32.85,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4790.8,
-    "thisWeekActivities": 487,
-    "thisWeekHours": 412,
-    "thisWeekElevationM": 31888,
+    "thisWeekKm": 4811,
+    "thisWeekActivities": 491,
+    "thisWeekHours": 414,
+    "thisWeekElevationM": 31968,
     "timesAroundEarth": 8.2,
     "percentToMoon": 85.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26967,
+  "totalActivities": 26971,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328522700,
-    "totalMovingTime": 93229427,
-    "totalElevation": 2405965.6
+    "totalDistance": 328542900,
+    "totalMovingTime": 93235967,
+    "totalElevation": 2406045.6
   },
   "monthStats": {
-    "totalDistance": 4790800,
-    "totalMovingTime": 1482600,
+    "totalDistance": 4811000,
+    "totalMovingTime": 1489140,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4790800,
-    "totalMovingTime": 1482600,
-    "count": 487
+    "totalDistance": 4811000,
+    "totalMovingTime": 1489140,
+    "count": 491
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312725.7,
+    "measuredDistanceKm": 312745.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21293844149",
+        "name": "🚴 V-Taf >>> 👔",
+        "date": "December 10, 2026",
+        "distanceKm": 6.7,
+        "stats": [
+          "6.7 km",
+          "19:03",
+          "13 m"
+        ]
+      },
       {
         "athlete": "Benny Pos",
         "athleteId": "85148884",
@@ -121,6 +134,19 @@
           "4.1 km",
           "14:49",
           "37 m"
+        ]
+      },
+      {
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21293933326",
+        "name": "Spaziergang am Morgen",
+        "date": "December 10, 2026",
+        "distanceKm": 3.2,
+        "stats": [
+          "3.2 km",
+          "33:44",
+          "52 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "50:45",
           "112 m"
         ]
-      },
-      {
-        "athlete": "André Brune",
-        "athleteId": "4536289",
-        "activityId": "21293644930",
-        "name": "☁ Gravel-Fahrt am Morgen",
-        "date": "December 10, 2026",
-        "distanceKm": 22.3,
-        "stats": [
-          "22.3 km",
-          "50:01",
-          "38 m"
-        ]
-      },
-      {
-        "athlete": "Silvio Lazzarin",
-        "athleteId": "139275594",
-        "activityId": "21293577803",
-        "name": "Corsa con Sprint",
-        "date": "December 10, 2026",
-        "distanceKm": 14.3,
-        "stats": [
-          "14.3 km",
-          "1:15:14",
-          "24 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328522.7
+      "totalWithEstimatesKm": 328542.9
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T05:30:47.794Z",
+  "generatedAt": "2026-12-10T06:00:56.595Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 671561,
-    "percentComplete": 32.84,
+    "remainingKm": 671502,
+    "percentComplete": 32.85,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 4707.4,
-    "thisWeekActivities": 478,
-    "thisWeekHours": 405,
-    "thisWeekElevationM": 31449,
+    "thisWeekKm": 4766.1,
+    "thisWeekActivities": 482,
+    "thisWeekHours": 409,
+    "thisWeekElevationM": 31623,
     "timesAroundEarth": 8.2,
-    "percentToMoon": 85.4,
+    "percentToMoon": 85.5,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 85.4,
-        "text": "85.4% of the way to the Moon",
+        "value": 85.5,
+        "text": "85.5% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 26958,
+  "totalActivities": 26962,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 328439300,
-    "totalMovingTime": 93205847,
-    "totalElevation": 2405526.6
+    "totalDistance": 328498000,
+    "totalMovingTime": 93220067,
+    "totalElevation": 2405700.6
   },
   "monthStats": {
-    "totalDistance": 4707400,
-    "totalMovingTime": 1459020,
+    "totalDistance": 4766100,
+    "totalMovingTime": 1473240,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4707400,
-    "totalMovingTime": 1459020,
-    "count": 478
+    "totalDistance": 4766100,
+    "totalMovingTime": 1473240,
+    "count": 482
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 312642.3,
+    "measuredDistanceKm": 312701,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Cosima Renner",
+        "athleteId": "32997490",
+        "activityId": "21293664632",
+        "name": "Zwift - California Dreamin' in Watopia",
+        "date": "December 10, 2026",
+        "distanceKm": 22,
+        "stats": [
+          "22.0 km",
+          "50:45",
+          "112 m"
+        ]
+      },
+      {
+        "athlete": "André Brune",
+        "athleteId": "4536289",
+        "activityId": "21293644930",
+        "name": "☁ Gravel-Fahrt am Morgen",
+        "date": "December 10, 2026",
+        "distanceKm": 22.3,
+        "stats": [
+          "22.3 km",
+          "50:01",
+          "38 m"
+        ]
+      },
       {
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
@@ -124,29 +150,16 @@
         ]
       },
       {
-        "athlete": "Louis Mwanja",
-        "athleteId": "14992965",
-        "activityId": "21293493339",
-        "name": "Morning Ride",
+        "athlete": "Silvio Lazzarin",
+        "athleteId": "139275594",
+        "activityId": "21293577803",
+        "name": "Corsa con Sprint",
         "date": "December 10, 2026",
-        "distanceKm": 1.5,
+        "distanceKm": 14.3,
         "stats": [
-          "1.5 km",
-          "8:13",
-          "8 m"
-        ]
-      },
-      {
-        "athlete": "Louis Mwanja",
-        "athleteId": "14992965",
-        "activityId": "21293493331",
-        "name": "Morning Weight Training",
-        "date": "December 10, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "23:51",
-          "0 m"
+          "14.3 km",
+          "1:15:14",
+          "24 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "6.5 km",
           "1:23:05",
           "141 m"
-        ]
-      },
-      {
-        "athlete": "Amit Zadka",
-        "athleteId": "25927820",
-        "activityId": "21293426551",
-        "name": "Morning Run",
-        "date": "December 10, 2026",
-        "distanceKm": 12.3,
-        "stats": [
-          "12.3 km",
-          "1:15:45",
-          "22 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 328439.3
+      "totalWithEstimatesKm": 328498
     }
   }
 }

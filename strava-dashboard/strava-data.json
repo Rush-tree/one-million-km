@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T16:00:57.839Z",
+  "generatedAt": "2026-12-11T16:30:54.010Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 669140,
+    "remainingKm": 669148,
     "percentComplete": 33.09,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 7128.6,
-    "thisWeekActivities": 727,
-    "thisWeekHours": 605,
-    "thisWeekElevationM": 47169,
+    "thisWeekKm": 7119.8,
+    "thisWeekActivities": 733,
+    "thisWeekHours": 606,
+    "thisWeekElevationM": 47521,
     "timesAroundEarth": 8.26,
     "percentToMoon": 86.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27211,
+  "totalActivities": 27218,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 330860500,
-    "totalMovingTime": 93923867,
-    "totalElevation": 2421246.6
+    "totalDistance": 330851700,
+    "totalMovingTime": 93929447,
+    "totalElevation": 2421598.6
   },
   "monthStats": {
-    "totalDistance": 7128600,
-    "totalMovingTime": 2177040,
+    "totalDistance": 7119800,
+    "totalMovingTime": 2182620,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7128600,
-    "totalMovingTime": 2177040,
-    "count": 727
+    "totalDistance": 7119800,
+    "totalMovingTime": 2182620,
+    "count": 733
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 315063.5,
+    "measuredDistanceKm": 315054.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "conny tonder",
+        "athleteId": "66434073",
+        "activityId": "21309899105",
+        "name": "Zwift - Fine and Sandy in Makuri Islands",
+        "date": "December 11, 2026",
+        "distanceKm": 5.2,
+        "stats": [
+          "5.2 km",
+          "13:04",
+          "36 m"
+        ]
+      },
+      {
+        "athlete": "Hanna Greß",
+        "athleteId": "75797079",
+        "activityId": "21310017424",
+        "name": "Lauf am Nachmittag",
+        "date": "December 11, 2026",
+        "distanceKm": 7.1,
+        "stats": [
+          "7.1 km",
+          "38:48",
+          "89 m"
+        ]
+      },
       {
         "athlete": "conny tonder",
         "athleteId": "66434073",
@@ -121,32 +147,6 @@
           "6.9 km",
           "15:44",
           "29 m"
-        ]
-      },
-      {
-        "athlete": "David Rondon",
-        "athleteId": "1002628",
-        "activityId": "21309735588",
-        "name": "Ettermiddag med sykkeltur",
-        "date": "December 11, 2026",
-        "distanceKm": 6.3,
-        "stats": [
-          "6.3 km",
-          "50:53",
-          "84 m"
-        ]
-      },
-      {
-        "athlete": "André Brune",
-        "athleteId": "4536289",
-        "activityId": "21309576550",
-        "name": "☀ Gravel-Fahrt am Nachmittag",
-        "date": "December 11, 2026",
-        "distanceKm": 22.4,
-        "stats": [
-          "22.4 km",
-          "1:03:44",
-          "65 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Alois Petrausch",
-        "athleteId": "40799429",
-        "activityId": "21309718875",
-        "name": "Schwimmen am Nachmittag",
+        "athlete": "Nico Hoßfeld",
+        "athleteId": "177308499",
+        "activityId": "21309903057",
+        "name": "90min Grundlage",
         "date": "December 11, 2026",
-        "distanceKm": 0.6,
+        "distanceKm": 17.2,
         "stats": [
-          "0.6 km",
-          "2:10:27",
-          "0 m"
+          "17.2 km",
+          "1:57:25",
+          "43 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 330860.5
+      "totalWithEstimatesKm": 330851.7
     }
   }
 }

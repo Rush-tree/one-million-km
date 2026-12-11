@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T06:00:55.587Z",
+  "generatedAt": "2026-12-11T06:30:47.115Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 670041,
+    "remainingKm": 670035,
     "percentComplete": 33,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6226.7,
-    "thisWeekActivities": 637,
-    "thisWeekHours": 531,
-    "thisWeekElevationM": 39779,
+    "thisWeekKm": 6233.5,
+    "thisWeekActivities": 640,
+    "thisWeekHours": 532,
+    "thisWeekElevationM": 39848,
     "timesAroundEarth": 8.23,
     "percentToMoon": 85.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27120,
+  "totalActivities": 27123,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 329958600,
-    "totalMovingTime": 93657467,
-    "totalElevation": 2413856.6
+    "totalDistance": 329965400,
+    "totalMovingTime": 93660647,
+    "totalElevation": 2413925.6
   },
   "monthStats": {
-    "totalDistance": 6226700,
-    "totalMovingTime": 1910640,
+    "totalDistance": 6233500,
+    "totalMovingTime": 1913820,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6226700,
-    "totalMovingTime": 1910640,
-    "count": 637
+    "totalDistance": 6233500,
+    "totalMovingTime": 1913820,
+    "count": 640
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 314161.6,
+    "measuredDistanceKm": 314168.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21305022155",
+        "name": "Gravel",
+        "date": "December 11, 2026",
+        "distanceKm": 3.5,
+        "stats": [
+          "3.5 km",
+          "12:34",
+          "17 m"
+        ]
+      },
+      {
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21305009687",
+        "name": "Spaziergang am Morgen",
+        "date": "December 11, 2026",
+        "distanceKm": 3.2,
+        "stats": [
+          "3.2 km",
+          "32:34",
+          "52 m"
+        ]
+      },
       {
         "athlete": "Justin Mwenda",
         "athleteId": "160236798",
@@ -148,32 +174,6 @@
           "1:14:45",
           "2 m"
         ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21304500586",
-        "name": "Friday Morning HIIT",
-        "date": "December 11, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "24:43",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21304378093",
-        "name": "Morning Ride on Hercules Cycle .🚴🚴😊😊",
-        "date": "December 11, 2026",
-        "distanceKm": 15.4,
-        "stats": [
-          "15.4 km",
-          "1:49:42",
-          "58 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 329958.6
+      "totalWithEstimatesKm": 329965.4
     }
   }
 }

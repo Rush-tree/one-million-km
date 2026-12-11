@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T08:00:58.265Z",
+  "generatedAt": "2026-12-11T08:30:51.229Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 669820,
+    "remainingKm": 669816,
     "percentComplete": 33.02,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6448.4,
-    "thisWeekActivities": 656,
+    "thisWeekKm": 6452,
+    "thisWeekActivities": 658,
     "thisWeekHours": 544,
-    "thisWeekElevationM": 41169,
+    "thisWeekElevationM": 41201,
     "timesAroundEarth": 8.24,
     "percentToMoon": 85.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27139,
+  "totalActivities": 27141,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 330180300,
-    "totalMovingTime": 93705887,
-    "totalElevation": 2415246.6
+    "totalDistance": 330183900,
+    "totalMovingTime": 93706907,
+    "totalElevation": 2415278.6
   },
   "monthStats": {
-    "totalDistance": 6448400,
-    "totalMovingTime": 1959060,
+    "totalDistance": 6452000,
+    "totalMovingTime": 1960080,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6448400,
-    "totalMovingTime": 1959060,
-    "count": 656
+    "totalDistance": 6452000,
+    "totalMovingTime": 1960080,
+    "count": 658
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 314383.3,
+    "measuredDistanceKm": 314386.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21305642761",
+        "name": "Morning Workout",
+        "date": "December 11, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "6:42",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21305592948",
+        "name": "Pendel Baustelle",
+        "date": "December 11, 2026",
+        "distanceKm": 3.6,
+        "stats": [
+          "3.6 km",
+          "12:05",
+          "32 m"
+        ]
+      },
       {
         "athlete": "Benny Pos",
         "athleteId": "85148884",
@@ -121,32 +147,6 @@
           "3.2 km",
           "10:18",
           "21 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21305294272",
-        "name": "Yoga am Morgen",
-        "date": "December 11, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "19:29",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21305279454",
-        "name": "Zwift - Beach Island Loop in Watopia",
-        "date": "December 11, 2026",
-        "distanceKm": 13.1,
-        "stats": [
-          "13.1 km",
-          "27:28",
-          "49 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 330180.3
+      "totalWithEstimatesKm": 330183.9
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T13:30:54.070Z",
+  "generatedAt": "2026-12-11T14:00:56.600Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 669575,
+    "remainingKm": 669554,
     "percentComplete": 33.04,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6693.4,
-    "thisWeekActivities": 688,
-    "thisWeekHours": 569,
-    "thisWeekElevationM": 44516,
+    "thisWeekKm": 6713.7,
+    "thisWeekActivities": 692,
+    "thisWeekHours": 572,
+    "thisWeekElevationM": 44669,
     "timesAroundEarth": 8.25,
     "percentToMoon": 86,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27172,
+  "totalActivities": 27176,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 330425300,
-    "totalMovingTime": 93795107,
-    "totalElevation": 2418593.6
+    "totalDistance": 330445600,
+    "totalMovingTime": 93805847,
+    "totalElevation": 2418746.6
   },
   "monthStats": {
-    "totalDistance": 6693400,
-    "totalMovingTime": 2048280,
+    "totalDistance": 6713700,
+    "totalMovingTime": 2059020,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6693400,
-    "totalMovingTime": 2048280,
-    "count": 688
+    "totalDistance": 6713700,
+    "totalMovingTime": 2059020,
+    "count": 692
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 314628.3,
+    "measuredDistanceKm": 314648.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21308414559",
+        "name": "Pedalada matinal",
+        "date": "December 11, 2026",
+        "distanceKm": 2.8,
+        "stats": [
+          "2.8 km",
+          "8:38",
+          "7 m"
+        ]
+      },
+      {
+        "athlete": "Cathi Caesar",
+        "athleteId": "74482280",
+        "activityId": "21308608190",
+        "name": "6x400m in ca 4:23min/km,200m Trabpause",
+        "date": "December 11, 2026",
+        "distanceKm": 6.7,
+        "stats": [
+          "6.7 km",
+          "35:38",
+          "47 m"
+        ]
+      },
       {
         "athlete": "Philip Quirin",
         "athleteId": "103469042",
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21307573181",
-        "name": "Lunch Walk",
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21308619200",
+        "name": "Weihnachtsmarkt in Moritzburg",
         "date": "December 11, 2026",
-        "distanceKm": 2.4,
+        "distanceKm": 6.4,
         "stats": [
-          "2.4 km",
-          "34:01",
-          "15 m"
-        ]
-      },
-      {
-        "athlete": "Bärbel Unser",
-        "athleteId": "73612084",
-        "activityId": "21307351010",
-        "name": "Mittagspaziergang",
-        "date": "December 11, 2026",
-        "distanceKm": 2.5,
-        "stats": [
-          "2.5 km",
-          "30:06",
-          "52 m"
-        ]
-      },
-      {
-        "athlete": "Gemütlicher Radler (Loud Hub Safes Lives)",
-        "athleteId": "129712916",
-        "activityId": "21307371805",
-        "name": "Spaziergang am Mittag",
-        "date": "December 11, 2026",
-        "distanceKm": 4.5,
-        "stats": [
-          "4.5 km",
-          "1:05:47",
-          "8 m"
+          "6.4 km",
+          "4:20:54",
+          "19 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 330425.3
+      "totalWithEstimatesKm": 330445.6
     }
   }
 }

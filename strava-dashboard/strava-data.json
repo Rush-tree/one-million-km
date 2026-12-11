@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T11:00:57.932Z",
+  "generatedAt": "2026-12-11T11:30:50.771Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 669752,
-    "percentComplete": 33.02,
+    "remainingKm": 669742,
+    "percentComplete": 33.03,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6516.3,
-    "thisWeekActivities": 671,
-    "thisWeekHours": 555,
-    "thisWeekElevationM": 41928,
+    "thisWeekKm": 6526.5,
+    "thisWeekActivities": 675,
+    "thisWeekHours": 557,
+    "thisWeekElevationM": 42124,
     "timesAroundEarth": 8.24,
     "percentToMoon": 85.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27155,
+  "totalActivities": 27159,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 330248200,
-    "totalMovingTime": 93743927,
-    "totalElevation": 2416005.6
+    "totalDistance": 330258400,
+    "totalMovingTime": 93753167,
+    "totalElevation": 2416201.6
   },
   "monthStats": {
-    "totalDistance": 6516300,
-    "totalMovingTime": 1997100,
+    "totalDistance": 6526500,
+    "totalMovingTime": 2006340,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6516300,
-    "totalMovingTime": 1997100,
-    "count": 671
+    "totalDistance": 6526500,
+    "totalMovingTime": 2006340,
+    "count": 675
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 314451.2,
+    "measuredDistanceKm": 314461.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21306872179",
+        "name": "Corrida com o apollo",
+        "date": "December 11, 2026",
+        "distanceKm": 0.5,
+        "stats": [
+          "0.5 km",
+          "3:56",
+          "4 m"
+        ]
+      },
+      {
+        "athlete": "Gisbert Drumm",
+        "athleteId": "10905376",
+        "activityId": "21307052489",
+        "name": "Mittagslauf",
+        "date": "December 11, 2026",
+        "distanceKm": 8,
+        "stats": [
+          "8.0 km",
+          "49:59",
+          "143 m"
+        ]
+      },
       {
         "athlete": "Ricardo Ferre",
         "athleteId": "45223374",
@@ -124,16 +150,16 @@
         ]
       },
       {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21306705871",
-        "name": "Traillauf am Morgen",
+        "athlete": "Ulf Nuglisch",
+        "athleteId": "62746305",
+        "activityId": "21306891690",
+        "name": "Kraft Ausdauer",
         "date": "December 11, 2026",
-        "distanceKm": 8.2,
+        "distanceKm": 0,
         "stats": [
-          "8.2 km",
-          "39:08",
-          "38 m"
+          "0 km",
+          "1:16:50",
+          "0 m"
         ]
       },
       {
@@ -147,32 +173,6 @@
           "5.7 km",
           "1:17:52",
           "108 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21306632739",
-        "name": "Zwift - Endurance With Cadence Kicks",
-        "date": "December 11, 2026",
-        "distanceKm": 26.9,
-        "stats": [
-          "26.9 km",
-          "1:09:07",
-          "360 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21306444663",
-        "name": "Morning Walk",
-        "date": "December 11, 2026",
-        "distanceKm": 3.1,
-        "stats": [
-          "3.1 km",
-          "48:21",
-          "17 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 330248.2
+      "totalWithEstimatesKm": 330258.4
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T06:30:47.115Z",
+  "generatedAt": "2026-12-11T07:00:59.367Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 670035,
+    "remainingKm": 669979,
     "percentComplete": 33,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6233.5,
-    "thisWeekActivities": 640,
-    "thisWeekHours": 532,
-    "thisWeekElevationM": 39848,
-    "timesAroundEarth": 8.23,
-    "percentToMoon": 85.8,
+    "thisWeekKm": 6289.1,
+    "thisWeekActivities": 644,
+    "thisWeekHours": 535,
+    "thisWeekElevationM": 40130,
+    "timesAroundEarth": 8.24,
+    "percentToMoon": 85.9,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 85.8,
-        "text": "85.8% of the way to the Moon",
+        "value": 85.9,
+        "text": "85.9% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27123,
+  "totalActivities": 27127,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 329965400,
-    "totalMovingTime": 93660647,
-    "totalElevation": 2413925.6
+    "totalDistance": 330021000,
+    "totalMovingTime": 93672887,
+    "totalElevation": 2414207.6
   },
   "monthStats": {
-    "totalDistance": 6233500,
-    "totalMovingTime": 1913820,
+    "totalDistance": 6289100,
+    "totalMovingTime": 1926060,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6233500,
-    "totalMovingTime": 1913820,
-    "count": 640
+    "totalDistance": 6289100,
+    "totalMovingTime": 1926060,
+    "count": 644
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 314168.4,
+    "measuredDistanceKm": 314224,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -114,13 +114,26 @@
         "athlete": "Benny Pos",
         "athleteId": "85148884",
         "activityId": "21305022155",
-        "name": "Gravel",
+        "name": "Frühstücksservice",
         "date": "December 11, 2026",
         "distanceKm": 3.5,
         "stats": [
           "3.5 km",
           "12:34",
           "17 m"
+        ]
+      },
+      {
+        "athlete": "Lara WSM",
+        "athleteId": "143255915",
+        "activityId": "21305079200",
+        "name": "Morning Yoga 🌑🌒",
+        "date": "December 11, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "28:24",
+          "0 m"
         ]
       },
       {
@@ -137,16 +150,16 @@
         ]
       },
       {
-        "athlete": "Justin Mwenda",
-        "athleteId": "160236798",
-        "activityId": "21304729048",
-        "name": "Morning Walk",
+        "athlete": "Amit Zadka",
+        "athleteId": "25927820",
+        "activityId": "21305137679",
+        "name": "Morning Run",
         "date": "December 11, 2026",
-        "distanceKm": 5.7,
+        "distanceKm": 23.5,
         "stats": [
-          "5.7 km",
-          "1:10:57",
-          "104 m"
+          "23.5 km",
+          "2:16:25",
+          "110 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "11.1 km",
           "1:44:53",
           "210 m"
-        ]
-      },
-      {
-        "athlete": "Brad Miyasato",
-        "athleteId": "53406668",
-        "activityId": "21304589997",
-        "name": "Walk home from dinner & village fest - LAFR streak day 10",
-        "date": "December 10, 2026",
-        "distanceKm": 5.8,
-        "stats": [
-          "5.8 km",
-          "1:14:45",
-          "2 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 329965.4
+      "totalWithEstimatesKm": 330021
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T07:00:59.367Z",
+  "generatedAt": "2026-12-11T07:30:54.008Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 669979,
-    "percentComplete": 33,
+    "remainingKm": 669827,
+    "percentComplete": 33.02,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 6289.1,
-    "thisWeekActivities": 644,
-    "thisWeekHours": 535,
-    "thisWeekElevationM": 40130,
+    "thisWeekKm": 6441.6,
+    "thisWeekActivities": 653,
+    "thisWeekHours": 544,
+    "thisWeekElevationM": 41143,
     "timesAroundEarth": 8.24,
     "percentToMoon": 85.9,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 49.6,
-        "text": "49.6× the length of the Nile",
+        "value": 49.7,
+        "text": "49.7× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27127,
+  "totalActivities": 27136,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 330021000,
-    "totalMovingTime": 93672887,
-    "totalElevation": 2414207.6
+    "totalDistance": 330173500,
+    "totalMovingTime": 93704747,
+    "totalElevation": 2415220.6
   },
   "monthStats": {
-    "totalDistance": 6289100,
-    "totalMovingTime": 1926060,
+    "totalDistance": 6441600,
+    "totalMovingTime": 1957920,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6289100,
-    "totalMovingTime": 1926060,
-    "count": 644
+    "totalDistance": 6441600,
+    "totalMovingTime": 1957920,
+    "count": 653
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 314224,
+    "measuredDistanceKm": 314376.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21305022155",
-        "name": "Frühstücksservice",
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21305294272",
+        "name": "Yoga am Morgen",
         "date": "December 11, 2026",
-        "distanceKm": 3.5,
+        "distanceKm": 0,
         "stats": [
-          "3.5 km",
-          "12:34",
-          "17 m"
+          "0 km",
+          "19:29",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21305279454",
+        "name": "Zwift - Beach Island Loop in Watopia",
+        "date": "December 11, 2026",
+        "distanceKm": 13.1,
+        "stats": [
+          "13.1 km",
+          "27:28",
+          "49 m"
+        ]
+      },
+      {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21305224227",
+        "name": "Sykkeltur om morgenen",
+        "date": "December 11, 2026",
+        "distanceKm": 4.4,
+        "stats": [
+          "4.4 km",
+          "18:27",
+          "80 m"
         ]
       },
       {
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21305009687",
-        "name": "Spaziergang am Morgen",
-        "date": "December 11, 2026",
-        "distanceKm": 3.2,
-        "stats": [
-          "3.2 km",
-          "32:34",
-          "52 m"
-        ]
-      },
-      {
         "athlete": "Amit Zadka",
         "athleteId": "25927820",
         "activityId": "21305137679",
@@ -160,19 +173,6 @@
           "23.5 km",
           "2:16:25",
           "110 m"
-        ]
-      },
-      {
-        "athlete": "Louis Mwanja",
-        "athleteId": "14992965",
-        "activityId": "21304784283",
-        "name": "Morning Run",
-        "date": "December 11, 2026",
-        "distanceKm": 11.1,
-        "stats": [
-          "11.1 km",
-          "1:44:53",
-          "210 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 330021
+      "totalWithEstimatesKm": 330173.5
     }
   }
 }

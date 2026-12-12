@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T19:00:57.480Z",
+  "generatedAt": "2026-12-12T19:30:48.857Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 666887,
-    "percentComplete": 33.31,
+    "remainingKm": 666842,
+    "percentComplete": 33.32,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 9381.3,
-    "thisWeekActivities": 933,
-    "thisWeekHours": 798,
-    "thisWeekElevationM": 64679,
+    "thisWeekKm": 9425.7,
+    "thisWeekActivities": 937,
+    "thisWeekHours": 801,
+    "thisWeekElevationM": 64796,
     "timesAroundEarth": 8.31,
     "percentToMoon": 86.7,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27419,
+  "totalActivities": 27423,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 333113200,
-    "totalMovingTime": 94619087,
-    "totalElevation": 2438756.6
+    "totalDistance": 333157600,
+    "totalMovingTime": 94628687,
+    "totalElevation": 2438873.6
   },
   "monthStats": {
-    "totalDistance": 9381300,
-    "totalMovingTime": 2872260,
+    "totalDistance": 9425700,
+    "totalMovingTime": 2881860,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9381300,
-    "totalMovingTime": 2872260,
-    "count": 933
+    "totalDistance": 9425700,
+    "totalMovingTime": 2881860,
+    "count": 937
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 317316.2,
+    "measuredDistanceKm": 317360.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21323482569",
+        "name": "Blackroll Compression Boots 2.0 🧘🏻‍♂️🧘🏻‍♂️🧘🏻‍♂️ …",
+        "date": "December 12, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "33:04",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -137,16 +150,16 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21323075093",
-        "name": "Afternoon Walk",
+        "athlete": "Manuel Zamora",
+        "athleteId": "27178448",
+        "activityId": "21323543537",
+        "name": "Caminata a la hora del almuerzo",
         "date": "December 12, 2026",
-        "distanceKm": 1.3,
+        "distanceKm": 2.8,
         "stats": [
-          "1.3 km",
-          "24:21",
-          "7 m"
+          "2.8 km",
+          "39:38",
+          "19 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "3.0 km",
           "3:58:44",
           "41 m"
-        ]
-      },
-      {
-        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-        "athleteId": "12021648",
-        "activityId": "21323075638",
-        "name": "Afternoon Walk 🐶🎄🦌🏃🏾‍♂️‍➡️🔗💙🤍❤️",
-        "date": "December 12, 2026",
-        "distanceKm": 3.7,
-        "stats": [
-          "3.7 km",
-          "1:00:17",
-          "83 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 333113.2
+      "totalWithEstimatesKm": 333157.6
     }
   }
 }

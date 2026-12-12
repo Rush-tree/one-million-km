@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-12T15:00:55.541Z",
+  "generatedAt": "2026-12-12T15:30:47.007Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 667608,
-    "percentComplete": 33.24,
+    "remainingKm": 667496,
+    "percentComplete": 33.25,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
     "weeksToGoal": 45,
-    "projectedDate": "2027-10-22",
+    "projectedDate": "2027-10-21",
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 8660.2,
-    "thisWeekActivities": 873,
-    "thisWeekHours": 752,
-    "thisWeekElevationM": 60096,
-    "timesAroundEarth": 8.29,
+    "thisWeekKm": 8772.2,
+    "thisWeekActivities": 880,
+    "thisWeekHours": 762,
+    "thisWeekElevationM": 61819,
+    "timesAroundEarth": 8.3,
     "percentToMoon": 86.5,
     "comparisons": [
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27359,
+  "totalActivities": 27366,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 332392100,
-    "totalMovingTime": 94455347,
-    "totalElevation": 2434173.6
+    "totalDistance": 332504100,
+    "totalMovingTime": 94488827,
+    "totalElevation": 2435896.6
   },
   "monthStats": {
-    "totalDistance": 8660200,
-    "totalMovingTime": 2708520,
+    "totalDistance": 8772200,
+    "totalMovingTime": 2742000,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8660200,
-    "totalMovingTime": 2708520,
-    "count": 873
+    "totalDistance": 8772200,
+    "totalMovingTime": 2742000,
+    "count": 880
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 316595.1,
+    "measuredDistanceKm": 316707.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Gisbert Drumm",
-        "athleteId": "10905376",
-        "activityId": "21320434896",
-        "name": "Gravel-Fahrt am Nachmittag",
+        "athlete": "Manuel Zamora",
+        "athleteId": "27178448",
+        "activityId": "21320874483",
+        "name": "Caminata por la mañana",
         "date": "December 12, 2026",
-        "distanceKm": 15,
+        "distanceKm": 0.4,
         "stats": [
-          "15.0 km",
-          "44:48",
-          "208 m"
+          "0.4 km",
+          "4:34",
+          "4 m"
+        ]
+      },
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21320811381",
+        "name": "Musculação matinal",
+        "date": "December 12, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:01:18",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Ulf Nuglisch",
+        "athleteId": "62746305",
+        "activityId": "21320821381",
+        "name": "Stand-up-Paddeln am Nachmittag",
+        "date": "December 12, 2026",
+        "distanceKm": 13,
+        "stats": [
+          "13.0 km",
+          "1:18:52",
+          "3 m"
         ]
       },
       {
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Dirk Mang",
-        "athleteId": "60711719",
-        "activityId": "21320210360",
-        "name": "E-Bike-Fahrt zur Mittagszeit",
-        "date": "December 12, 2026",
-        "distanceKm": 38.3,
-        "stats": [
-          "38.3 km",
-          "3:21:13",
-          "238 m"
-        ]
-      },
-      {
         "athlete": "Christopher Griebenouw 🇿🇦🏃🏻‍♂️👟🏌🏻⛳",
         "athleteId": "28746307",
         "activityId": "21320778576",
@@ -160,19 +173,6 @@
           "13.4 km",
           "4:42:48",
           "218 m"
-        ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21320144734",
-        "name": "90min Zone 2",
-        "date": "December 12, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:30:01",
-          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 332392.1
+      "totalWithEstimatesKm": 332504.1
     }
   }
 }

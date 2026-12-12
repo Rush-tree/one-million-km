@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T19:30:48.857Z",
+  "generatedAt": "2026-12-12T20:00:53.743Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 666842,
+    "remainingKm": 666822,
     "percentComplete": 33.32,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 9425.7,
-    "thisWeekActivities": 937,
-    "thisWeekHours": 801,
-    "thisWeekElevationM": 64796,
+    "thisWeekKm": 9445.7,
+    "thisWeekActivities": 940,
+    "thisWeekHours": 803,
+    "thisWeekElevationM": 64887,
     "timesAroundEarth": 8.31,
     "percentToMoon": 86.7,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27423,
+  "totalActivities": 27427,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 333157600,
-    "totalMovingTime": 94628687,
-    "totalElevation": 2438873.6
+    "totalDistance": 333177600,
+    "totalMovingTime": 94639367,
+    "totalElevation": 2438964.6
   },
   "monthStats": {
-    "totalDistance": 9425700,
-    "totalMovingTime": 2881860,
+    "totalDistance": 9445700,
+    "totalMovingTime": 2892540,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9425700,
-    "totalMovingTime": 2881860,
-    "count": 937
+    "totalDistance": 9445700,
+    "totalMovingTime": 2892540,
+    "count": 940
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 317360.6,
+    "measuredDistanceKm": 317380.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Travis Woulfe",
+        "athleteId": "24823170",
+        "activityId": "21323808725",
+        "name": "Morning Walk",
+        "date": "December 12, 2026",
+        "distanceKm": 4.2,
+        "stats": [
+          "4.2 km",
+          "59:07",
+          "2 m"
+        ]
+      },
       {
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21323172509",
-        "name": "Evening Workout",
+        "athlete": "Georg Weinig",
+        "athleteId": "166650923",
+        "activityId": "21323766635",
+        "name": "Laufkallender Tag 12",
         "date": "December 12, 2026",
-        "distanceKm": 0,
+        "distanceKm": 12,
         "stats": [
-          "0 km",
-          "20:18",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "conny tonder",
-        "athleteId": "66434073",
-        "activityId": "21323160974",
-        "name": "Zwift - Grand Central Circuit in New York",
-        "date": "December 12, 2026",
-        "distanceKm": 7.1,
-        "stats": [
-          "7.1 km",
-          "21:53",
-          "145 m"
+          "12.0 km",
+          "1:16:57",
+          "81 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21323214206",
-        "name": "Weihnachtsmarkt in Beilstein",
+        "athlete": "Aparna Rajeev Thekke Kurungott",
+        "athleteId": "1791686294",
+        "activityId": "21323604136",
+        "name": "Evening Walk",
         "date": "December 12, 2026",
-        "distanceKm": 3,
+        "distanceKm": 3.6,
         "stats": [
-          "3.0 km",
-          "3:58:44",
-          "41 m"
+          "3.6 km",
+          "1:35:06",
+          "8 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 333157.6
+      "totalWithEstimatesKm": 333177.6
     }
   }
 }

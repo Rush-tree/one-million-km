@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T07:30:47.976Z",
+  "generatedAt": "2026-12-13T08:00:57.962Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 666524,
+    "remainingKm": 666480,
     "percentComplete": 33.35,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 9744.4,
-    "thisWeekActivities": 964,
-    "thisWeekHours": 829,
-    "thisWeekElevationM": 66859,
+    "thisWeekKm": 9787.9,
+    "thisWeekActivities": 966,
+    "thisWeekHours": 830,
+    "thisWeekElevationM": 66928,
     "timesAroundEarth": 8.32,
     "percentToMoon": 86.8,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 50.1,
-        "text": "50.1× the length of the Nile",
+        "value": 50.2,
+        "text": "50.2× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27451,
+  "totalActivities": 27453,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 333476300,
-    "totalMovingTime": 94731467,
-    "totalElevation": 2440936.6
+    "totalDistance": 333519800,
+    "totalMovingTime": 94736447,
+    "totalElevation": 2441005.6
   },
   "monthStats": {
-    "totalDistance": 9744400,
-    "totalMovingTime": 2984640,
+    "totalDistance": 9787900,
+    "totalMovingTime": 2989620,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9744400,
-    "totalMovingTime": 2984640,
-    "count": 964
+    "totalDistance": 9787900,
+    "totalMovingTime": 2989620,
+    "count": 966
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 317679.3,
+    "measuredDistanceKm": 317722.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Herbert Tüns",
+        "athleteId": "42803858",
+        "activityId": "21327501213",
+        "name": "Zwift - 1 x 3 Min Lightning Lap in Watopia",
+        "date": "December 13, 2026",
+        "distanceKm": 31.3,
+        "stats": [
+          "31.3 km",
+          "1:00:46",
+          "12 m"
+        ]
+      },
       {
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
@@ -161,19 +174,6 @@
           "56:06",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Brad Miyasato",
-        "athleteId": "53406668",
-        "activityId": "21327031332",
-        "name": "Evening Walk - LAFR streak day 12",
-        "date": "December 12, 2026",
-        "distanceKm": 5.2,
-        "stats": [
-          "5.2 km",
-          "1:01:44",
-          "4 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 333476.3
+      "totalWithEstimatesKm": 333519.8
     }
   }
 }

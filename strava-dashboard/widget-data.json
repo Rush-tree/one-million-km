@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-13T20:30:50.301Z",
+  "generatedAt": "2026-12-13T21:00:57.065Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 244,
-  "memberCountUpdatedAt": "2026-12-13T20:30:50.301Z",
+  "memberCountUpdatedAt": "2026-12-13T21:00:57.065Z",
   "currentWeek": {
     "week": "Dec 7, 2026 - Dec 13, 2026",
-    "activities": 1105,
-    "distanceKm": 11452.1,
-    "elevationM": 82451,
-    "movingSeconds": 3521640,
+    "activities": 1108,
+    "distanceKm": 11520,
+    "elevationM": 82502,
+    "movingSeconds": 3535680,
     "raw": {
-      "activities": "1105",
-      "distance": "11,452.1 km",
-      "time": "978 h 14 m",
-      "elevation": "82,451 m"
+      "activities": "1108",
+      "distance": "11,520.0 km",
+      "time": "982 h 8 m",
+      "elevation": "82,502 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "John Spence",
+      "athleteId": "97189936",
+      "activityId": "21336147453",
+      "name": "Evening Walk",
+      "date": "December 13, 2026",
+      "distanceKm": 1.3,
+      "stats": [
+        "1.3 km",
+        "21:26",
+        "13 m"
+      ]
+    },
     {
       "athlete": "James White",
       "athleteId": "81513205",
@@ -28,6 +41,19 @@
       "stats": [
         "0 km",
         "30:21",
+        "0 m"
+      ]
+    },
+    {
+      "athlete": "Sascha Gebel",
+      "athleteId": "19964716",
+      "activityId": "21336281469",
+      "name": "Abendradfahrt",
+      "date": "December 13, 2026",
+      "distanceKm": 49.9,
+      "stats": [
+        "49.9 km",
+        "2:00:05",
         "0 m"
       ]
     },
@@ -45,19 +71,6 @@
       ]
     },
     {
-      "athlete": "Manuel Zamora",
-      "athleteId": "27178448",
-      "activityId": "21335162009",
-      "name": "El Muerto, las Flores y Jaltomate 🚴🏽",
-      "date": "December 13, 2026",
-      "distanceKm": 61.4,
-      "stats": [
-        "61.4 km",
-        "2:49:57",
-        "493 m"
-      ]
-    },
-    {
       "athlete": "Travis Woulfe",
       "athleteId": "24823170",
       "activityId": "21336126373",
@@ -69,19 +82,6 @@
         "5:14:18",
         "134 m"
       ]
-    },
-    {
-      "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-      "athleteId": "12021648",
-      "activityId": "21335069231",
-      "name": "Evening walk 🐶🔗🏃🏾‍♂️‍➡️💚🖤🦇🐍",
-      "date": "December 13, 2026",
-      "distanceKm": 2.8,
-      "stats": [
-        "2.8 km",
-        "40:57",
-        "65 m"
-      ]
     }
   ],
   "baseline": {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 196378.9,
-  "totalDistanceKm": 319387,
+  "observedWeeksKm": 196446.8,
+  "totalDistanceKm": 319454.9,
   "weeksTracked": 14,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 335184
+    "totalWithEstimatesKm": 335251.9
   }
 }

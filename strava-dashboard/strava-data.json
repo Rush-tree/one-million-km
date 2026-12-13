@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T17:30:51.877Z",
+  "generatedAt": "2026-12-13T18:00:56.943Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 664980,
-    "percentComplete": 33.5,
+    "remainingKm": 664934,
+    "percentComplete": 33.51,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 11288.3,
-    "thisWeekActivities": 1093,
-    "thisWeekHours": 961,
-    "thisWeekElevationM": 81126,
+    "thisWeekKm": 11334.5,
+    "thisWeekActivities": 1096,
+    "thisWeekHours": 964,
+    "thisWeekElevationM": 81234,
     "timesAroundEarth": 8.36,
     "percentToMoon": 87.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27580,
+  "totalActivities": 27583,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 335020200,
-    "totalMovingTime": 95208107,
-    "totalElevation": 2455203.6
+    "totalDistance": 335066400,
+    "totalMovingTime": 95218127,
+    "totalElevation": 2455311.6
   },
   "monthStats": {
-    "totalDistance": 11288300,
-    "totalMovingTime": 3461280,
+    "totalDistance": 11334500,
+    "totalMovingTime": 3471300,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11288300,
-    "totalMovingTime": 3461280,
-    "count": 1093
+    "totalDistance": 11334500,
+    "totalMovingTime": 3471300,
+    "count": 1096
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 319223.2,
+    "measuredDistanceKm": 319269.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Furansuwa B.",
+        "athleteId": "94754434",
+        "activityId": "21334833615",
+        "name": "Course à pied en soirée",
+        "date": "December 13, 2026",
+        "distanceKm": 6.6,
+        "stats": [
+          "6.6 km",
+          "35:58",
+          "49 m"
+        ]
+      },
+      {
+        "athlete": "Thomas Nanntt",
+        "athleteId": "15474485",
+        "activityId": "21334681717",
+        "name": "Zwift - GA",
+        "date": "December 13, 2026",
+        "distanceKm": 39.6,
+        "stats": [
+          "39.6 km",
+          "1:06:02",
+          "59 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21333867379",
-        "name": "Zwift - Lutece Express in Paris",
-        "date": "December 13, 2026",
-        "distanceKm": 10.1,
-        "stats": [
-          "10.1 km",
-          "20:09",
-          "60 m"
-        ]
-      },
-      {
         "athlete": "Dirk Mang",
         "athleteId": "60711719",
         "activityId": "21334135262",
@@ -160,19 +173,6 @@
           "11.0 km",
           "1:17:44",
           "138 m"
-        ]
-      },
-      {
-        "athlete": "Alex 3R",
-        "athleteId": "89054684",
-        "activityId": "21333775956",
-        "name": "Blackroll, Stretching, Stabi",
-        "date": "December 13, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:05:11",
-          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 335020.2
+      "totalWithEstimatesKm": 335066.4
     }
   }
 }

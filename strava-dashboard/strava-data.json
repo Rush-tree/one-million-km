@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T21:30:53.230Z",
+  "generatedAt": "2026-12-13T22:00:54.925Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 664748,
+    "remainingKm": 664742,
     "percentComplete": 33.53,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 11520,
-    "thisWeekActivities": 1108,
-    "thisWeekHours": 982,
-    "thisWeekElevationM": 82502,
+    "thisWeekKm": 11526.6,
+    "thisWeekActivities": 1111,
+    "thisWeekHours": 984,
+    "thisWeekElevationM": 82520,
     "timesAroundEarth": 8.37,
     "percentToMoon": 87.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27595,
+  "totalActivities": 27598,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 335251900,
-    "totalMovingTime": 95282507,
-    "totalElevation": 2456579.6
+    "totalDistance": 335258500,
+    "totalMovingTime": 95290247,
+    "totalElevation": 2456597.6
   },
   "monthStats": {
-    "totalDistance": 11520000,
-    "totalMovingTime": 3535680,
+    "totalDistance": 11526600,
+    "totalMovingTime": 3543420,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11520000,
-    "totalMovingTime": 3535680,
-    "count": 1108
+    "totalDistance": 11526600,
+    "totalMovingTime": 3543420,
+    "count": 1111
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 319454.9,
+    "measuredDistanceKm": 319461.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21336701625",
+        "name": "Night Walk",
+        "date": "December 13, 2026",
+        "distanceKm": 0.7,
+        "stats": [
+          "0.7 km",
+          "23:56",
+          "4 m"
+        ]
+      },
+      {
+        "athlete": "Travis Woulfe",
+        "athleteId": "24823170",
+        "activityId": "21336727956",
+        "name": "Morning Walk",
+        "date": "December 13, 2026",
+        "distanceKm": 2.4,
+        "stats": [
+          "2.4 km",
+          "29:34",
+          "6 m"
+        ]
+      },
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21336699678",
+        "name": "Night Walk",
+        "date": "December 13, 2026",
+        "distanceKm": 3.4,
+        "stats": [
+          "3.4 km",
+          "1:23:05",
+          "8 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -124,19 +163,6 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21336099012",
-        "name": "30 min Upper Body Strength with Tunde Oyeneyin",
-        "date": "December 13, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "30:21",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Sascha Gebel",
         "athleteId": "19964716",
         "activityId": "21336281469",
@@ -147,32 +173,6 @@
           "49.9 km",
           "2:00:05",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Heiko Kraushaar",
-        "athleteId": "78179687",
-        "activityId": "21335307325",
-        "name": "MyWhoosh - Strength Endurance #3",
-        "date": "December 13, 2026",
-        "distanceKm": 28.4,
-        "stats": [
-          "28.4 km",
-          "1:04:11",
-          "278 m"
-        ]
-      },
-      {
-        "athlete": "Travis Woulfe",
-        "athleteId": "24823170",
-        "activityId": "21336126373",
-        "name": "Morning Run",
-        "date": "December 13, 2026",
-        "distanceKm": 43.1,
-        "stats": [
-          "43.1 km",
-          "5:14:18",
-          "134 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 335251.9
+      "totalWithEstimatesKm": 335258.5
     }
   }
 }

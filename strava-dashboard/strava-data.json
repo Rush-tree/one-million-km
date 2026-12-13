@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T16:30:50.278Z",
+  "generatedAt": "2026-12-13T17:00:57.686Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 665045,
+    "remainingKm": 665007,
     "percentComplete": 33.5,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 11223.4,
-    "thisWeekActivities": 1085,
-    "thisWeekHours": 955,
-    "thisWeekElevationM": 80622,
+    "thisWeekKm": 11260.8,
+    "thisWeekActivities": 1090,
+    "thisWeekHours": 959,
+    "thisWeekElevationM": 81013,
     "timesAroundEarth": 8.36,
     "percentToMoon": 87.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27572,
+  "totalActivities": 27577,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 334955300,
-    "totalMovingTime": 95185727,
-    "totalElevation": 2454699.6
+    "totalDistance": 334992700,
+    "totalMovingTime": 95199167,
+    "totalElevation": 2455090.6
   },
   "monthStats": {
-    "totalDistance": 11223400,
-    "totalMovingTime": 3438900,
+    "totalDistance": 11260800,
+    "totalMovingTime": 3452340,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11223400,
-    "totalMovingTime": 3438900,
-    "count": 1085
+    "totalDistance": 11260800,
+    "totalMovingTime": 3452340,
+    "count": 1090
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 319158.3,
+    "measuredDistanceKm": 319195.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21334185125",
+        "name": "Afternoon Weight Training",
+        "date": "December 13, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "24:14",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21334182019",
+        "name": "Zwift - Beach Island Loop in Watopia",
+        "date": "December 13, 2026",
+        "distanceKm": 13.1,
+        "stats": [
+          "13.1 km",
+          "25:22",
+          "48 m"
+        ]
+      },
       {
         "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
         "athleteId": "4351490",
@@ -124,29 +150,16 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21333636357",
-        "name": "Day 13…100 press ups",
+        "athlete": "Dirk Mang",
+        "athleteId": "60711719",
+        "activityId": "21334135262",
+        "name": "E-Bike-Fahrt am Nachmittag",
         "date": "December 13, 2026",
-        "distanceKm": 0,
+        "distanceKm": 11,
         "stats": [
-          "0 km",
-          "6:12",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21333611679",
-        "name": "Zwift - Race: Stage 1 - ZRacing - Halo Series - WhatYumeziWe'reLost? (C)",
-        "date": "December 13, 2026",
-        "distanceKm": 23.1,
-        "stats": [
-          "23.1 km",
-          "44:01",
-          "292 m"
+          "11.0 km",
+          "1:17:44",
+          "138 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "0 km",
           "1:05:11",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Bärbel Unser",
-        "athleteId": "73612084",
-        "activityId": "21333735462",
-        "name": "Spaziergang am Nachmittag",
-        "date": "December 13, 2026",
-        "distanceKm": 2,
-        "stats": [
-          "2.0 km",
-          "1:47:51",
-          "32 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 334955.3
+      "totalWithEstimatesKm": 334992.7
     }
   }
 }

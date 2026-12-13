@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T11:01:01.376Z",
+  "generatedAt": "2026-12-13T11:30:47.718Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 666252,
-    "percentComplete": 33.37,
+    "remainingKm": 666130,
+    "percentComplete": 33.39,
     "paceBasisWeeks": 12,
     "avgWeekKm": 14904.3,
     "avgDayKm": 2129.2,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 61.1,
     "activitiesPerWeek": 1168,
     "avgActivityKm": 12.8,
-    "thisWeekKm": 10016.6,
-    "thisWeekActivities": 994,
-    "thisWeekHours": 854,
-    "thisWeekElevationM": 70641,
+    "thisWeekKm": 10138.2,
+    "thisWeekActivities": 1002,
+    "thisWeekHours": 863,
+    "thisWeekElevationM": 71299,
     "timesAroundEarth": 8.33,
-    "percentToMoon": 86.8,
+    "percentToMoon": 86.9,
     "comparisons": [
       {
         "key": "equator",
@@ -28,14 +28,14 @@
       },
       {
         "key": "moon",
-        "value": 86.8,
-        "text": "86.8% of the way to the Moon",
+        "value": 86.9,
+        "text": "86.9% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
         "key": "greatwall",
-        "value": 15.7,
-        "text": "15.7× the Great Wall of China",
+        "value": 15.8,
+        "text": "15.8× the Great Wall of China",
         "detail": "21,196 km end to end."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27481,
+  "totalActivities": 27489,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 333748500,
-    "totalMovingTime": 94822667,
-    "totalElevation": 2444718.6
+    "totalDistance": 333870100,
+    "totalMovingTime": 94854647,
+    "totalElevation": 2445376.6
   },
   "monthStats": {
-    "totalDistance": 10016600,
-    "totalMovingTime": 3075840,
+    "totalDistance": 10138200,
+    "totalMovingTime": 3107820,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10016600,
-    "totalMovingTime": 3075840,
-    "count": 994
+    "totalDistance": 10138200,
+    "totalMovingTime": 3107820,
+    "count": 1002
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 317951.5,
+    "measuredDistanceKm": 318073.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Johannes Tangel",
+        "athleteId": "127575472",
+        "activityId": "21330165435",
+        "name": "Locker",
+        "date": "December 13, 2026",
+        "distanceKm": 6.1,
+        "stats": [
+          "6.1 km",
+          "38:38",
+          "78 m"
+        ]
+      },
       {
         "athlete": "Ulf Nuglisch",
         "athleteId": "62746305",
@@ -137,42 +150,29 @@
         ]
       },
       {
-        "athlete": "Cosima Renner",
-        "athleteId": "32997490",
-        "activityId": "21329034671",
-        "name": "Zwift - Dieter Renner's Meetup on Southern Coast Cruise in Watopia",
+        "athlete": "Bärbel Unser",
+        "athleteId": "73612084",
+        "activityId": "21330039831",
+        "name": "Spaziergang am Morgen",
         "date": "December 13, 2026",
-        "distanceKm": 25.1,
+        "distanceKm": 2.1,
         "stats": [
-          "25.1 km",
-          "52:38",
-          "141 m"
+          "2.1 km",
+          "1:45:21",
+          "44 m"
         ]
       },
       {
-        "athlete": "Andreas Glaser 🇩🇪🚲",
-        "athleteId": "3109388",
-        "activityId": "21329110471",
-        "name": "Zwift - Neon Flats in Makuri Islands",
+        "athlete": "Frederik Schäfer",
+        "athleteId": "135167529",
+        "activityId": "21329854043",
+        "name": "2026-12-13Ride",
         "date": "December 13, 2026",
-        "distanceKm": 28.2,
+        "distanceKm": 48.7,
         "stats": [
-          "28.2 km",
-          "1:01:20",
-          "250 m"
-        ]
-      },
-      {
-        "athlete": "Manfred H",
-        "athleteId": "85517467",
-        "activityId": "21329284256",
-        "name": "Lauf am Morgen",
-        "date": "December 13, 2026",
-        "distanceKm": 10.7,
-        "stats": [
-          "10.7 km",
-          "1:15:26",
-          "127 m"
+          "48.7 km",
+          "2:31:28",
+          "188 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 333748.5
+      "totalWithEstimatesKm": 333870.1
     }
   }
 }

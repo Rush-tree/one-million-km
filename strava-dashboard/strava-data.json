@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T15:30:52.699Z",
+  "generatedAt": "2026-12-14T16:01:01.137Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 664138,
+    "remainingKm": 664106,
     "percentComplete": 33.59,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 601.7,
-    "thisWeekActivities": 68,
-    "thisWeekHours": 53,
-    "thisWeekElevationM": 4120,
+    "thisWeekKm": 634,
+    "thisWeekActivities": 70,
+    "thisWeekHours": 54,
+    "thisWeekElevationM": 4258,
     "timesAroundEarth": 8.38,
     "percentToMoon": 87.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27669,
+  "totalActivities": 27671,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 335862200,
-    "totalMovingTime": 95483027,
-    "totalElevation": 2460723.6
+    "totalDistance": 335894500,
+    "totalMovingTime": 95486627,
+    "totalElevation": 2460861.6
   },
   "monthStats": {
-    "totalDistance": 12130300,
-    "totalMovingTime": 3736200,
+    "totalDistance": 12162600,
+    "totalMovingTime": 3739800,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 601700,
-    "totalMovingTime": 190980,
-    "count": 68
+    "totalDistance": 634000,
+    "totalMovingTime": 194580,
+    "count": 70
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 320065.2,
+    "measuredDistanceKm": 320097.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
+        "athleteId": "9696032",
+        "activityId": "21343374677",
+        "name": "Zwift - Grand Central Circuit in New York",
+        "date": "December 14, 2026",
+        "distanceKm": 7,
+        "stats": [
+          "7.0 km",
+          "21:55",
+          "120 m"
+        ]
+      },
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21343343024",
+        "name": "Zwift - Group Ride: Stage 4 - Zwift Power Play",
+        "date": "December 14, 2026",
+        "distanceKm": 25.2,
+        "stats": [
+          "25.2 km",
+          "41:56",
+          "18 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -121,32 +147,6 @@
           "1.5 km",
           "27:49",
           "9 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21342892241",
-        "name": "Zwift - Neon Flats in Makuri Islands",
-        "date": "December 14, 2026",
-        "distanceKm": 15,
-        "stats": [
-          "15.0 km",
-          "28:20",
-          "73 m"
-        ]
-      },
-      {
-        "athlete": "Dirk Mang",
-        "athleteId": "60711719",
-        "activityId": "21342904186",
-        "name": "E-Bike-Fahrt am Nachmittag",
-        "date": "December 14, 2026",
-        "distanceKm": 5.8,
-        "stats": [
-          "5.8 km",
-          "20:52",
-          "92 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 335862.2
+      "totalWithEstimatesKm": 335894.5
     }
   }
 }

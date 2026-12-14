@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-14T15:01:00.192Z",
+  "generatedAt": "2026-12-14T15:30:52.699Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 244,
-  "memberCountUpdatedAt": "2026-12-14T15:01:00.191Z",
+  "memberCountUpdatedAt": "2026-12-14T15:30:52.699Z",
   "currentWeek": {
     "week": "Dec 14, 2026 - Dec 20, 2026",
-    "activities": 64,
-    "distanceKm": 591,
-    "elevationM": 4016,
-    "movingSeconds": 179340,
+    "activities": 68,
+    "distanceKm": 601.7,
+    "elevationM": 4120,
+    "movingSeconds": 190980,
     "raw": {
-      "activities": "64",
-      "distance": "591.0 km",
-      "time": "49 h 49 m",
-      "elevation": "4,016 m"
+      "activities": "68",
+      "distance": "601.7 km",
+      "time": "53 h 3 m",
+      "elevation": "4,120 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "John Spence",
+      "athleteId": "97189936",
+      "activityId": "21343168971",
+      "name": "Afternoon Walk",
+      "date": "December 14, 2026",
+      "distanceKm": 1.5,
+      "stats": [
+        "1.5 km",
+        "27:49",
+        "9 m"
+      ]
+    },
     {
       "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
       "athleteId": "4351490",
@@ -45,32 +58,6 @@
       ]
     },
     {
-      "athlete": "Susanne Liepert",
-      "athleteId": "28515644",
-      "activityId": "21342670628",
-      "name": "Zwift - Neon Flats in Makuri Islands",
-      "date": "December 14, 2026",
-      "distanceKm": 15.2,
-      "stats": [
-        "15.2 km",
-        "28:55",
-        "73 m"
-      ]
-    },
-    {
-      "athlete": "Birgit Marco",
-      "athleteId": "63425596",
-      "activityId": "21342709271",
-      "name": "Nachmittagstraining",
-      "date": "December 14, 2026",
-      "distanceKm": 0,
-      "stats": [
-        "0 km",
-        "56:54",
-        "0 m"
-      ]
-    },
-    {
       "athlete": "John Spence",
       "athleteId": "97189936",
       "activityId": "21342922500",
@@ -82,6 +69,19 @@
         "1:21:12",
         "0 m"
       ]
+    },
+    {
+      "athlete": "Jürgen Föll",
+      "athleteId": "41355823",
+      "activityId": "21343096448",
+      "name": "Gewichtstraining am Nachmittag",
+      "date": "December 14, 2026",
+      "distanceKm": 0,
+      "stats": [
+        "0 km",
+        "1:50:37",
+        "0 m"
+      ]
     }
   ],
   "baseline": {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 197046.4,
-  "totalDistanceKm": 320054.5,
+  "observedWeeksKm": 197057.1,
+  "totalDistanceKm": 320065.2,
   "weeksTracked": 15,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 335851.5
+    "totalWithEstimatesKm": 335862.2
   }
 }

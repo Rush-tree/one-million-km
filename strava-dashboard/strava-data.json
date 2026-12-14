@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T14:30:53.284Z",
+  "generatedAt": "2026-12-14T15:01:00.192Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 664192,
-    "percentComplete": 33.58,
+    "remainingKm": 664149,
+    "percentComplete": 33.59,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 547.8,
-    "thisWeekActivities": 58,
-    "thisWeekHours": 45,
-    "thisWeekElevationM": 3815,
+    "thisWeekKm": 591,
+    "thisWeekActivities": 64,
+    "thisWeekHours": 50,
+    "thisWeekElevationM": 4016,
     "timesAroundEarth": 8.38,
     "percentToMoon": 87.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27658,
+  "totalActivities": 27664,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 335808300,
-    "totalMovingTime": 95454287,
-    "totalElevation": 2460418.6
+    "totalDistance": 335851500,
+    "totalMovingTime": 95471387,
+    "totalElevation": 2460619.6
   },
   "monthStats": {
-    "totalDistance": 12076400,
-    "totalMovingTime": 3707460,
+    "totalDistance": 12119600,
+    "totalMovingTime": 3724560,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 547800,
-    "totalMovingTime": 162240,
-    "count": 58
+    "totalDistance": 591000,
+    "totalMovingTime": 179340,
+    "count": 64
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 320011.3,
+    "measuredDistanceKm": 320054.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21342892241",
+        "name": "Zwift - Neon Flats in Makuri Islands",
+        "date": "December 14, 2026",
+        "distanceKm": 15,
+        "stats": [
+          "15.0 km",
+          "28:20",
+          "73 m"
+        ]
+      },
+      {
+        "athlete": "Dirk Mang",
+        "athleteId": "60711719",
+        "activityId": "21342904186",
+        "name": "E-Bike-Fahrt am Nachmittag",
+        "date": "December 14, 2026",
+        "distanceKm": 5.8,
+        "stats": [
+          "5.8 km",
+          "20:52",
+          "92 m"
+        ]
+      },
       {
         "athlete": "Susanne Liepert",
         "athleteId": "28515644",
@@ -124,55 +150,29 @@
         ]
       },
       {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21342411393",
-        "name": "Home",
+        "athlete": "Birgit Marco",
+        "athleteId": "63425596",
+        "activityId": "21342709271",
+        "name": "Nachmittagstraining",
         "date": "December 14, 2026",
-        "distanceKm": 6.8,
+        "distanceKm": 0,
         "stats": [
-          "6.8 km",
-          "16:43",
-          "26 m"
-        ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21342409046",
-        "name": "Zwift - Greater London Flat in London",
-        "date": "December 14, 2026",
-        "distanceKm": 12.1,
-        "stats": [
-          "12.1 km",
-          "23:15",
-          "53 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21342431003",
-        "name": "Evening Walk",
-        "date": "December 14, 2026",
-        "distanceKm": 1.1,
-        "stats": [
-          "1.1 km",
-          "39:28",
+          "0 km",
+          "56:54",
           "0 m"
         ]
       },
       {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21342478740",
-        "name": "Lauf am Nachmittag",
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21342922500",
+        "name": "Afternoon Workout",
         "date": "December 14, 2026",
-        "distanceKm": 9,
+        "distanceKm": 0,
         "stats": [
-          "9.0 km",
-          "1:05:22",
-          "16 m"
+          "0 km",
+          "1:21:12",
+          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 335808.3
+      "totalWithEstimatesKm": 335851.5
     }
   }
 }

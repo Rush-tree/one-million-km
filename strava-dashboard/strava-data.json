@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T09:30:56.114Z",
+  "generatedAt": "2026-12-14T10:01:02.839Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 664520,
+    "remainingKm": 664498,
     "percentComplete": 33.55,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 219.3,
-    "thisWeekActivities": 25,
-    "thisWeekHours": 21,
-    "thisWeekElevationM": 2348,
+    "thisWeekKm": 241.6,
+    "thisWeekActivities": 28,
+    "thisWeekHours": 23,
+    "thisWeekElevationM": 2496,
     "timesAroundEarth": 8.37,
     "percentToMoon": 87.3,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 50.4,
-        "text": "50.4× the length of the Nile",
+        "value": 50.5,
+        "text": "50.5× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27625,
+  "totalActivities": 27628,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 335479800,
-    "totalMovingTime": 95366507,
-    "totalElevation": 2458951.6
+    "totalDistance": 335502100,
+    "totalMovingTime": 95375027,
+    "totalElevation": 2459099.6
   },
   "monthStats": {
-    "totalDistance": 11747900,
-    "totalMovingTime": 3619680,
+    "totalDistance": 11770200,
+    "totalMovingTime": 3628200,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 219300,
-    "totalMovingTime": 74460,
-    "count": 25
+    "totalDistance": 241600,
+    "totalMovingTime": 82980,
+    "count": 28
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 319682.8,
+    "measuredDistanceKm": 319705.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21339943900",
+        "name": "Corrida para espantar a tristeza",
+        "date": "December 14, 2026",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "48:30",
+          "30 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -124,16 +137,16 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21339413080",
-        "name": "Day 14…100 press ups",
+        "athlete": "Hanna Greß",
+        "athleteId": "75797079",
+        "activityId": "21339987507",
+        "name": "Spaziergang am Morgen",
         "date": "December 14, 2026",
-        "distanceKm": 0,
+        "distanceKm": 5.4,
         "stats": [
-          "0 km",
-          "5:37",
-          "0 m"
+          "5.4 km",
+          "1:15:01",
+          "93 m"
         ]
       },
       {
@@ -147,19 +160,6 @@
           "10.0 km",
           "55:55",
           "115 m"
-        ]
-      },
-      {
-        "athlete": "Alfonso Contreras Calderón",
-        "athleteId": "123434994",
-        "activityId": "21339297885",
-        "name": "Carrera de mañana",
-        "date": "December 14, 2026",
-        "distanceKm": 9.5,
-        "stats": [
-          "9.5 km",
-          "49:19",
-          "112 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 335479.8
+      "totalWithEstimatesKm": 335502.1
     }
   }
 }

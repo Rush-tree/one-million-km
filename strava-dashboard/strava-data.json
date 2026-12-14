@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T12:30:55.416Z",
+  "generatedAt": "2026-12-14T13:01:04.841Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 664357,
-    "percentComplete": 33.56,
+    "remainingKm": 664265,
+    "percentComplete": 33.57,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 382.3,
-    "thisWeekActivities": 40,
-    "thisWeekHours": 33,
-    "thisWeekElevationM": 3256,
+    "thisWeekKm": 474.7,
+    "thisWeekActivities": 46,
+    "thisWeekHours": 39,
+    "thisWeekElevationM": 3485,
     "timesAroundEarth": 8.38,
     "percentToMoon": 87.3,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27640,
+  "totalActivities": 27646,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 335642800,
-    "totalMovingTime": 95411927,
-    "totalElevation": 2459859.6
+    "totalDistance": 335735200,
+    "totalMovingTime": 95431247,
+    "totalElevation": 2460088.6
   },
   "monthStats": {
-    "totalDistance": 11910900,
-    "totalMovingTime": 3665100,
+    "totalDistance": 12003300,
+    "totalMovingTime": 3684420,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 382300,
-    "totalMovingTime": 119880,
-    "count": 40
+    "totalDistance": 474700,
+    "totalMovingTime": 139200,
+    "count": 46
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 319845.8,
+    "measuredDistanceKm": 319938.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21341754396",
+        "name": "Lunch 🥙 Intersites Ride 🚴‍♂️",
+        "date": "December 14, 2026",
+        "distanceKm": 11.3,
+        "stats": [
+          "11.3 km",
+          "37:15",
+          "41 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -124,42 +137,29 @@
         ]
       },
       {
-        "athlete": "Gemütlicher Radler (Loud Hub Safes Lives)",
-        "athleteId": "129712916",
-        "activityId": "21341097868",
-        "name": "Spaziergang am Mittag",
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21341628264",
+        "name": "Ciclismo mattutino",
         "date": "December 14, 2026",
-        "distanceKm": 4.4,
+        "distanceKm": 31.1,
         "stats": [
-          "4.4 km",
-          "40:55",
-          "8 m"
+          "31.1 km",
+          "3:05:49",
+          "24 m"
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21340941720",
-        "name": "60 min Power Zone Endurance Ride with Matt Wilpers",
+        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
+        "athleteId": "12021648",
+        "activityId": "21341721425",
+        "name": "Strength -GYM 💪🏽🦬🔗🦂🏃🏾‍♂️‍➡️🚀",
         "date": "December 14, 2026",
-        "distanceKm": 29.3,
+        "distanceKm": 0,
         "stats": [
-          "29.3 km",
-          "1:00:00",
+          "0 km",
+          "1:00:31",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Alex 3R",
-        "athleteId": "89054684",
-        "activityId": "21341125739",
-        "name": "Snow Patrol Day 2 🌨❄️🧊",
-        "date": "December 14, 2026",
-        "distanceKm": 17,
-        "stats": [
-          "17.0 km",
-          "1:31:48",
-          "383 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 335642.8
+      "totalWithEstimatesKm": 335735.2
     }
   }
 }

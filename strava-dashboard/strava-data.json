@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T10:30:51.186Z",
+  "generatedAt": "2026-12-14T11:01:01.599Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 664481,
-    "percentComplete": 33.55,
+    "remainingKm": 664409,
+    "percentComplete": 33.56,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 258.9,
-    "thisWeekActivities": 30,
-    "thisWeekHours": 25,
-    "thisWeekElevationM": 2539,
+    "thisWeekKm": 330.5,
+    "thisWeekActivities": 34,
+    "thisWeekHours": 29,
+    "thisWeekElevationM": 2843,
     "timesAroundEarth": 8.37,
     "percentToMoon": 87.3,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 52.5,
-        "text": "52.5 return trips Berlin to New York",
+        "value": 52.6,
+        "text": "52.6 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27630,
+  "totalActivities": 27634,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 335519400,
-    "totalMovingTime": 95381027,
-    "totalElevation": 2459142.6
+    "totalDistance": 335591000,
+    "totalMovingTime": 95395187,
+    "totalElevation": 2459446.6
   },
   "monthStats": {
-    "totalDistance": 11787500,
-    "totalMovingTime": 3634200,
+    "totalDistance": 11859100,
+    "totalMovingTime": 3648360,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 258900,
-    "totalMovingTime": 88980,
-    "count": 30
+    "totalDistance": 330500,
+    "totalMovingTime": 103140,
+    "count": 34
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 319722.4,
+    "measuredDistanceKm": 319794,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Gisbert Drumm",
+        "athleteId": "10905376",
+        "activityId": "21340622799",
+        "name": "Mittagslauf",
+        "date": "December 14, 2026",
+        "distanceKm": 8,
+        "stats": [
+          "8.0 km",
+          "50:09",
+          "140 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -150,19 +163,6 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21339777845",
-        "name": "Morning Walk",
-        "date": "December 14, 2026",
-        "distanceKm": 2,
-        "stats": [
-          "2.0 km",
-          "32:02",
-          "18 m"
-        ]
-      },
-      {
         "athlete": "Hanna Greß",
         "athleteId": "75797079",
         "activityId": "21339987507",
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 335519.4
+      "totalWithEstimatesKm": 335591
     }
   }
 }

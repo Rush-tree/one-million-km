@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T06:01:02.033Z",
+  "generatedAt": "2026-12-15T06:30:47.882Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 663477,
-    "percentComplete": 33.65,
+    "remainingKm": 663356,
+    "percentComplete": 33.66,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 1262.3,
-    "thisWeekActivities": 155,
-    "thisWeekHours": 125,
-    "thisWeekElevationM": 7585,
+    "thisWeekKm": 1384,
+    "thisWeekActivities": 161,
+    "thisWeekHours": 132,
+    "thisWeekElevationM": 8108,
     "timesAroundEarth": 8.4,
-    "percentToMoon": 87.5,
+    "percentToMoon": 87.6,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 87.5,
-        "text": "87.5% of the way to the Moon",
+        "value": 87.6,
+        "text": "87.6% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27758,
+  "totalActivities": 27764,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 336522800,
-    "totalMovingTime": 95741207,
-    "totalElevation": 2464188.6
+    "totalDistance": 336644500,
+    "totalMovingTime": 95766227,
+    "totalElevation": 2464711.6
   },
   "monthStats": {
-    "totalDistance": 12790900,
-    "totalMovingTime": 3994380,
+    "totalDistance": 12912600,
+    "totalMovingTime": 4019400,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1262300,
-    "totalMovingTime": 449160,
-    "count": 155
+    "totalDistance": 1384000,
+    "totalMovingTime": 474180,
+    "count": 161
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 320725.8,
+    "measuredDistanceKm": 320847.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21350256467",
+        "name": "Spaziergang am Morgen",
+        "date": "December 15, 2026",
+        "distanceKm": 3.5,
+        "stats": [
+          "3.5 km",
+          "36:47",
+          "51 m"
+        ]
+      },
       {
         "athlete": "Silvio Lazzarin",
         "athleteId": "139275594",
@@ -137,6 +150,19 @@
         ]
       },
       {
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21350128507",
+        "name": "Morning Walk",
+        "date": "December 15, 2026",
+        "distanceKm": 3,
+        "stats": [
+          "3.0 km",
+          "52:42",
+          "12 m"
+        ]
+      },
+      {
         "athlete": "Silvio Lazzarin",
         "athleteId": "139275594",
         "activityId": "21349916802",
@@ -147,32 +173,6 @@
           "10.0 km",
           "52:24",
           "18 m"
-        ]
-      },
-      {
-        "athlete": "Sascha Gebel",
-        "athleteId": "19964716",
-        "activityId": "21349767431",
-        "name": "Fahrt am Morgen",
-        "date": "December 15, 2026",
-        "distanceKm": 28.6,
-        "stats": [
-          "28.6 km",
-          "53:28",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Bülent Sevil",
-        "athleteId": "156559910",
-        "activityId": "21349895555",
-        "name": "Açık alanda koşu",
-        "date": "December 15, 2026",
-        "distanceKm": 22,
-        "stats": [
-          "22.0 km",
-          "1:55:05",
-          "79 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 336522.8
+      "totalWithEstimatesKm": 336644.5
     }
   }
 }

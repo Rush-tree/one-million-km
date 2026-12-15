@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T20:01:05.562Z",
+  "generatedAt": "2026-12-15T20:30:51.587Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 661848,
+    "remainingKm": 661842,
     "percentComplete": 33.82,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 2891.2,
-    "thisWeekActivities": 309,
-    "thisWeekHours": 246,
-    "thisWeekElevationM": 15901,
+    "thisWeekKm": 2897.2,
+    "thisWeekActivities": 314,
+    "thisWeekHours": 255,
+    "thisWeekElevationM": 16137,
     "timesAroundEarth": 8.44,
     "percentToMoon": 88,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 50.8,
-        "text": "50.8× the length of the Nile",
+        "value": 50.9,
+        "text": "50.9× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27914,
+  "totalActivities": 27920,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 338151700,
-    "totalMovingTime": 96178847,
-    "totalElevation": 2472504.6
+    "totalDistance": 338157700,
+    "totalMovingTime": 96208307,
+    "totalElevation": 2472740.6
   },
   "monthStats": {
-    "totalDistance": 14419800,
-    "totalMovingTime": 4432020,
+    "totalDistance": 14425800,
+    "totalMovingTime": 4461480,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2891200,
-    "totalMovingTime": 886800,
-    "count": 309
+    "totalDistance": 2897200,
+    "totalMovingTime": 916260,
+    "count": 314
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,35 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 322354.7,
+    "measuredDistanceKm": 322360.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21357787008",
-        "name": "Zwift -",
+        "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
+        "athleteId": "10923773",
+        "activityId": "21358422011",
+        "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Open Aqua League Division 2 - Race 5 (D)",
         "date": "December 15, 2026",
-        "distanceKm": 2.3,
+        "distanceKm": 32.6,
         "stats": [
-          "2.3 km",
-          "5:55",
-          "4 m"
+          "32.6 km",
+          "58:46",
+          "171 m"
         ]
       },
       {
-        "athlete": "Maximilian Stelzer",
-        "athleteId": "20640429",
-        "activityId": "21357738038",
-        "name": "Abendspaziergang",
+        "athlete": "Georg Weinig",
+        "athleteId": "166650923",
+        "activityId": "21358600357",
+        "name": "Laufkallender Tag 15",
         "date": "December 15, 2026",
-        "distanceKm": 2.8,
+        "distanceKm": 15,
         "stats": [
-          "2.8 km",
-          "35:18",
-          "61 m"
+          "15.0 km",
+          "1:41:56",
+          "65 m"
+        ]
+      },
+      {
+        "athlete": "Cosima Renner",
+        "athleteId": "32997490",
+        "activityId": "21358534599",
+        "name": "Yoga am Abend",
+        "date": "December 15, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:46:29",
+          "0 m"
         ]
       },
       {
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Vincent Glößner",
-        "athleteId": "60518823",
-        "activityId": "21357719568",
-        "name": "Pilates am Abend",
+        "athlete": "Nico Hoßfeld",
+        "athleteId": "177308499",
+        "activityId": "21358613376",
+        "name": "Gewichtstraining am Abend",
         "date": "December 15, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
-          "1:03:03",
+          "59:06",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Kupfer Hardy",
-        "athleteId": "19034101",
-        "activityId": "21357741100",
-        "name": "Evening intervals",
-        "date": "December 15, 2026",
-        "distanceKm": 7,
-        "stats": [
-          "7.0 km",
-          "1:06:33",
-          "7 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 338151.7
+      "totalWithEstimatesKm": 338157.7
     }
   }
 }

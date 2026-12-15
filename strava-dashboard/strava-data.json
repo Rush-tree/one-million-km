@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T15:30:57.214Z",
+  "generatedAt": "2026-12-15T16:01:02.868Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 662711,
-    "percentComplete": 33.73,
+    "remainingKm": 662619,
+    "percentComplete": 33.74,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 2029,
-    "thisWeekActivities": 220,
-    "thisWeekHours": 180,
-    "thisWeekElevationM": 11352,
+    "thisWeekKm": 2120.2,
+    "thisWeekActivities": 228,
+    "thisWeekHours": 189,
+    "thisWeekElevationM": 12046,
     "timesAroundEarth": 8.42,
-    "percentToMoon": 87.7,
+    "percentToMoon": 87.8,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 87.7,
-        "text": "87.7% of the way to the Moon",
+        "value": 87.8,
+        "text": "87.8% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27824,
+  "totalActivities": 27832,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 337289500,
-    "totalMovingTime": 95941187,
-    "totalElevation": 2467955.6
+    "totalDistance": 337380700,
+    "totalMovingTime": 95972327,
+    "totalElevation": 2468649.6
   },
   "monthStats": {
-    "totalDistance": 13557600,
-    "totalMovingTime": 4194360,
+    "totalDistance": 13648800,
+    "totalMovingTime": 4225500,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2029000,
-    "totalMovingTime": 649140,
-    "count": 220
+    "totalDistance": 2120200,
+    "totalMovingTime": 680280,
+    "count": 228
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 321492.5,
+    "measuredDistanceKm": 321583.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21355370061",
+        "name": "Afternoon Walk",
+        "date": "December 15, 2026",
+        "distanceKm": 2.1,
+        "stats": [
+          "2.1 km",
+          "1:00:30",
+          "13 m"
+        ]
+      },
+      {
+        "athlete": "Domenic Winges",
+        "athleteId": "179823094",
+        "activityId": "21355219212",
+        "name": "Lauf am Nachmittag",
+        "date": "December 15, 2026",
+        "distanceKm": 10.7,
+        "stats": [
+          "10.7 km",
+          "1:07:29",
+          "33 m"
+        ]
+      },
       {
         "athlete": "Dirk Mang",
         "athleteId": "60711719",
@@ -124,19 +150,6 @@
         ]
       },
       {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21354467002",
-        "name": "Pendel Home",
-        "date": "December 15, 2026",
-        "distanceKm": 8.1,
-        "stats": [
-          "8.1 km",
-          "33:41",
-          "46 m"
-        ]
-      },
-      {
         "athlete": "James White",
         "athleteId": "81513205",
         "activityId": "21354511769",
@@ -147,19 +160,6 @@
           "0 km",
           "1:30:45",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Nujaim Noorahdheen",
-        "athleteId": "191343444",
-        "activityId": "21354037708",
-        "name": "Afternoon Run",
-        "date": "December 15, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "49:48",
-          "2 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 337289.5
+      "totalWithEstimatesKm": 337380.7
     }
   }
 }

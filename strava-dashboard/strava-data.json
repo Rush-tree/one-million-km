@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T16:30:53.917Z",
+  "generatedAt": "2026-12-16T17:01:14.085Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 660792,
-    "percentComplete": 33.92,
+    "remainingKm": 660700,
+    "percentComplete": 33.93,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 3947.8,
-    "thisWeekActivities": 424,
-    "thisWeekHours": 341,
-    "thisWeekElevationM": 25298,
-    "timesAroundEarth": 8.46,
-    "percentToMoon": 88.2,
+    "thisWeekKm": 4039.1,
+    "thisWeekActivities": 434,
+    "thisWeekHours": 349,
+    "thisWeekElevationM": 26037,
+    "timesAroundEarth": 8.47,
+    "percentToMoon": 88.3,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 88.2,
-        "text": "88.2% of the way to the Moon",
+        "value": 88.3,
+        "text": "88.3% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28032,
+  "totalActivities": 28042,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 339208300,
-    "totalMovingTime": 96519647,
-    "totalElevation": 2481901.6
+    "totalDistance": 339299600,
+    "totalMovingTime": 96547427,
+    "totalElevation": 2482640.6
   },
   "monthStats": {
-    "totalDistance": 15476400,
-    "totalMovingTime": 4772820,
+    "totalDistance": 15567700,
+    "totalMovingTime": 4800600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3947800,
-    "totalMovingTime": 1227600,
-    "count": 424
+    "totalDistance": 4039100,
+    "totalMovingTime": 1255380,
+    "count": 434
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 323411.3,
+    "measuredDistanceKm": 323502.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21368004780",
+        "name": "Zwift - Chili Pepper in Watopia",
+        "date": "December 16, 2026",
+        "distanceKm": 8,
+        "stats": [
+          "8.0 km",
+          "43:10",
+          "0 m"
+        ]
+      },
+      {
         "athlete": "Laurent ROBERT",
         "athleteId": "139535489",
-        "activityId": "21367403383",
-        "name": "🐎 🥕🍏 El Caballo time 🌿 🐴",
+        "activityId": "21367935005",
+        "name": "🦮 Canidé Walk 🦴🌱🐾",
         "date": "December 16, 2026",
-        "distanceKm": 1,
+        "distanceKm": 3,
         "stats": [
-          "1.0 km",
-          "15:04",
-          "9 m"
+          "3.0 km",
+          "36:35",
+          "21 m"
+        ]
+      },
+      {
+        "athlete": "Cathi Caesar",
+        "athleteId": "74482280",
+        "activityId": "21367913541",
+        "name": "2k - 5x800m in ca 4.29/km mit 400m TB - Auslaufen",
+        "date": "December 16, 2026",
+        "distanceKm": 9.1,
+        "stats": [
+          "9.1 km",
+          "49:16",
+          "52 m"
         ]
       },
       {
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21367165913",
-        "name": "Afternoon Walk",
-        "date": "December 16, 2026",
-        "distanceKm": 0.8,
-        "stats": [
-          "0.8 km",
-          "14:36",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Hanna Greß",
         "athleteId": "75797079",
         "activityId": "21367439492",
@@ -160,19 +173,6 @@
           "7.8 km",
           "48:51",
           "117 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21367403344",
-        "name": "🚴‍♂️ Ride back >>> 🏡",
-        "date": "December 16, 2026",
-        "distanceKm": 7,
-        "stats": [
-          "7.0 km",
-          "21:50",
-          "42 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 339208.3
+      "totalWithEstimatesKm": 339299.6
     }
   }
 }

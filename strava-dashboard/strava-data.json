@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T04:01:02.986Z",
+  "generatedAt": "2026-12-16T04:30:48.319Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 661550,
-    "percentComplete": 33.84,
+    "remainingKm": 661542,
+    "percentComplete": 33.85,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 3189.2,
-    "thisWeekActivities": 336,
-    "thisWeekHours": 279,
-    "thisWeekElevationM": 17983,
+    "thisWeekKm": 3197.3,
+    "thisWeekActivities": 340,
+    "thisWeekHours": 282,
+    "thisWeekElevationM": 17991,
     "timesAroundEarth": 8.45,
     "percentToMoon": 88,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 27941,
+  "totalActivities": 27946,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 338449700,
-    "totalMovingTime": 96295907,
-    "totalElevation": 2474586.6
+    "totalDistance": 338457800,
+    "totalMovingTime": 96306587,
+    "totalElevation": 2474594.6
   },
   "monthStats": {
-    "totalDistance": 14717800,
-    "totalMovingTime": 4549080,
+    "totalDistance": 14725900,
+    "totalMovingTime": 4559760,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3189200,
-    "totalMovingTime": 1003860,
-    "count": 336
+    "totalDistance": 3197300,
+    "totalMovingTime": 1014540,
+    "count": 340
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,21 +105,47 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 322652.7,
+    "measuredDistanceKm": 322660.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21361947308",
-        "name": "Wednesday Morning HIIT",
+        "athlete": "Brad Miyasato",
+        "athleteId": "53406668",
+        "activityId": "21362041956",
+        "name": "Evening Walk",
+        "date": "December 15, 2026",
+        "distanceKm": 0.9,
+        "stats": [
+          "0.9 km",
+          "12:25",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Brad Miyasato",
+        "athleteId": "53406668",
+        "activityId": "21362041987",
+        "name": "Evening Walk - LAFR streak day 15",
+        "date": "December 15, 2026",
+        "distanceKm": 3.6,
+        "stats": [
+          "3.6 km",
+          "44:14",
+          "4 m"
+        ]
+      },
+      {
+        "athlete": "Meenu Nagori",
+        "athleteId": "69685863",
+        "activityId": "21361996210",
+        "name": "Gym workout",
         "date": "December 16, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
-          "15:34",
+          "1:21:54",
           "0 m"
         ]
       },
@@ -134,32 +160,6 @@
           "0 km",
           "2:06:52",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21360829960",
-        "name": "45 min 80s Ride with Leanne Hainsby-Alldis",
-        "date": "December 15, 2026",
-        "distanceKm": 18.2,
-        "stats": [
-          "18.2 km",
-          "45:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21361655093",
-        "name": "DECEMBER MNG RIDE NO 16 🚵‍♂️",
-        "date": "December 16, 2026",
-        "distanceKm": 60.3,
-        "stats": [
-          "60.3 km",
-          "3:02:53",
-          "182 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 338449.7
+      "totalWithEstimatesKm": 338457.8
     }
   }
 }

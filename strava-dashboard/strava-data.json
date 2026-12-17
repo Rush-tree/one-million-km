@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T07:30:50.297Z",
+  "generatedAt": "2026-12-17T08:01:15.528Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 659918,
+    "remainingKm": 659887,
     "percentComplete": 34.01,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 4821.7,
-    "thisWeekActivities": 512,
-    "thisWeekHours": 421,
-    "thisWeekElevationM": 30787,
+    "thisWeekKm": 4852.4,
+    "thisWeekActivities": 516,
+    "thisWeekHours": 423,
+    "thisWeekElevationM": 31044,
     "timesAroundEarth": 8.49,
     "percentToMoon": 88.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28121,
+  "totalActivities": 28125,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 340082200,
-    "totalMovingTime": 96806267,
-    "totalElevation": 2487390.6
+    "totalDistance": 340112900,
+    "totalMovingTime": 96813947,
+    "totalElevation": 2487647.6
   },
   "monthStats": {
-    "totalDistance": 16350300,
-    "totalMovingTime": 5059440,
+    "totalDistance": 16381000,
+    "totalMovingTime": 5067120,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4821700,
-    "totalMovingTime": 1514220,
-    "count": 512
+    "totalDistance": 4852400,
+    "totalMovingTime": 1521900,
+    "count": 516
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 324285.2,
+    "measuredDistanceKm": 324315.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21374462510",
+        "name": "Day 17…100 press ups..50 squats",
+        "date": "December 17, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "9:55",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21374365976",
+        "name": "Zwift - Richmond Circuit in Richmond",
+        "date": "December 17, 2026",
+        "distanceKm": 17,
+        "stats": [
+          "17.0 km",
+          "37:41",
+          "161 m"
+        ]
+      },
       {
         "athlete": "David Rondon",
         "athleteId": "1002628",
@@ -148,32 +174,6 @@
           "53:20",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Silvio Lazzarin",
-        "athleteId": "139275594",
-        "activityId": "21373839941",
-        "name": "Pilates mattutino",
-        "date": "December 17, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "11:11",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21373892818",
-        "name": "Morning 🚴‍♂️Ride to Taf 👔",
-        "date": "December 17, 2026",
-        "distanceKm": 6.8,
-        "stats": [
-          "6.8 km",
-          "27:00",
-          "7 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 340082.2
+      "totalWithEstimatesKm": 340112.9
     }
   }
 }

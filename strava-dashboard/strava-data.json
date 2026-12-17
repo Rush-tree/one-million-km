@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T22:30:47.871Z",
+  "generatedAt": "2026-12-17T23:01:24.381Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 658667,
-    "percentComplete": 34.13,
+    "remainingKm": 658601,
+    "percentComplete": 34.14,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 6072.5,
-    "thisWeekActivities": 619,
-    "thisWeekHours": 506,
-    "thisWeekElevationM": 39183,
+    "thisWeekKm": 6138.3,
+    "thisWeekActivities": 622,
+    "thisWeekHours": 509,
+    "thisWeekElevationM": 39821,
     "timesAroundEarth": 8.52,
     "percentToMoon": 88.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28228,
+  "totalActivities": 28231,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 341333000,
-    "totalMovingTime": 97112447,
-    "totalElevation": 2495786.6
+    "totalDistance": 341398800,
+    "totalMovingTime": 97125587,
+    "totalElevation": 2496424.6
   },
   "monthStats": {
-    "totalDistance": 17601100,
-    "totalMovingTime": 5365620,
+    "totalDistance": 17666900,
+    "totalMovingTime": 5378760,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6072500,
-    "totalMovingTime": 1820400,
-    "count": 619
+    "totalDistance": 6138300,
+    "totalMovingTime": 1833540,
+    "count": 622
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 325536,
+    "measuredDistanceKm": 325601.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,10 +124,36 @@
         ]
       },
       {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21382397352",
+        "name": "Nachtradfahrt",
+        "date": "December 17, 2026",
+        "distanceKm": 34.3,
+        "stats": [
+          "34.3 km",
+          "59:15",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21382373803",
+        "name": "Zwift - Bergintervalle (Pwr) - #SubThreshold #Threshold",
+        "date": "December 17, 2026",
+        "distanceKm": 14.4,
+        "stats": [
+          "14.4 km",
+          "58:42",
+          "453 m"
+        ]
+      },
+      {
         "athlete": "Yuri Luna",
         "athleteId": "126667110",
         "activityId": "21382153137",
-        "name": "Musculação ao entardecer",
+        "name": "Em busca da paz",
         "date": "December 17, 2026",
         "distanceKm": 0,
         "stats": [
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "David Rondon",
-        "athleteId": "1002628",
-        "activityId": "21381335354",
-        "name": "Sykkeltur på kvelden",
+        "athlete": "Georg Weinig",
+        "athleteId": "166650923",
+        "activityId": "21382397179",
+        "name": "Laufkallender Tag 17",
         "date": "December 17, 2026",
-        "distanceKm": 24.9,
+        "distanceKm": 17,
         "stats": [
-          "24.9 km",
-          "53:19",
-          "250 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21381513772",
-        "name": "Marche en soirée 🌛",
-        "date": "December 17, 2026",
-        "distanceKm": 1.8,
-        "stats": [
-          "1.8 km",
-          "31:18",
-          "43 m"
-        ]
-      },
-      {
-        "athlete": "Travis Woulfe",
-        "athleteId": "24823170",
-        "activityId": "21381692412",
-        "name": "Afternoon Walk",
-        "date": "December 17, 2026",
-        "distanceKm": 3.3,
-        "stats": [
-          "3.3 km",
-          "2:03:43",
-          "0 m"
+          "17.0 km",
+          "1:44:43",
+          "185 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 341333
+      "totalWithEstimatesKm": 341398.8
     }
   }
 }

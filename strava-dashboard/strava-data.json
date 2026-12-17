@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T08:01:15.528Z",
+  "generatedAt": "2026-12-17T08:30:50.727Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 659887,
+    "remainingKm": 659859,
     "percentComplete": 34.01,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 4852.4,
-    "thisWeekActivities": 516,
-    "thisWeekHours": 423,
-    "thisWeekElevationM": 31044,
+    "thisWeekKm": 4880.5,
+    "thisWeekActivities": 519,
+    "thisWeekHours": 424,
+    "thisWeekElevationM": 31261,
     "timesAroundEarth": 8.49,
     "percentToMoon": 88.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28125,
+  "totalActivities": 28128,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 340112900,
-    "totalMovingTime": 96813947,
-    "totalElevation": 2487647.6
+    "totalDistance": 340141000,
+    "totalMovingTime": 96818507,
+    "totalElevation": 2487864.6
   },
   "monthStats": {
-    "totalDistance": 16381000,
-    "totalMovingTime": 5067120,
+    "totalDistance": 16409100,
+    "totalMovingTime": 5071680,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4852400,
-    "totalMovingTime": 1521900,
-    "count": 516
+    "totalDistance": 4880500,
+    "totalMovingTime": 1526460,
+    "count": 519
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 324315.9,
+    "measuredDistanceKm": 324344,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21374638408",
+        "name": "Zwift - 1 x 3 Min Lightning Lap in Watopia",
+        "date": "December 17, 2026",
+        "distanceKm": 10.1,
+        "stats": [
+          "10.1 km",
+          "19:58",
+          "12 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -126,6 +139,32 @@
       {
         "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
         "athleteId": "4351490",
+        "activityId": "21374502912",
+        "name": "Zwift - Pacer Group Ride with Bernie",
+        "date": "December 17, 2026",
+        "distanceKm": 6.6,
+        "stats": [
+          "6.6 km",
+          "18:33",
+          "84 m"
+        ]
+      },
+      {
+        "athlete": "Irene Adkins",
+        "athleteId": "51333291",
+        "activityId": "21374593076",
+        "name": "Fahrt am Morgen",
+        "date": "December 17, 2026",
+        "distanceKm": 11.3,
+        "stats": [
+          "11.3 km",
+          "41:27",
+          "121 m"
+        ]
+      },
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
         "activityId": "21374365976",
         "name": "Zwift - Richmond Circuit in Richmond",
         "date": "December 17, 2026",
@@ -134,45 +173,6 @@
           "17.0 km",
           "37:41",
           "161 m"
-        ]
-      },
-      {
-        "athlete": "David Rondon",
-        "athleteId": "1002628",
-        "activityId": "21374113309",
-        "name": "Sykkeltur om morgenen",
-        "date": "December 17, 2026",
-        "distanceKm": 4.4,
-        "stats": [
-          "4.4 km",
-          "17:25",
-          "55 m"
-        ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21374256583",
-        "name": "Spaziergang am Morgen",
-        "date": "December 17, 2026",
-        "distanceKm": 4.8,
-        "stats": [
-          "4.8 km",
-          "1:03:05",
-          "64 m"
-        ]
-      },
-      {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21374102590",
-        "name": "Lauf am Morgen",
-        "date": "December 17, 2026",
-        "distanceKm": 14,
-        "stats": [
-          "14.0 km",
-          "53:20",
-          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 340112.9
+      "totalWithEstimatesKm": 340141
     }
   }
 }

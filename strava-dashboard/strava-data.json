@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-16T23:30:48.136Z",
+  "generatedAt": "2026-12-17T00:01:12.344Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 660192,
+    "remainingKm": 660170,
     "percentComplete": 33.98,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
     "weeksToGoal": 45,
-    "projectedDate": "2027-10-28",
+    "projectedDate": "2027-10-29",
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 4547.2,
-    "thisWeekActivities": 482,
-    "thisWeekHours": 394,
-    "thisWeekElevationM": 29364,
+    "thisWeekKm": 4569.5,
+    "thisWeekActivities": 485,
+    "thisWeekHours": 397,
+    "thisWeekElevationM": 29480,
     "timesAroundEarth": 8.48,
     "percentToMoon": 88.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28090,
+  "totalActivities": 28093,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 339807700,
-    "totalMovingTime": 96710327,
-    "totalElevation": 2485967.6
+    "totalDistance": 339830000,
+    "totalMovingTime": 96719927,
+    "totalElevation": 2486083.6
   },
   "monthStats": {
-    "totalDistance": 16075800,
-    "totalMovingTime": 4963500,
+    "totalDistance": 16098100,
+    "totalMovingTime": 4973100,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4547200,
-    "totalMovingTime": 1418280,
-    "count": 482
+    "totalDistance": 4569500,
+    "totalMovingTime": 1427880,
+    "count": 485
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 324010.7,
+    "measuredDistanceKm": 324033,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21372147870",
+        "name": "45 min My Mixtape Two for One Ride with Jenn & Jess",
+        "date": "December 16, 2026",
+        "distanceKm": 19,
+        "stats": [
+          "19.0 km",
+          "45:00",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21372044991",
+        "name": "Musculação ao entardecer",
+        "date": "December 16, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:11:01",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Adriano Perri",
         "athleteId": "99629318",
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21370754287",
-        "name": "Night Walk",
-        "date": "December 16, 2026",
-        "distanceKm": 1,
-        "stats": [
-          "1.0 km",
-          "27:43",
-          "8 m"
-        ]
-      },
-      {
         "athlete": "Yuri Luna",
         "athleteId": "126667110",
         "activityId": "21370790239",
-        "name": "Corrida da tarde",
+        "name": "Corrida para a esperança",
         "date": "December 16, 2026",
         "distanceKm": 8,
         "stats": [
           "8.0 km",
           "41:51",
           "31 m"
-        ]
-      },
-      {
-        "athlete": "Travis Woulfe",
-        "athleteId": "24823170",
-        "activityId": "21370523960",
-        "name": "Lunch Walk",
-        "date": "December 16, 2026",
-        "distanceKm": 5.2,
-        "stats": [
-          "5.2 km",
-          "4:36:41",
-          "47 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 339807.7
+      "totalWithEstimatesKm": 339830
     }
   }
 }

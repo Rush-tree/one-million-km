@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T10:01:02.141Z",
+  "generatedAt": "2026-12-17T10:30:52.786Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 659666,
+    "remainingKm": 659658,
     "percentComplete": 34.03,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 5073.6,
-    "thisWeekActivities": 529,
-    "thisWeekHours": 433,
-    "thisWeekElevationM": 32506,
+    "thisWeekKm": 5081.5,
+    "thisWeekActivities": 532,
+    "thisWeekHours": 434,
+    "thisWeekElevationM": 32688,
     "timesAroundEarth": 8.49,
     "percentToMoon": 88.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28138,
+  "totalActivities": 28141,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 340334100,
-    "totalMovingTime": 96849167,
-    "totalElevation": 2489109.6
+    "totalDistance": 340342000,
+    "totalMovingTime": 96855587,
+    "totalElevation": 2489291.6
   },
   "monthStats": {
-    "totalDistance": 16602200,
-    "totalMovingTime": 5102340,
+    "totalDistance": 16610100,
+    "totalMovingTime": 5108760,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5073600,
-    "totalMovingTime": 1557120,
-    "count": 529
+    "totalDistance": 5081500,
+    "totalMovingTime": 1563540,
+    "count": 532
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 324537.1,
+    "measuredDistanceKm": 324545,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
+        "athleteId": "78581066",
+        "activityId": "21375500940",
+        "name": "5:12 row",
+        "date": "December 17, 2026",
+        "distanceKm": 0.9,
+        "stats": [
+          "0.9 km",
+          "5:13",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Hanna Greß",
+        "athleteId": "75797079",
+        "activityId": "21375527052",
+        "name": "Spaziergang am Morgen",
+        "date": "December 17, 2026",
+        "distanceKm": 4.6,
+        "stats": [
+          "4.6 km",
+          "1:12:28",
+          "59 m"
+        ]
+      },
       {
         "athlete": "Andreas Glaser 🇩🇪🚲",
         "athleteId": "3109388",
@@ -121,19 +147,6 @@
           "30.3 km",
           "1:00:35",
           "259 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21374984820",
-        "name": "Morning Walk",
-        "date": "December 17, 2026",
-        "distanceKm": 2,
-        "stats": [
-          "2.0 km",
-          "31:11",
-          "23 m"
         ]
       },
       {
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21374763425",
-        "name": "Zwift - 1 x 4 Min Lightning Lap in Watopia",
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21375448357",
+        "name": "Afternoon Walk",
         "date": "December 17, 2026",
-        "distanceKm": 10.1,
+        "distanceKm": 2.2,
         "stats": [
-          "10.1 km",
-          "20:13",
-          "18 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21374788512",
-        "name": "Fahrt am Morgen",
-        "date": "December 17, 2026",
-        "distanceKm": 47.9,
-        "stats": [
-          "47.9 km",
-          "1:45:03",
-          "0 m"
+          "2.2 km",
+          "1:12:03",
+          "123 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 340334.1
+      "totalWithEstimatesKm": 340342
     }
   }
 }

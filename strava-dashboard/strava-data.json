@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T14:30:52.231Z",
+  "generatedAt": "2026-12-17T15:01:04.286Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 659522,
+    "remainingKm": 659470,
     "percentComplete": 34.05,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 5217.6,
-    "thisWeekActivities": 552,
-    "thisWeekHours": 451,
-    "thisWeekElevationM": 34147,
+    "thisWeekKm": 5269.4,
+    "thisWeekActivities": 553,
+    "thisWeekHours": 453,
+    "thisWeekElevationM": 34272,
     "timesAroundEarth": 8.5,
     "percentToMoon": 88.6,
     "comparisons": [
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 340478100,
-    "totalMovingTime": 96914027,
-    "totalElevation": 2490750.6
+    "totalDistance": 340529900,
+    "totalMovingTime": 96921887,
+    "totalElevation": 2490875.6
   },
   "monthStats": {
-    "totalDistance": 16746200,
-    "totalMovingTime": 5167200,
+    "totalDistance": 16798000,
+    "totalMovingTime": 5175060,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5217600,
-    "totalMovingTime": 1621980,
-    "count": 552
+    "totalDistance": 5269400,
+    "totalMovingTime": 1629840,
+    "count": 553
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 324681.1,
+    "measuredDistanceKm": 324732.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Jürgen Bootsmann",
+        "athleteId": "30645305",
+        "activityId": "21377847432",
+        "name": "Fahrt am Nachmittag",
+        "date": "December 17, 2026",
+        "distanceKm": 4,
+        "stats": [
+          "4.0 km",
+          "33:20",
+          "5 m"
+        ]
+      },
       {
         "athlete": "Benny Pos",
         "athleteId": "85148884",
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "Alfonso Contreras Calderón",
-        "athleteId": "123434994",
-        "activityId": "21376474518",
-        "name": "Natación a la hora del almuerzo",
+        "athlete": "Nujaim Noorahdheen",
+        "athleteId": "191343444",
+        "activityId": "21377848407",
+        "name": "Evening Run",
         "date": "December 17, 2026",
-        "distanceKm": 1.5,
+        "distanceKm": 6,
         "stats": [
-          "1.5 km",
-          "32:27",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Sascha Gebel",
-        "athleteId": "19964716",
-        "activityId": "21376411363",
-        "name": "Mittagslauf",
-        "date": "December 17, 2026",
-        "distanceKm": 6.7,
-        "stats": [
-          "6.7 km",
-          "41:45",
-          "33 m"
+          "6.0 km",
+          "46:42",
+          "14 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Bärbel Unser",
-        "athleteId": "73612084",
-        "activityId": "21376507328",
-        "name": "Wanderung am Morgen",
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21378159248",
+        "name": "Ciclismo mattutino",
         "date": "December 17, 2026",
-        "distanceKm": 14,
+        "distanceKm": 31.1,
         "stats": [
-          "14.0 km",
-          "3:03:22",
-          "181 m"
+          "31.1 km",
+          "6:25:08",
+          "35 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 340478.1
+      "totalWithEstimatesKm": 340529.9
     }
   }
 }

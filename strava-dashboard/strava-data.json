@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T20:01:00.267Z",
+  "generatedAt": "2026-12-17T20:31:00.370Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 658735,
+    "remainingKm": 658704,
     "percentComplete": 34.13,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 6004.3,
-    "thisWeekActivities": 609,
-    "thisWeekHours": 499,
-    "thisWeekElevationM": 38715,
+    "thisWeekKm": 6035.9,
+    "thisWeekActivities": 611,
+    "thisWeekHours": 501,
+    "thisWeekElevationM": 38965,
     "timesAroundEarth": 8.52,
     "percentToMoon": 88.8,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 53.4,
-        "text": "53.4 return trips Berlin to New York",
+        "value": 53.5,
+        "text": "53.5 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28218,
+  "totalActivities": 28220,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 341264800,
-    "totalMovingTime": 97088807,
-    "totalElevation": 2495318.6
+    "totalDistance": 341296400,
+    "totalMovingTime": 97094807,
+    "totalElevation": 2495568.6
   },
   "monthStats": {
-    "totalDistance": 17532900,
-    "totalMovingTime": 5341980,
+    "totalDistance": 17564500,
+    "totalMovingTime": 5347980,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6004300,
-    "totalMovingTime": 1796760,
-    "count": 609
+    "totalDistance": 6035900,
+    "totalMovingTime": 1802760,
+    "count": 611
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 325467.8,
+    "measuredDistanceKm": 325499.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21381335354",
+        "name": "Sykkeltur på kvelden",
+        "date": "December 17, 2026",
+        "distanceKm": 24.9,
+        "stats": [
+          "24.9 km",
+          "53:19",
+          "250 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -127,26 +140,13 @@
         "athlete": "Marisa Funk",
         "athleteId": "157343980",
         "activityId": "21381121249",
-        "name": "Abendlauf",
+        "name": "Was hast du mir gemacht? Ich kann nicht atmen…😮‍💨",
         "date": "December 17, 2026",
         "distanceKm": 14.5,
         "stats": [
           "14.5 km",
           "1:38:23",
           "67 m"
-        ]
-      },
-      {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21381125970",
-        "name": "Abendlauf",
-        "date": "December 17, 2026",
-        "distanceKm": 6.3,
-        "stats": [
-          "6.3 km",
-          "53:36",
-          "16 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 341264.8
+      "totalWithEstimatesKm": 341296.4
     }
   }
 }

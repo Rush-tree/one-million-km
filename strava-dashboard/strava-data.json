@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T05:01:04.657Z",
+  "generatedAt": "2026-12-17T05:30:50.764Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 660009,
+    "remainingKm": 659983,
     "percentComplete": 34,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 4730.7,
-    "thisWeekActivities": 500,
-    "thisWeekHours": 412,
-    "thisWeekElevationM": 30003,
+    "thisWeekKm": 4756.6,
+    "thisWeekActivities": 502,
+    "thisWeekHours": 414,
+    "thisWeekElevationM": 30353,
     "timesAroundEarth": 8.48,
-    "percentToMoon": 88.4,
+    "percentToMoon": 88.5,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 88.4,
-        "text": "88.4% of the way to the Moon",
+        "value": 88.5,
+        "text": "88.5% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 53.2,
-        "text": "53.2 return trips Berlin to New York",
+        "value": 53.3,
+        "text": "53.3 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28109,
+  "totalActivities": 28111,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 339991200,
-    "totalMovingTime": 96774947,
-    "totalElevation": 2486606.6
+    "totalDistance": 340017100,
+    "totalMovingTime": 96783647,
+    "totalElevation": 2486956.6
   },
   "monthStats": {
-    "totalDistance": 16259300,
-    "totalMovingTime": 5028120,
+    "totalDistance": 16285200,
+    "totalMovingTime": 5036820,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4730700,
-    "totalMovingTime": 1482900,
-    "count": 500
+    "totalDistance": 4756600,
+    "totalMovingTime": 1491600,
+    "count": 502
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 324194.2,
+    "measuredDistanceKm": 324220.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -137,16 +137,29 @@
         ]
       },
       {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21373540424",
-        "name": "Work",
+        "athlete": "Justin Mwenda",
+        "athleteId": "160236798",
+        "activityId": "21373740484",
+        "name": "Morning Run",
         "date": "December 17, 2026",
-        "distanceKm": 6.1,
+        "distanceKm": 10,
         "stats": [
-          "6.1 km",
-          "15:28",
-          "19 m"
+          "10.0 km",
+          "1:14:22",
+          "137 m"
+        ]
+      },
+      {
+        "athlete": "Louis Mwanja",
+        "athleteId": "14992965",
+        "activityId": "21373702980",
+        "name": "Morning Ride",
+        "date": "December 17, 2026",
+        "distanceKm": 15.8,
+        "stats": [
+          "15.8 km",
+          "1:15:54",
+          "213 m"
         ]
       },
       {
@@ -160,19 +173,6 @@
           "14.0 km",
           "1:21:10",
           "28 m"
-        ]
-      },
-      {
-        "athlete": "Brad Miyasato",
-        "athleteId": "53406668",
-        "activityId": "21373531180",
-        "name": "Evening Walk",
-        "date": "December 16, 2026",
-        "distanceKm": 5.8,
-        "stats": [
-          "5.8 km",
-          "1:05:45",
-          "8 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 339991.2
+      "totalWithEstimatesKm": 340017.1
     }
   }
 }

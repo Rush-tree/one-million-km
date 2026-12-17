@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T10:30:52.786Z",
+  "generatedAt": "2026-12-17T11:01:03.569Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 659658,
-    "percentComplete": 34.03,
+    "remainingKm": 659650,
+    "percentComplete": 34.04,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 5081.5,
-    "thisWeekActivities": 532,
-    "thisWeekHours": 434,
-    "thisWeekElevationM": 32688,
+    "thisWeekKm": 5090,
+    "thisWeekActivities": 536,
+    "thisWeekHours": 436,
+    "thisWeekElevationM": 32730,
     "timesAroundEarth": 8.49,
     "percentToMoon": 88.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28141,
+  "totalActivities": 28145,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 340342000,
-    "totalMovingTime": 96855587,
-    "totalElevation": 2489291.6
+    "totalDistance": 340350500,
+    "totalMovingTime": 96862547,
+    "totalElevation": 2489333.6
   },
   "monthStats": {
-    "totalDistance": 16610100,
-    "totalMovingTime": 5108760,
+    "totalDistance": 16618600,
+    "totalMovingTime": 5115720,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5081500,
-    "totalMovingTime": 1563540,
-    "count": 532
+    "totalDistance": 5090000,
+    "totalMovingTime": 1570500,
+    "count": 536
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 324545,
+    "measuredDistanceKm": 324553.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21375765150",
+        "name": "Morning Walk",
+        "date": "December 17, 2026",
+        "distanceKm": 1.7,
+        "stats": [
+          "1.7 km",
+          "27:34",
+          "7 m"
+        ]
+      },
       {
         "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
         "athleteId": "78581066",
@@ -124,6 +137,32 @@
         ]
       },
       {
+        "athlete": "René Rosenberger",
+        "athleteId": "757098365",
+        "activityId": "21375691152",
+        "name": "Gewichtstraining zur Mittagszeit",
+        "date": "December 17, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "28:24",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Adriano Perri",
+        "athleteId": "99629318",
+        "activityId": "21375769596",
+        "name": "Lunch Run",
+        "date": "December 17, 2026",
+        "distanceKm": 6.6,
+        "stats": [
+          "6.6 km",
+          "45:13",
+          "35 m"
+        ]
+      },
+      {
         "athlete": "Hanna Greß",
         "athleteId": "75797079",
         "activityId": "21375527052",
@@ -134,45 +173,6 @@
           "4.6 km",
           "1:12:28",
           "59 m"
-        ]
-      },
-      {
-        "athlete": "Andreas Glaser 🇩🇪🚲",
-        "athleteId": "3109388",
-        "activityId": "21375281938",
-        "name": "Zwift - Richmond Circuit in Richmond",
-        "date": "December 17, 2026",
-        "distanceKm": 30.3,
-        "stats": [
-          "30.3 km",
-          "1:00:35",
-          "259 m"
-        ]
-      },
-      {
-        "athlete": "Herbert Tüns",
-        "athleteId": "42803858",
-        "activityId": "21375127847",
-        "name": "Zwift - Pacer Group Ride with Miguel",
-        "date": "December 17, 2026",
-        "distanceKm": 32.7,
-        "stats": [
-          "32.7 km",
-          "1:00:52",
-          "239 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21375448357",
-        "name": "Afternoon Walk",
-        "date": "December 17, 2026",
-        "distanceKm": 2.2,
-        "stats": [
-          "2.2 km",
-          "1:12:03",
-          "123 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 340342
+      "totalWithEstimatesKm": 340350.5
     }
   }
 }

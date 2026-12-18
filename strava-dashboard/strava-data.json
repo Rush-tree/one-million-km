@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T21:30:56.369Z",
+  "generatedAt": "2026-12-18T22:01:01.663Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 657184,
+    "remainingKm": 657161,
     "percentComplete": 34.28,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 7556,
-    "thisWeekActivities": 781,
-    "thisWeekHours": 644,
-    "thisWeekElevationM": 51928,
+    "thisWeekKm": 7578.2,
+    "thisWeekActivities": 784,
+    "thisWeekHours": 647,
+    "thisWeekElevationM": 52024,
     "timesAroundEarth": 8.55,
     "percentToMoon": 89.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28394,
+  "totalActivities": 28397,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 342816500,
-    "totalMovingTime": 97611227,
-    "totalElevation": 2508531.6
+    "totalDistance": 342838700,
+    "totalMovingTime": 97621247,
+    "totalElevation": 2508627.6
   },
   "monthStats": {
-    "totalDistance": 19084600,
-    "totalMovingTime": 5864400,
+    "totalDistance": 19106800,
+    "totalMovingTime": 5874420,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7556000,
-    "totalMovingTime": 2319180,
-    "count": 781
+    "totalDistance": 7578200,
+    "totalMovingTime": 2329200,
+    "count": 784
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 327019.5,
+    "measuredDistanceKm": 327041.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21392175429",
+        "name": "Caminhada ao entardecer",
+        "date": "December 18, 2026",
+        "distanceKm": 3,
+        "stats": [
+          "3.0 km",
+          "33:24",
+          "30 m"
+        ]
+      },
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21392135369",
+        "name": "Night Walk",
+        "date": "December 18, 2026",
+        "distanceKm": 1,
+        "stats": [
+          "1.0 km",
+          "33:19",
+          "3 m"
+        ]
+      },
+      {
+        "athlete": "Georg Weinig",
+        "athleteId": "166650923",
+        "activityId": "21392119849",
+        "name": "Laufkallender Tag 18",
+        "date": "December 18, 2026",
+        "distanceKm": 18,
+        "stats": [
+          "18.0 km",
+          "1:48:07",
+          "63 m"
+        ]
+      },
       {
         "athlete": "Muhammed Edip KARABACAK 🇹🇷",
         "athleteId": "47897742",
@@ -135,45 +174,6 @@
           "1:01:55",
           "89 m"
         ]
-      },
-      {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21391183827",
-        "name": "Abendlauf",
-        "date": "December 18, 2026",
-        "distanceKm": 7.5,
-        "stats": [
-          "7.5 km",
-          "58:51",
-          "27 m"
-        ]
-      },
-      {
-        "athlete": "Paweł Siergiej",
-        "athleteId": "147932574",
-        "activityId": "21391037817",
-        "name": "Wieczorne bieganie",
-        "date": "December 18, 2026",
-        "distanceKm": 8.5,
-        "stats": [
-          "8.5 km",
-          "50:30",
-          "72 m"
-        ]
-      },
-      {
-        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
-        "athleteId": "47897742",
-        "activityId": "21390860378",
-        "name": "Akşam Koşu",
-        "date": "December 18, 2026",
-        "distanceKm": 24.2,
-        "stats": [
-          "24.2 km",
-          "2:40:05",
-          "199 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 342816.5
+      "totalWithEstimatesKm": 342838.7
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T04:00:58.918Z",
+  "generatedAt": "2026-12-18T04:30:52.825Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 658379,
+    "remainingKm": 658444,
     "percentComplete": 34.16,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 6360.3,
+    "thisWeekKm": 6295.4,
     "thisWeekActivities": 632,
-    "thisWeekHours": 522,
-    "thisWeekElevationM": 40797,
+    "thisWeekHours": 519,
+    "thisWeekElevationM": 40613,
     "timesAroundEarth": 8.52,
     "percentToMoon": 88.9,
     "comparisons": [
@@ -70,18 +70,18 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 341620800,
-    "totalMovingTime": 97170527,
-    "totalElevation": 2497400.6
+    "totalDistance": 341555900,
+    "totalMovingTime": 97160687,
+    "totalElevation": 2497216.6
   },
   "monthStats": {
-    "totalDistance": 17888900,
-    "totalMovingTime": 5423700,
+    "totalDistance": 17824000,
+    "totalMovingTime": 5413860,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6360300,
-    "totalMovingTime": 1878480,
+    "totalDistance": 6295400,
+    "totalMovingTime": 1868640,
     "count": 632
   },
   "lastWeekStats": {
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 325823.8,
+    "measuredDistanceKm": 325758.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,6 +121,19 @@
           "2.0 km",
           "22:20",
           "44 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21384398097",
+        "name": "Friday Morning HIIT",
+        "date": "December 18, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "17:04",
+          "0 m"
         ]
       },
       {
@@ -153,26 +166,13 @@
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
         "activityId": "21384057836",
-        "name": "Mumbai Morning Ride",
+        "name": "DECEMBER MNG RIDE NO 18 🚵‍♂️",
         "date": "December 18, 2026",
         "distanceKm": 65.1,
         "stats": [
           "65.1 km",
           "3:09:17",
           "202 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21384057174",
-        "name": "Morning Ride",
-        "date": "December 18, 2026",
-        "distanceKm": 64.8,
-        "stats": [
-          "64.8 km",
-          "3:08:56",
-          "184 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 341620.8
+      "totalWithEstimatesKm": 341555.9
     }
   }
 }

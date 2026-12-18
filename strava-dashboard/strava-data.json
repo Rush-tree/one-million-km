@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T11:01:08.177Z",
+  "generatedAt": "2026-12-18T11:30:58.535Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 658228,
+    "remainingKm": 658208,
     "percentComplete": 34.18,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 6511.6,
-    "thisWeekActivities": 679,
-    "thisWeekHours": 551,
-    "thisWeekElevationM": 42765,
+    "thisWeekKm": 6531.2,
+    "thisWeekActivities": 683,
+    "thisWeekHours": 555,
+    "thisWeekElevationM": 43007,
     "timesAroundEarth": 8.53,
     "percentToMoon": 88.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28290,
+  "totalActivities": 28295,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 341772100,
-    "totalMovingTime": 97274447,
-    "totalElevation": 2499368.6
+    "totalDistance": 341791700,
+    "totalMovingTime": 97289507,
+    "totalElevation": 2499610.6
   },
   "monthStats": {
-    "totalDistance": 18040200,
-    "totalMovingTime": 5527620,
+    "totalDistance": 18059800,
+    "totalMovingTime": 5542680,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6511600,
-    "totalMovingTime": 1982400,
-    "count": 679
+    "totalDistance": 6531200,
+    "totalMovingTime": 1997460,
+    "count": 683
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 325975.1,
+    "measuredDistanceKm": 325994.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21386791294",
+        "name": "30 min Pop Ride with Olivia Amato",
+        "date": "December 18, 2026",
+        "distanceKm": 12.2,
+        "stats": [
+          "12.2 km",
+          "30:00",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Alois Petrausch",
+        "athleteId": "40799429",
+        "activityId": "21386785462",
+        "name": "Mittagspaziergang",
+        "date": "December 18, 2026",
+        "distanceKm": 0.5,
+        "stats": [
+          "0.5 km",
+          "12:49",
+          "0 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Ulf Nuglisch",
-        "athleteId": "62746305",
-        "activityId": "21386210840",
-        "name": "Laufband Power Go Erwärmung",
+        "athlete": "Birgit Marco",
+        "athleteId": "63425596",
+        "activityId": "21386685081",
+        "name": "Skikurs ⛷️❄️",
         "date": "December 18, 2026",
-        "distanceKm": 2.3,
+        "distanceKm": 6.8,
         "stats": [
-          "2.3 km",
-          "25:07",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21386138334",
-        "name": "Morning Walk",
-        "date": "December 18, 2026",
-        "distanceKm": 3.8,
-        "stats": [
-          "3.8 km",
-          "35:22",
-          "24 m"
-        ]
-      },
-      {
-        "athlete": "Alfonso Contreras Calderón",
-        "athleteId": "123434994",
-        "activityId": "21386006301",
-        "name": "Entrenamiento con pesas matutino",
-        "date": "December 18, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "34:15",
-          "0 m"
+          "6.8 km",
+          "3:09:26",
+          "243 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 341772.1
+      "totalWithEstimatesKm": 341791.7
     }
   }
 }

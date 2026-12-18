@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T13:30:52.409Z",
+  "generatedAt": "2026-12-18T14:01:07.847Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 657829,
+    "remainingKm": 657837,
     "percentComplete": 34.22,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 6910.8,
-    "thisWeekActivities": 709,
-    "thisWeekHours": 581,
-    "thisWeekElevationM": 46304,
+    "thisWeekKm": 6902.8,
+    "thisWeekActivities": 714,
+    "thisWeekHours": 584,
+    "thisWeekElevationM": 46638,
     "timesAroundEarth": 8.54,
     "percentToMoon": 89,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28320,
+  "totalActivities": 28326,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 342171300,
-    "totalMovingTime": 97382327,
-    "totalElevation": 2502907.6
+    "totalDistance": 342163300,
+    "totalMovingTime": 97395287,
+    "totalElevation": 2503241.6
   },
   "monthStats": {
-    "totalDistance": 18439400,
-    "totalMovingTime": 5635500,
+    "totalDistance": 18431400,
+    "totalMovingTime": 5648460,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6910800,
-    "totalMovingTime": 2090280,
-    "count": 709
+    "totalDistance": 6902800,
+    "totalMovingTime": 2103240,
+    "count": 714
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,35 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 326374.3,
+    "measuredDistanceKm": 326366.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Domenic Winges",
-        "athleteId": "179823094",
-        "activityId": "21387697538",
-        "name": "Nachmittagstraining",
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21388331878",
+        "name": "Yoga am Nachmittag",
         "date": "December 18, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
-          "20:16",
+          "36:36",
           "0 m"
+        ]
+      },
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21388230707",
+        "name": "Zwift - Richmond Circuit in Richmond",
+        "date": "December 18, 2026",
+        "distanceKm": 17,
+        "stats": [
+          "17.0 km",
+          "39:39",
+          "161 m"
         ]
       },
       {
@@ -137,42 +150,29 @@
         ]
       },
       {
-        "athlete": "Tim Siber",
-        "athleteId": "91630363",
-        "activityId": "21387724274",
-        "name": "Lunch Run",
+        "athlete": "Britta Prasse",
+        "athleteId": "200634990",
+        "activityId": "21388077469",
+        "name": "Lauf am Nachmittag",
         "date": "December 18, 2026",
-        "distanceKm": 12.1,
+        "distanceKm": 9.8,
         "stats": [
-          "12.1 km",
-          "1:06:12",
-          "95 m"
+          "9.8 km",
+          "1:05:45",
+          "93 m"
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21387605321",
-        "name": "Mittagsradfahrt",
+        "athlete": "Frederik Schäfer",
+        "athleteId": "135167529",
+        "activityId": "21388087352",
+        "name": "2026-12-18Ride",
         "date": "December 18, 2026",
-        "distanceKm": 61.5,
+        "distanceKm": 23.2,
         "stats": [
-          "61.5 km",
-          "2:09:34",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21387567162",
-        "name": "Zwift - Race: Stage 2 - Zwift Epic - Paris Toujours (C)",
-        "date": "December 18, 2026",
-        "distanceKm": 72.5,
-        "stats": [
-          "72.5 km",
-          "2:09:28",
-          "457 m"
+          "23.2 km",
+          "56:01",
+          "63 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 342171.3
+      "totalWithEstimatesKm": 342163.3
     }
   }
 }

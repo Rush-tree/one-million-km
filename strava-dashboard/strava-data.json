@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T05:01:05.434Z",
+  "generatedAt": "2026-12-18T05:30:57.873Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 658427,
+    "remainingKm": 658416,
     "percentComplete": 34.16,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 6312.7,
-    "thisWeekActivities": 637,
-    "thisWeekHours": 522,
-    "thisWeekElevationM": 40724,
+    "thisWeekKm": 6323.4,
+    "thisWeekActivities": 638,
+    "thisWeekHours": 523,
+    "thisWeekElevationM": 40770,
     "timesAroundEarth": 8.52,
     "percentToMoon": 88.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28246,
+  "totalActivities": 28247,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 341573200,
-    "totalMovingTime": 97170287,
-    "totalElevation": 2497327.6
+    "totalDistance": 341583900,
+    "totalMovingTime": 97174007,
+    "totalElevation": 2497373.6
   },
   "monthStats": {
-    "totalDistance": 17841300,
-    "totalMovingTime": 5423460,
+    "totalDistance": 17852000,
+    "totalMovingTime": 5427180,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6312700,
-    "totalMovingTime": 1878240,
-    "count": 637
+    "totalDistance": 6323400,
+    "totalMovingTime": 1881960,
+    "count": 638
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 325776.2,
+    "measuredDistanceKm": 325786.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Brad Miyasato",
+        "athleteId": "53406668",
+        "activityId": "21384577097",
+        "name": "Evening Walk",
+        "date": "December 17, 2026",
+        "distanceKm": 3.3,
+        "stats": [
+          "3.3 km",
+          "37:29",
+          "6 m"
+        ]
+      },
       {
         "athlete": "Susi Wong",
         "athleteId": "44756315",
@@ -140,7 +153,7 @@
         "athlete": "siavash Akbari",
         "athleteId": "56213794",
         "activityId": "21384503339",
-        "name": "Morning Walk",
+        "name": "Walking - December 2026 - Enghelab complex 🌞🚶🕊",
         "date": "December 18, 2026",
         "distanceKm": 2.6,
         "stats": [
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "siavash Akbari",
-        "athleteId": "56213794",
-        "activityId": "21384505844",
+        "athlete": "Justin Mwenda",
+        "athleteId": "160236798",
+        "activityId": "21384537084",
         "name": "Morning Run",
         "date": "December 18, 2026",
-        "distanceKm": 2.6,
+        "distanceKm": 10,
         "stats": [
-          "2.6 km",
-          "42:38",
-          "48 m"
-        ]
-      },
-      {
-        "athlete": "Bülent Sevil",
-        "athleteId": "156559910",
-        "activityId": "21384507604",
-        "name": "Açık alanda koşu",
-        "date": "December 18, 2026",
-        "distanceKm": 11.9,
-        "stats": [
-          "11.9 km",
-          "1:00:42",
-          "14 m"
+          "10.0 km",
+          "57:15",
+          "88 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 341573.2
+      "totalWithEstimatesKm": 341583.9
     }
   }
 }

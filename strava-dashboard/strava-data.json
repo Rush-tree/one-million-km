@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T17:01:09.251Z",
+  "generatedAt": "2026-12-18T17:30:59.235Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 657336,
+    "remainingKm": 657297,
     "percentComplete": 34.27,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 7403.3,
-    "thisWeekActivities": 759,
-    "thisWeekHours": 624,
-    "thisWeekElevationM": 50852,
+    "thisWeekKm": 7442.3,
+    "thisWeekActivities": 763,
+    "thisWeekHours": 628,
+    "thisWeekElevationM": 51245,
     "timesAroundEarth": 8.55,
-    "percentToMoon": 89.1,
+    "percentToMoon": 89.2,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 89.1,
-        "text": "89.1% of the way to the Moon",
+        "value": 89.2,
+        "text": "89.2% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28371,
+  "totalActivities": 28375,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 342663800,
-    "totalMovingTime": 97537787,
-    "totalElevation": 2507455.6
+    "totalDistance": 342702800,
+    "totalMovingTime": 97553447,
+    "totalElevation": 2507848.6
   },
   "monthStats": {
-    "totalDistance": 18931900,
-    "totalMovingTime": 5790960,
+    "totalDistance": 18970900,
+    "totalMovingTime": 5806620,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7403300,
-    "totalMovingTime": 2245740,
-    "count": 759
+    "totalDistance": 7442300,
+    "totalMovingTime": 2261400,
+    "count": 763
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 326866.8,
+    "measuredDistanceKm": 326905.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -137,19 +137,6 @@
         ]
       },
       {
-        "athlete": "conny tonder",
-        "athleteId": "66434073",
-        "activityId": "21389308993",
-        "name": "Zwift - Cobbled Climbs in Richmond",
-        "date": "December 18, 2026",
-        "distanceKm": 9.4,
-        "stats": [
-          "9.4 km",
-          "24:27",
-          "136 m"
-        ]
-      },
-      {
         "athlete": "Hans-Georg Acker ♣",
         "athleteId": "34456629",
         "activityId": "21389477928",
@@ -174,6 +161,19 @@
           "43:13",
           "20 m"
         ]
+      },
+      {
+        "athlete": "Bülent Sevil",
+        "athleteId": "156559910",
+        "activityId": "21390198204",
+        "name": "Güç",
+        "date": "December 18, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:18:50",
+          "0 m"
+        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 342663.8
+      "totalWithEstimatesKm": 342702.8
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T02:30:44.887Z",
+  "generatedAt": "2026-12-18T03:00:57.227Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 658563,
-    "percentComplete": 34.14,
+    "remainingKm": 658432,
+    "percentComplete": 34.16,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 6176.7,
-    "thisWeekActivities": 626,
-    "thisWeekHours": 512,
-    "thisWeekElevationM": 40314,
+    "thisWeekKm": 6307.8,
+    "thisWeekActivities": 629,
+    "thisWeekHours": 518,
+    "thisWeekElevationM": 40705,
     "timesAroundEarth": 8.52,
-    "percentToMoon": 88.8,
+    "percentToMoon": 88.9,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 88.8,
-        "text": "88.8% of the way to the Moon",
+        "value": 88.9,
+        "text": "88.9% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 51.3,
-        "text": "51.3× the length of the Nile",
+        "value": 51.4,
+        "text": "51.4× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28235,
+  "totalActivities": 28238,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 341437200,
-    "totalMovingTime": 97134227,
-    "totalElevation": 2496917.6
+    "totalDistance": 341568300,
+    "totalMovingTime": 97156967,
+    "totalElevation": 2497308.6
   },
   "monthStats": {
-    "totalDistance": 17705300,
-    "totalMovingTime": 5387400,
+    "totalDistance": 17836400,
+    "totalMovingTime": 5410140,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6176700,
-    "totalMovingTime": 1842180,
-    "count": 626
+    "totalDistance": 6307800,
+    "totalMovingTime": 1864920,
+    "count": 629
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 325640.2,
+    "measuredDistanceKm": 325771.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,6 +121,32 @@
           "9.1 km",
           "20:00",
           "0 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21384057836",
+        "name": "Mumbai Morning Ride",
+        "date": "December 18, 2026",
+        "distanceKm": 65.1,
+        "stats": [
+          "65.1 km",
+          "3:09:17",
+          "202 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21384057174",
+        "name": "Morning Ride",
+        "date": "December 18, 2026",
+        "distanceKm": 64.8,
+        "stats": [
+          "64.8 km",
+          "3:08:56",
+          "184 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "34:52",
           "22 m"
         ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21382397352",
-        "name": "Nachtradfahrt",
-        "date": "December 17, 2026",
-        "distanceKm": 34.3,
-        "stats": [
-          "34.3 km",
-          "59:15",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Georg Weinig",
-        "athleteId": "166650923",
-        "activityId": "21382397179",
-        "name": "Laufkallender Tag 17",
-        "date": "December 17, 2026",
-        "distanceKm": 17,
-        "stats": [
-          "17.0 km",
-          "1:44:43",
-          "185 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 341437.2
+      "totalWithEstimatesKm": 341568.3
     }
   }
 }

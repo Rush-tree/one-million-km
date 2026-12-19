@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T11:01:02.334Z",
+  "generatedAt": "2026-12-19T11:30:54.644Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 656520,
+    "remainingKm": 656475,
     "percentComplete": 34.35,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 8219.5,
-    "thisWeekActivities": 848,
-    "thisWeekHours": 695,
-    "thisWeekElevationM": 55825,
+    "thisWeekKm": 8264.2,
+    "thisWeekActivities": 853,
+    "thisWeekHours": 699,
+    "thisWeekElevationM": 56116,
     "timesAroundEarth": 8.57,
     "percentToMoon": 89.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28462,
+  "totalActivities": 28467,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 343480000,
-    "totalMovingTime": 97795367,
-    "totalElevation": 2512428.6
+    "totalDistance": 343524700,
+    "totalMovingTime": 97808867,
+    "totalElevation": 2512719.6
   },
   "monthStats": {
-    "totalDistance": 19748100,
-    "totalMovingTime": 6048540,
+    "totalDistance": 19792800,
+    "totalMovingTime": 6062040,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8219500,
-    "totalMovingTime": 2503320,
-    "count": 848
+    "totalDistance": 8264200,
+    "totalMovingTime": 2516820,
+    "count": 853
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,61 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 327683,
+    "measuredDistanceKm": 327727.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21396781574",
-        "name": "Zwift - Hilly Route in Watopia",
-        "date": "December 19, 2026",
-        "distanceKm": 6,
-        "stats": [
-          "6.0 km",
-          "14:40",
-          "74 m"
-        ]
-      },
-      {
         "athlete": "Ricardo Ferre",
         "athleteId": "45223374",
-        "activityId": "21396820748",
-        "name": "Zwift - Greater London Flat in London",
+        "activityId": "21397204976",
+        "name": "Zwift - London Flat in London",
         "date": "December 19, 2026",
         "distanceKm": 12.4,
         "stats": [
           "12.4 km",
-          "25:58",
-          "53 m"
+          "29:07",
+          "117 m"
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21396731862",
-        "name": "Morning Walk",
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21397050034",
+        "name": "Zwift - Hilly Route in Watopia",
         "date": "December 19, 2026",
-        "distanceKm": 1.4,
+        "distanceKm": 10.1,
         "stats": [
-          "1.4 km",
-          "27:05",
+          "10.1 km",
+          "20:29",
+          "112 m"
+        ]
+      },
+      {
+        "athlete": "Julian Klaas",
+        "athleteId": "157058434",
+        "activityId": "21397307163",
+        "name": "Lower A (Strength)",
+        "date": "December 19, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "59:19",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Goro Shigeno",
-        "athleteId": "37029557",
-        "activityId": "21396691722",
-        "name": "Afternoon Ride",
-        "date": "December 19, 2026",
-        "distanceKm": 5.6,
-        "stats": [
-          "5.6 km",
-          "37:16",
-          "15 m"
         ]
       },
       {
@@ -173,6 +160,19 @@
           "9.7 km",
           "1:24:23",
           "3 m"
+        ]
+      },
+      {
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21397267369",
+        "name": "Ciclismo mattutino",
+        "date": "December 19, 2026",
+        "distanceKm": 17,
+        "stats": [
+          "17.0 km",
+          "2:11:25",
+          "21 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 343480
+      "totalWithEstimatesKm": 343524.7
     }
   }
 }

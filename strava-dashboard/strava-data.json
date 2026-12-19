@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T03:01:01.669Z",
+  "generatedAt": "2026-12-19T03:30:52.820Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 656974,
-    "percentComplete": 34.3,
+    "remainingKm": 656838,
+    "percentComplete": 34.32,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 7765.9,
-    "thisWeekActivities": 797,
-    "thisWeekHours": 661,
-    "thisWeekElevationM": 52701,
+    "thisWeekKm": 7902,
+    "thisWeekActivities": 799,
+    "thisWeekHours": 667,
+    "thisWeekElevationM": 53085,
     "timesAroundEarth": 8.56,
-    "percentToMoon": 89.2,
+    "percentToMoon": 89.3,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 89.2,
-        "text": "89.2% of the way to the Moon",
+        "value": 89.3,
+        "text": "89.3% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28410,
+  "totalActivities": 28411,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 343026400,
-    "totalMovingTime": 97670627,
-    "totalElevation": 2509304.6
+    "totalDistance": 343162500,
+    "totalMovingTime": 97692467,
+    "totalElevation": 2509688.6
   },
   "monthStats": {
-    "totalDistance": 19294500,
-    "totalMovingTime": 5923800,
+    "totalDistance": 19430600,
+    "totalMovingTime": 5945640,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7765900,
-    "totalMovingTime": 2378580,
-    "count": 797
+    "totalDistance": 7902000,
+    "totalMovingTime": 2400420,
+    "count": 799
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 327229.4,
+    "measuredDistanceKm": 327365.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,6 +121,32 @@
           "7.3 km",
           "1:05:57",
           "59 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21394175406",
+        "name": "Morning Ride",
+        "date": "December 19, 2026",
+        "distanceKm": 67.7,
+        "stats": [
+          "67.7 km",
+          "3:22:53",
+          "182 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21394177374",
+        "name": "Morning Ride",
+        "date": "December 19, 2026",
+        "distanceKm": 68.3,
+        "stats": [
+          "68.3 km",
+          "3:23:35",
+          "202 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "1:20:20",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Yuri Luna",
-        "athleteId": "126667110",
-        "activityId": "21392175429",
-        "name": "Caminhada ao entardecer",
-        "date": "December 18, 2026",
-        "distanceKm": 3,
-        "stats": [
-          "3.0 km",
-          "33:24",
-          "30 m"
-        ]
-      },
-      {
-        "athlete": "Georg Weinig",
-        "athleteId": "166650923",
-        "activityId": "21392119849",
-        "name": "Laufkallender Tag 18",
-        "date": "December 18, 2026",
-        "distanceKm": 18,
-        "stats": [
-          "18.0 km",
-          "1:48:07",
-          "63 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 343026.4
+      "totalWithEstimatesKm": 343162.5
     }
   }
 }

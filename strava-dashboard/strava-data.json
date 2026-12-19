@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T13:30:58.307Z",
+  "generatedAt": "2026-12-19T14:01:06.916Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 656119,
-    "percentComplete": 34.39,
+    "remainingKm": 655999,
+    "percentComplete": 34.4,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 8620.3,
-    "thisWeekActivities": 871,
-    "thisWeekHours": 726,
-    "thisWeekElevationM": 57970,
+    "thisWeekKm": 8741,
+    "thisWeekActivities": 876,
+    "thisWeekHours": 734,
+    "thisWeekElevationM": 58873,
     "timesAroundEarth": 8.58,
     "percentToMoon": 89.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28484,
+  "totalActivities": 28489,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 343880800,
-    "totalMovingTime": 97906427,
-    "totalElevation": 2514573.6
+    "totalDistance": 344001500,
+    "totalMovingTime": 97933307,
+    "totalElevation": 2515476.6
   },
   "monthStats": {
-    "totalDistance": 20148900,
-    "totalMovingTime": 6159600,
+    "totalDistance": 20269600,
+    "totalMovingTime": 6186480,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8620300,
-    "totalMovingTime": 2614380,
-    "count": 871
+    "totalDistance": 8741000,
+    "totalMovingTime": 2641260,
+    "count": 876
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 328083.8,
+    "measuredDistanceKm": 328204.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21398914528",
+        "name": "Ettermiddag med sykkeltur",
+        "date": "December 19, 2026",
+        "distanceKm": 4.4,
+        "stats": [
+          "4.4 km",
+          "32:10",
+          "56 m"
+        ]
+      },
       {
         "athlete": "Cristian Stănciulescu",
         "athleteId": "67352997",
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "Alex 3R",
-        "athleteId": "89054684",
-        "activityId": "21398246517",
-        "name": "Strong Mermaid needs her Protein Shake",
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21398974383",
+        "name": "Spaziergang am Nachmittag",
         "date": "December 19, 2026",
-        "distanceKm": 15.4,
+        "distanceKm": 6.7,
         "stats": [
-          "15.4 km",
-          "1:42:11",
-          "438 m"
-        ]
-      },
-      {
-        "athlete": "Yuri Luna",
-        "athleteId": "126667110",
-        "activityId": "21398063987",
-        "name": "HIIT matinal",
-        "date": "December 19, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:47:00",
-          "0 m"
+          "6.7 km",
+          "1:44:09",
+          "29 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "René Rosenberger",
-        "athleteId": "757098365",
-        "activityId": "21397692121",
-        "name": "Lauf am Morgen",
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21398761830",
+        "name": "Spaziergang am Morgen",
         "date": "December 19, 2026",
-        "distanceKm": 27,
+        "distanceKm": 8,
         "stats": [
-          "27.0 km",
-          "2:31:07",
-          "223 m"
+          "8.0 km",
+          "7:13:32",
+          "64 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 343880.8
+      "totalWithEstimatesKm": 344001.5
     }
   }
 }

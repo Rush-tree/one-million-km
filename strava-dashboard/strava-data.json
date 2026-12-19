@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T16:31:05.065Z",
+  "generatedAt": "2026-12-19T17:01:02.379Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 655346,
+    "remainingKm": 655290,
     "percentComplete": 34.47,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 9393.2,
-    "thisWeekActivities": 903,
-    "thisWeekHours": 770,
-    "thisWeekElevationM": 73284,
+    "thisWeekKm": 9449.1,
+    "thisWeekActivities": 908,
+    "thisWeekHours": 775,
+    "thisWeekElevationM": 73651,
     "timesAroundEarth": 8.6,
     "percentToMoon": 89.7,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28514,
+  "totalActivities": 28519,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 344653700,
-    "totalMovingTime": 98065667,
-    "totalElevation": 2529887.6
+    "totalDistance": 344709600,
+    "totalMovingTime": 98080427,
+    "totalElevation": 2530254.6
   },
   "monthStats": {
-    "totalDistance": 20921800,
-    "totalMovingTime": 6318840,
+    "totalDistance": 20977700,
+    "totalMovingTime": 6333600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9393200,
-    "totalMovingTime": 2773620,
-    "count": 903
+    "totalDistance": 9449100,
+    "totalMovingTime": 2788380,
+    "count": 908
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 328856.7,
+    "measuredDistanceKm": 328912.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
+        "athleteId": "9696032",
+        "activityId": "21400883704",
+        "name": "Zwift - Beach Island Loop in Watopia",
+        "date": "December 19, 2026",
+        "distanceKm": 11.2,
+        "stats": [
+          "11.2 km",
+          "27:14",
+          "40 m"
+        ]
+      },
+      {
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21400769535",
+        "name": "Zwift - 1 x 3 Min Lightning Lap in Watopia",
+        "date": "December 19, 2026",
+        "distanceKm": 10.2,
+        "stats": [
+          "10.2 km",
+          "19:59",
+          "12 m"
+        ]
+      },
       {
         "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
         "athleteId": "78581066",
@@ -127,7 +153,7 @@
         "athlete": "Josué González 🇵🇷",
         "athleteId": "178408867",
         "activityId": "21400710869",
-        "name": "Morning Run",
+        "name": "MMMX 🇲🇽 EASY 🏃‍♂️",
         "date": "December 19, 2026",
         "distanceKm": 9.9,
         "stats": [
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Fabrice Clausse",
-        "athleteId": "162101062",
-        "activityId": "21400143892",
-        "name": "Marche dans l'après-midi",
+        "athlete": "Georg Weinig",
+        "athleteId": "166650923",
+        "activityId": "21400975835",
+        "name": "Laufkallender Tag 19",
         "date": "December 19, 2026",
-        "distanceKm": 2.9,
+        "distanceKm": 19,
         "stats": [
-          "2.9 km",
-          "35:16",
-          "50 m"
-        ]
-      },
-      {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21399764935",
-        "name": "Traillauf am Nachmittag",
-        "date": "December 19, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "27:43",
-          "77 m"
-        ]
-      },
-      {
-        "athlete": "Hans-Georg Acker ♣",
-        "athleteId": "34456629",
-        "activityId": "21399541024",
-        "name": "RR Home for christmas 🎄🇦🇹",
-        "date": "December 19, 2026",
-        "distanceKm": 102.8,
-        "stats": [
-          "102.8 km",
-          "4:13:27",
-          "737 m"
+          "19.0 km",
+          "2:08:24",
+          "72 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 344653.7
+      "totalWithEstimatesKm": 344709.6
     }
   }
 }

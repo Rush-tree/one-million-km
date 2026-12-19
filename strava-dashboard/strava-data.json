@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T13:01:21.432Z",
+  "generatedAt": "2026-12-19T13:27:27.754Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 656236,
-    "percentComplete": 34.38,
+    "remainingKm": 656119,
+    "percentComplete": 34.39,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 8503.6,
-    "thisWeekActivities": 867,
-    "thisWeekHours": 719,
-    "thisWeekElevationM": 57497,
+    "thisWeekKm": 8620.3,
+    "thisWeekActivities": 871,
+    "thisWeekHours": 726,
+    "thisWeekElevationM": 57970,
     "timesAroundEarth": 8.58,
-    "percentToMoon": 89.4,
+    "percentToMoon": 89.5,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 89.4,
-        "text": "89.4% of the way to the Moon",
+        "value": 89.5,
+        "text": "89.5% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -46,21 +46,21 @@
       },
       {
         "key": "transatlantic",
-        "value": 53.8,
-        "text": "53.8 return trips Berlin to New York",
+        "value": 53.9,
+        "text": "53.9 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
         "key": "autobahn",
-        "value": 26,
-        "text": "26× the German autobahn network",
+        "value": 26.1,
+        "text": "26.1× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28480,
+  "totalActivities": 28484,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 343764100,
-    "totalMovingTime": 97881347,
-    "totalElevation": 2514100.6
+    "totalDistance": 343880800,
+    "totalMovingTime": 97906427,
+    "totalElevation": 2514573.6
   },
   "monthStats": {
-    "totalDistance": 20032200,
-    "totalMovingTime": 6134520,
+    "totalDistance": 20148900,
+    "totalMovingTime": 6159600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8503600,
-    "totalMovingTime": 2589300,
-    "count": 867
+    "totalDistance": 8620300,
+    "totalMovingTime": 2614380,
+    "count": 871
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 327967.1,
+    "measuredDistanceKm": 328083.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21398622247",
+        "name": "Afternoon Run",
+        "date": "December 19, 2026",
+        "distanceKm": 6.9,
+        "stats": [
+          "6.9 km",
+          "44:26",
+          "23 m"
+        ]
+      },
       {
         "athlete": "Alex 3R",
         "athleteId": "89054684",
@@ -137,29 +150,16 @@
         ]
       },
       {
-        "athlete": "Andreas Glaser 🇩🇪🚲",
-        "athleteId": "3109388",
-        "activityId": "21397414177",
-        "name": "Hirschrunde 🫎",
+        "athlete": "Jules Göpel",
+        "athleteId": "150874653",
+        "activityId": "21398394879",
+        "name": "Back to Training",
         "date": "December 19, 2026",
-        "distanceKm": 6.1,
+        "distanceKm": 69,
         "stats": [
-          "6.1 km",
-          "1:36:42",
-          "60 m"
-        ]
-      },
-      {
-        "athlete": "Jürgen Bootsmann",
-        "athleteId": "30645305",
-        "activityId": "21397517192",
-        "name": "Fahrt am Morgen",
-        "date": "December 19, 2026",
-        "distanceKm": 29.4,
-        "stats": [
-          "29.4 km",
-          "2:15:23",
-          "102 m"
+          "69.0 km",
+          "2:51:09",
+          "294 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 343764.1
+      "totalWithEstimatesKm": 343880.8
     }
   }
 }

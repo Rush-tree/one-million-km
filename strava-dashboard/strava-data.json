@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T05:31:06.188Z",
+  "generatedAt": "2026-12-19T06:00:55.308Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 656830,
+    "remainingKm": 656783,
     "percentComplete": 34.32,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 7909.4,
-    "thisWeekActivities": 803,
-    "thisWeekHours": 669,
-    "thisWeekElevationM": 53141,
+    "thisWeekKm": 7956.6,
+    "thisWeekActivities": 806,
+    "thisWeekHours": 672,
+    "thisWeekElevationM": 53253,
     "timesAroundEarth": 8.56,
     "percentToMoon": 89.3,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 53.7,
-        "text": "53.7 return trips Berlin to New York",
+        "value": 53.8,
+        "text": "53.8 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28415,
+  "totalActivities": 28418,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 343169900,
-    "totalMovingTime": 97700987,
-    "totalElevation": 2509744.6
+    "totalDistance": 343217100,
+    "totalMovingTime": 97711547,
+    "totalElevation": 2509856.6
   },
   "monthStats": {
-    "totalDistance": 19438000,
-    "totalMovingTime": 5954160,
+    "totalDistance": 19485200,
+    "totalMovingTime": 5964720,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7909400,
-    "totalMovingTime": 2408940,
-    "count": 803
+    "totalDistance": 7956600,
+    "totalMovingTime": 2419500,
+    "count": 806
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 327372.9,
+    "measuredDistanceKm": 327420.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21394681704",
+        "name": "Gewichtstraining am Morgen",
+        "date": "December 19, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "8:18",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21394663962",
+        "name": "Yoga am Morgen",
+        "date": "December 19, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "19:17",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Meenu Nagori",
-        "athleteId": "69685863",
-        "activityId": "21394423507",
-        "name": "Relaxing lazy walk",
+        "athlete": "Goro Shigeno",
+        "athleteId": "37029557",
+        "activityId": "21394645188",
+        "name": "Morning Ride",
         "date": "December 19, 2026",
-        "distanceKm": 5.4,
+        "distanceKm": 47.1,
         "stats": [
-          "5.4 km",
-          "1:05:30",
-          "9 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21394463617",
-        "name": "Morning HIIT",
-        "date": "December 19, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "14:02",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21394175406",
-        "name": "DECEMBER MNG RIDE NO 19 🚵‍♂️",
-        "date": "December 19, 2026",
-        "distanceKm": 67.7,
-        "stats": [
-          "67.7 km",
-          "3:22:53",
-          "182 m"
+          "47.1 km",
+          "2:55:10",
+          "112 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 343169.9
+      "totalWithEstimatesKm": 343217.1
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T07:30:52.634Z",
+  "generatedAt": "2026-12-20T08:01:02.300Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 654533,
+    "remainingKm": 654510,
     "percentComplete": 34.55,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 10206.1,
-    "thisWeekActivities": 949,
-    "thisWeekHours": 836,
-    "thisWeekElevationM": 83896,
+    "thisWeekKm": 10229.9,
+    "thisWeekActivities": 952,
+    "thisWeekHours": 837,
+    "thisWeekElevationM": 83979,
     "timesAroundEarth": 8.62,
     "percentToMoon": 89.9,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 51.9,
-        "text": "51.9× the length of the Nile",
+        "value": 52,
+        "text": "52× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28558,
+  "totalActivities": 28561,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 345466600,
-    "totalMovingTime": 98300987,
-    "totalElevation": 2540499.6
+    "totalDistance": 345490400,
+    "totalMovingTime": 98304827,
+    "totalElevation": 2540582.6
   },
   "monthStats": {
-    "totalDistance": 21734700,
-    "totalMovingTime": 6554160,
+    "totalDistance": 21758500,
+    "totalMovingTime": 6558000,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10206100,
-    "totalMovingTime": 3008940,
-    "count": 949
+    "totalDistance": 10229900,
+    "totalMovingTime": 3012780,
+    "count": 952
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 329669.6,
+    "measuredDistanceKm": 329693.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Johannes Tangel",
+        "athleteId": "127575472",
+        "activityId": "21406008906",
+        "name": "Brötchen holen.",
+        "date": "December 20, 2026",
+        "distanceKm": 6,
+        "stats": [
+          "6.0 km",
+          "38:32",
+          "51 m"
+        ]
+      },
       {
         "athlete": "Mangala Pai",
         "athleteId": "118301293",
@@ -161,19 +174,6 @@
           "19:43",
           "57 m"
         ]
-      },
-      {
-        "athlete": "Goro Shigeno",
-        "athleteId": "37029557",
-        "activityId": "21405464027",
-        "name": "Morning Ride",
-        "date": "December 20, 2026",
-        "distanceKm": 62.7,
-        "stats": [
-          "62.7 km",
-          "5:04:20",
-          "306 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 345466.6
+      "totalWithEstimatesKm": 345490.4
     }
   }
 }

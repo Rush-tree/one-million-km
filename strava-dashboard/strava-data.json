@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T22:30:51.252Z",
+  "generatedAt": "2026-12-20T22:37:48.032Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 652231,
+    "remainingKm": 652229,
     "percentComplete": 34.78,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 12508.3,
+    "thisWeekKm": 12510.3,
     "thisWeekActivities": 1125,
-    "thisWeekHours": 1016,
-    "thisWeekElevationM": 97103,
+    "thisWeekHours": 1017,
+    "thisWeekElevationM": 97120,
     "timesAroundEarth": 8.68,
     "percentToMoon": 90.5,
     "comparisons": [
@@ -70,18 +70,18 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 347768800,
-    "totalMovingTime": 98950187,
-    "totalElevation": 2553706.6
+    "totalDistance": 347770800,
+    "totalMovingTime": 98952107,
+    "totalElevation": 2553723.6
   },
   "monthStats": {
-    "totalDistance": 24036900,
-    "totalMovingTime": 7203360,
+    "totalDistance": 24038900,
+    "totalMovingTime": 7205280,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 12508300,
-    "totalMovingTime": 3658140,
+    "totalDistance": 12510300,
+    "totalMovingTime": 3660060,
     "count": 1125
   },
   "lastWeekStats": {
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 331971.8,
+    "measuredDistanceKm": 331973.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 347768.8
+      "totalWithEstimatesKm": 347770.8
     }
   }
 }

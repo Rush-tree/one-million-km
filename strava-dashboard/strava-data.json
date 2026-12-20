@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T09:30:51.261Z",
+  "generatedAt": "2026-12-20T10:00:59.107Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 654436,
-    "percentComplete": 34.56,
+    "remainingKm": 654698,
+    "percentComplete": 34.53,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 10303.8,
-    "thisWeekActivities": 970,
-    "thisWeekHours": 846,
-    "thisWeekElevationM": 84889,
+    "thisWeekKm": 10041.1,
+    "thisWeekActivities": 971,
+    "thisWeekHours": 828,
+    "thisWeekElevationM": 77971,
     "timesAroundEarth": 8.62,
-    "percentToMoon": 89.9,
+    "percentToMoon": 89.8,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 89.9,
-        "text": "89.9% of the way to the Moon",
+        "value": 89.8,
+        "text": "89.8% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 52,
-        "text": "52× the length of the Nile",
+        "value": 51.9,
+        "text": "51.9× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28580,
+  "totalActivities": 28583,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 345564300,
-    "totalMovingTime": 98337527,
-    "totalElevation": 2541492.6
+    "totalDistance": 345301600,
+    "totalMovingTime": 98271947,
+    "totalElevation": 2534574.6
   },
   "monthStats": {
-    "totalDistance": 21832400,
-    "totalMovingTime": 6590700,
+    "totalDistance": 21569700,
+    "totalMovingTime": 6525120,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10303800,
-    "totalMovingTime": 3045480,
-    "count": 970
+    "totalDistance": 10041100,
+    "totalMovingTime": 2979900,
+    "count": 971
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 329767.3,
+    "measuredDistanceKm": 329504.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21406797891",
+        "name": "Marche le matin",
+        "date": "December 20, 2026",
+        "distanceKm": 1,
+        "stats": [
+          "1.0 km",
+          "14:46",
+          "8 m"
+        ]
+      },
       {
         "athlete": "Philip Quirin",
         "athleteId": "103469042",
@@ -161,19 +174,6 @@
           "23:50",
           "114 m"
         ]
-      },
-      {
-        "athlete": "Paweł Siergiej",
-        "athleteId": "147932574",
-        "activityId": "21406414228",
-        "name": "Poranne bieganie",
-        "date": "December 20, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "32:51",
-          "45 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 345564.3
+      "totalWithEstimatesKm": 345301.6
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T05:00:58.826Z",
+  "generatedAt": "2026-12-20T05:30:48.923Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 654507,
+    "remainingKm": 654496,
     "percentComplete": 34.55,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 10232.2,
-    "thisWeekActivities": 942,
-    "thisWeekHours": 835,
-    "thisWeekElevationM": 83716,
+    "thisWeekKm": 10243.7,
+    "thisWeekActivities": 945,
+    "thisWeekHours": 837,
+    "thisWeekElevationM": 83816,
     "timesAroundEarth": 8.62,
     "percentToMoon": 89.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28550,
+  "totalActivities": 28554,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 345492700,
-    "totalMovingTime": 98299067,
-    "totalElevation": 2540319.6
+    "totalDistance": 345504200,
+    "totalMovingTime": 98304527,
+    "totalElevation": 2540419.6
   },
   "monthStats": {
-    "totalDistance": 21760800,
-    "totalMovingTime": 6552240,
+    "totalDistance": 21772300,
+    "totalMovingTime": 6557700,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10232200,
-    "totalMovingTime": 3007020,
-    "count": 942
+    "totalDistance": 10243700,
+    "totalMovingTime": 3012480,
+    "count": 945
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 329695.7,
+    "measuredDistanceKm": 329707.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Meenu Nagori",
-        "athleteId": "69685863",
-        "activityId": "21405240627",
-        "name": "Lazy walk",
+        "athlete": "Justin Mwenda",
+        "athleteId": "160236798",
+        "activityId": "21405537712",
+        "name": "Morning Walk",
         "date": "December 20, 2026",
-        "distanceKm": 5.5,
+        "distanceKm": 1.4,
         "stats": [
-          "5.5 km",
-          "56:51",
-          "39 m"
+          "1.4 km",
+          "19:43",
+          "57 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21405571324",
+        "name": "Morning HIIT",
+        "date": "December 20, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "20:06",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Justin Mwenda",
+        "athleteId": "160236798",
+        "activityId": "21405537722",
+        "name": "Morning Run",
+        "date": "December 20, 2026",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "55:26",
+          "43 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "4:15:22",
           "105 m"
         ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21405310184",
-        "name": "Sunday Morning Ride",
-        "date": "December 20, 2026",
-        "distanceKm": 70.4,
-        "stats": [
-          "70.4 km",
-          "4:14:57",
-          "121 m"
-        ]
-      },
-      {
-        "athlete": "Bülent Sevil",
-        "athleteId": "156559910",
-        "activityId": "21405282782",
-        "name": "Açık alanda koşu",
-        "date": "December 20, 2026",
-        "distanceKm": 17.7,
-        "stats": [
-          "17.7 km",
-          "1:50:58",
-          "405 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 345492.7
+      "totalWithEstimatesKm": 345504.2
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T04:30:51.695Z",
+  "generatedAt": "2026-12-20T05:00:58.826Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 654570,
-    "percentComplete": 34.54,
+    "remainingKm": 654507,
+    "percentComplete": 34.55,
     "paceBasisWeeks": 13,
     "avgWeekKm": 14644.6,
     "avgDayKm": 2092.1,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 60,
     "activitiesPerWeek": 1164,
     "avgActivityKm": 12.6,
-    "thisWeekKm": 10169.5,
-    "thisWeekActivities": 941,
-    "thisWeekHours": 832,
-    "thisWeekElevationM": 83410,
+    "thisWeekKm": 10232.2,
+    "thisWeekActivities": 942,
+    "thisWeekHours": 835,
+    "thisWeekElevationM": 83716,
     "timesAroundEarth": 8.62,
     "percentToMoon": 89.9,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 51.9,
-        "text": "51.9× the length of the Nile",
+        "value": 52,
+        "text": "52× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 345430000,
-    "totalMovingTime": 98285687,
-    "totalElevation": 2540013.6
+    "totalDistance": 345492700,
+    "totalMovingTime": 98299067,
+    "totalElevation": 2540319.6
   },
   "monthStats": {
-    "totalDistance": 21698100,
-    "totalMovingTime": 6538860,
+    "totalDistance": 21760800,
+    "totalMovingTime": 6552240,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10169500,
-    "totalMovingTime": 2993640,
-    "count": 941
+    "totalDistance": 10232200,
+    "totalMovingTime": 3007020,
+    "count": 942
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 329633,
+    "measuredDistanceKm": 329695.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,6 +121,19 @@
           "5.5 km",
           "56:51",
           "39 m"
+        ]
+      },
+      {
+        "athlete": "Goro Shigeno",
+        "athleteId": "37029557",
+        "activityId": "21405464027",
+        "name": "Morning Ride",
+        "date": "December 20, 2026",
+        "distanceKm": 62.7,
+        "stats": [
+          "62.7 km",
+          "5:04:20",
+          "306 m"
         ]
       },
       {
@@ -161,19 +174,6 @@
           "1:50:58",
           "405 m"
         ]
-      },
-      {
-        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
-        "athleteId": "72351185",
-        "activityId": "21405016482",
-        "name": "Morning Walk",
-        "date": "December 20, 2026",
-        "distanceKm": 6.9,
-        "stats": [
-          "6.9 km",
-          "1:27:33",
-          "1 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 345430
+      "totalWithEstimatesKm": 345492.7
     }
   }
 }

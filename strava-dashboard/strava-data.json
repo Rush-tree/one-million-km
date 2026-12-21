@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T00:31:01.634Z",
+  "generatedAt": "2026-12-21T01:00:58.186Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 652229,
+    "remainingKm": 652217,
     "percentComplete": 34.78,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 0,
-    "thisWeekActivities": 0,
-    "thisWeekHours": null,
-    "thisWeekElevationM": 0,
+    "thisWeekKm": 12.5,
+    "thisWeekActivities": 1,
+    "thisWeekHours": 1,
+    "thisWeekElevationM": 23,
     "timesAroundEarth": 8.68,
     "percentToMoon": 90.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28733,
+  "totalActivities": 28734,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 347770800,
-    "totalMovingTime": 98952107,
-    "totalElevation": 2553723.6
+    "totalDistance": 347783300,
+    "totalMovingTime": 98954147,
+    "totalElevation": 2553746.6
   },
   "monthStats": {
-    "totalDistance": 24038900,
-    "totalMovingTime": 7205280,
+    "totalDistance": 24051400,
+    "totalMovingTime": 7207320,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 0,
-    "totalMovingTime": 0,
-    "count": 0
+    "totalDistance": 12500,
+    "totalMovingTime": 2040,
+    "count": 1
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 331973.8,
+    "measuredDistanceKm": 331986.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Jasper Mermans",
+        "athleteId": "25786886",
+        "activityId": "21415726081",
+        "name": "Vanaf nu vo de serieus",
+        "date": "December 21, 2026",
+        "distanceKm": 12.5,
+        "stats": [
+          "12.5 km",
+          "36:14",
+          "23 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -150,19 +163,6 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21414260456",
-        "name": "Evening Weight Training",
-        "date": "December 20, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:04:17",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Muhammed Edip KARABACAK 🇹🇷",
         "athleteId": "47897742",
         "activityId": "21414436606",
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 347770.8
+      "totalWithEstimatesKm": 347783.3
     }
   }
 }

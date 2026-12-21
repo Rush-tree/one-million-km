@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T01:00:58.186Z",
+  "generatedAt": "2026-12-21T01:30:54.884Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 652217,
+    "remainingKm": 652213,
     "percentComplete": 34.78,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 12.5,
-    "thisWeekActivities": 1,
+    "thisWeekKm": 15.9,
+    "thisWeekActivities": 4,
     "thisWeekHours": 1,
-    "thisWeekElevationM": 23,
+    "thisWeekElevationM": 25,
     "timesAroundEarth": 8.68,
     "percentToMoon": 90.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28734,
+  "totalActivities": 28738,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 347783300,
-    "totalMovingTime": 98954147,
-    "totalElevation": 2553746.6
+    "totalDistance": 347786700,
+    "totalMovingTime": 98956727,
+    "totalElevation": 2553748.6
   },
   "monthStats": {
-    "totalDistance": 24051400,
-    "totalMovingTime": 7207320,
+    "totalDistance": 24054800,
+    "totalMovingTime": 7209900,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 12500,
-    "totalMovingTime": 2040,
-    "count": 1
+    "totalDistance": 15900,
+    "totalMovingTime": 4620,
+    "count": 4
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 331986.3,
+    "measuredDistanceKm": 331989.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Nujaim Noorahdheen",
+        "athleteId": "191343444",
+        "activityId": "21415858349",
+        "name": "Morning Run",
+        "date": "December 21, 2026",
+        "distanceKm": 0.2,
+        "stats": [
+          "0.2 km",
+          "2:02",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Nujaim Noorahdheen",
+        "athleteId": "191343444",
+        "activityId": "21415858352",
+        "name": "Morning Run",
+        "date": "December 21, 2026",
+        "distanceKm": 3.1,
+        "stats": [
+          "3.1 km",
+          "22:30",
+          "2 m"
+        ]
+      },
       {
         "athlete": "Jasper Mermans",
         "athleteId": "25786886",
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21414349120",
-        "name": "Day20.100 press ups.60 squats",
-        "date": "December 20, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "11:31",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Cristian Stănciulescu",
         "athleteId": "67352997",
         "activityId": "21414636418",
@@ -160,19 +173,6 @@
           "2.9 km",
           "1:16:59",
           "7 m"
-        ]
-      },
-      {
-        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
-        "athleteId": "47897742",
-        "activityId": "21414436606",
-        "name": "Gece Sürüş",
-        "date": "December 20, 2026",
-        "distanceKm": 9.6,
-        "stats": [
-          "9.6 km",
-          "1:45:45",
-          "99 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 347783.3
+      "totalWithEstimatesKm": 347786.7
     }
   }
 }

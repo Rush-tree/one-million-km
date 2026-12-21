@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T20:31:00.702Z",
+  "generatedAt": "2026-12-21T21:01:02.389Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 650901,
+    "remainingKm": 650857,
     "percentComplete": 34.91,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1327.8,
-    "thisWeekActivities": 155,
-    "thisWeekHours": 128,
-    "thisWeekElevationM": 8342,
+    "thisWeekKm": 1372.6,
+    "thisWeekActivities": 162,
+    "thisWeekHours": 132,
+    "thisWeekElevationM": 8807,
     "timesAroundEarth": 8.71,
     "percentToMoon": 90.8,
     "comparisons": [
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 26.4,
-        "text": "26.4× the German autobahn network",
+        "value": 26.5,
+        "text": "26.5× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28892,
+  "totalActivities": 28899,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 349098600,
-    "totalMovingTime": 99412007,
-    "totalElevation": 2562065.6
+    "totalDistance": 349143400,
+    "totalMovingTime": 99428927,
+    "totalElevation": 2562530.6
   },
   "monthStats": {
-    "totalDistance": 25366700,
-    "totalMovingTime": 7665180,
+    "totalDistance": 25411500,
+    "totalMovingTime": 7682100,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1327800,
-    "totalMovingTime": 459900,
-    "count": 155
+    "totalDistance": 1372600,
+    "totalMovingTime": 476820,
+    "count": 162
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 333301.6,
+    "measuredDistanceKm": 333346.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Hanna Greß",
+        "athleteId": "75797079",
+        "activityId": "21424297891",
+        "name": "Zwift - First Flash of Fast",
+        "date": "December 21, 2026",
+        "distanceKm": 31.5,
+        "stats": [
+          "31.5 km",
+          "1:21:23",
+          "426 m"
+        ]
+      },
       {
         "athlete": "Philip Quirin",
         "athleteId": "103469042",
@@ -137,19 +150,6 @@
         ]
       },
       {
-        "athlete": "David Frerichs",
-        "athleteId": "41924749",
-        "activityId": "21423778282",
-        "name": "Abendradfahrt",
-        "date": "December 21, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "54:13",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Domenic Winges",
         "athleteId": "179823094",
         "activityId": "21423756538",
@@ -166,7 +166,7 @@
         "athlete": "Georg Weinig",
         "athleteId": "166650923",
         "activityId": "21424244546",
-        "name": "Abendlauf",
+        "name": "Laufkallender Tag 21",
         "date": "December 21, 2026",
         "distanceKm": 21.2,
         "stats": [
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 349098.6
+      "totalWithEstimatesKm": 349143.4
     }
   }
 }

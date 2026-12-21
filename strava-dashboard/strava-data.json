@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T17:30:58.867Z",
+  "generatedAt": "2026-12-21T18:01:01.702Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 651110,
+    "remainingKm": 651071,
     "percentComplete": 34.89,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1119.3,
-    "thisWeekActivities": 119,
-    "thisWeekHours": 95,
-    "thisWeekElevationM": 6848,
+    "thisWeekKm": 1158.5,
+    "thisWeekActivities": 123,
+    "thisWeekHours": 97,
+    "thisWeekElevationM": 6997,
     "timesAroundEarth": 8.71,
     "percentToMoon": 90.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28855,
+  "totalActivities": 28859,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 348890100,
-    "totalMovingTime": 99292607,
-    "totalElevation": 2560571.6
+    "totalDistance": 348929300,
+    "totalMovingTime": 99302507,
+    "totalElevation": 2560720.6
   },
   "monthStats": {
-    "totalDistance": 25158200,
-    "totalMovingTime": 7545780,
+    "totalDistance": 25197400,
+    "totalMovingTime": 7555680,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1119300,
-    "totalMovingTime": 340500,
-    "count": 119
+    "totalDistance": 1158500,
+    "totalMovingTime": 350400,
+    "count": 123
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 333093.1,
+    "measuredDistanceKm": 333132.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,6 +124,19 @@
         ]
       },
       {
+        "athlete": "Travis Woulfe",
+        "athleteId": "24823170",
+        "activityId": "21422671180",
+        "name": "Morning Walk",
+        "date": "December 21, 2026",
+        "distanceKm": 2.1,
+        "stats": [
+          "2.1 km",
+          "23:38",
+          "0 m"
+        ]
+      },
+      {
         "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
         "athleteId": "9696032",
         "activityId": "21422367311",
@@ -134,19 +147,6 @@
           "9.1 km",
           "24:23",
           "83 m"
-        ]
-      },
-      {
-        "athlete": "Jules Göpel",
-        "athleteId": "150874653",
-        "activityId": "21422183919",
-        "name": "Gewichtstraining am Nachmittag",
-        "date": "December 21, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "51:43",
-          "0 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Walter Donè",
-        "athleteId": "31420262",
-        "activityId": "21422226730",
-        "name": "Ciclismo mattutino",
+        "athlete": "Bülent Sevil",
+        "athleteId": "156559910",
+        "activityId": "21422514430",
+        "name": "Güç",
         "date": "December 21, 2026",
-        "distanceKm": 44.1,
+        "distanceKm": 0,
         "stats": [
-          "44.1 km",
-          "8:46:33",
-          "54 m"
+          "0 km",
+          "1:14:55",
+          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 348890.1
+      "totalWithEstimatesKm": 348929.3
     }
   }
 }

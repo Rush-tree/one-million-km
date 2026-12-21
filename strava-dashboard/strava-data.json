@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T09:01:06.409Z",
+  "generatedAt": "2026-12-21T09:20:15.729Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 651984,
-    "percentComplete": 34.8,
+    "remainingKm": 651920,
+    "percentComplete": 34.81,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 245.3,
-    "thisWeekActivities": 36,
-    "thisWeekHours": 26,
-    "thisWeekElevationM": 1391,
-    "timesAroundEarth": 8.68,
-    "percentToMoon": 90.5,
+    "thisWeekKm": 309.7,
+    "thisWeekActivities": 39,
+    "thisWeekHours": 29,
+    "thisWeekElevationM": 1474,
+    "timesAroundEarth": 8.69,
+    "percentToMoon": 90.6,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 90.5,
-        "text": "90.5% of the way to the Moon",
+        "value": 90.6,
+        "text": "90.6% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28771,
+  "totalActivities": 28773,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 348016100,
-    "totalMovingTime": 99043907,
-    "totalElevation": 2555114.6
+    "totalDistance": 348080500,
+    "totalMovingTime": 99056867,
+    "totalElevation": 2555197.6
   },
   "monthStats": {
-    "totalDistance": 24284200,
-    "totalMovingTime": 7297080,
+    "totalDistance": 24348600,
+    "totalMovingTime": 7310040,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 245300,
-    "totalMovingTime": 91800,
-    "count": 36
+    "totalDistance": 309700,
+    "totalMovingTime": 104760,
+    "count": 39
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 332219.1,
+    "measuredDistanceKm": 332283.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21417673767",
+        "name": "Morning Walk",
+        "date": "December 21, 2026",
+        "distanceKm": 1,
+        "stats": [
+          "1.0 km",
+          "19:05",
+          "0 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -150,19 +163,6 @@
         ]
       },
       {
-        "athlete": "John Spence",
-        "athleteId": "97189936",
-        "activityId": "21416937915",
-        "name": "Day21.100 press ups",
-        "date": "December 21, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "3:41",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Laurent ROBERT",
         "athleteId": "139535489",
         "activityId": "21417082272",
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 348016.1
+      "totalWithEstimatesKm": 348080.5
     }
   }
 }

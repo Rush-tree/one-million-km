@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T18:30:54.596Z",
+  "generatedAt": "2026-12-21T19:01:05.797Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 651000,
+    "remainingKm": 650967,
     "percentComplete": 34.9,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1229,
-    "thisWeekActivities": 129,
-    "thisWeekHours": 104,
-    "thisWeekElevationM": 7418,
+    "thisWeekKm": 1262.7,
+    "thisWeekActivities": 134,
+    "thisWeekHours": 110,
+    "thisWeekElevationM": 7704,
     "timesAroundEarth": 8.71,
     "percentToMoon": 90.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28865,
+  "totalActivities": 28870,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 348999800,
-    "totalMovingTime": 99327707,
-    "totalElevation": 2561141.6
+    "totalDistance": 349033500,
+    "totalMovingTime": 99348167,
+    "totalElevation": 2561427.6
   },
   "monthStats": {
-    "totalDistance": 25267900,
-    "totalMovingTime": 7580880,
+    "totalDistance": 25301600,
+    "totalMovingTime": 7601340,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1229000,
-    "totalMovingTime": 375600,
-    "count": 129
+    "totalDistance": 1262700,
+    "totalMovingTime": 396060,
+    "count": 134
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 333202.8,
+    "measuredDistanceKm": 333236.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Martin Löser",
+        "athleteId": "195854656",
+        "activityId": "21423243932",
+        "name": "Abendtraining",
+        "date": "December 21, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "53:12",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Laura Oerter",
+        "athleteId": "166620468",
+        "activityId": "21423086361",
+        "name": "Abendtraining",
+        "date": "December 21, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "51:44",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
         "athleteId": "9696032",
@@ -121,19 +147,6 @@
           "29.2 km",
           "1:02:35",
           "113 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21422423316",
-        "name": "Sortie vélo en soirée",
-        "date": "December 21, 2026",
-        "distanceKm": 1.3,
-        "stats": [
-          "1.3 km",
-          "5:19",
-          "2 m"
         ]
       },
       {
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
-        "athleteId": "9696032",
-        "activityId": "21422367311",
-        "name": "Zwift - Hilly Route in Watopia",
+        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
+        "athleteId": "12021648",
+        "activityId": "21423364472",
+        "name": "Afternoon Walk 🎄🤩🐶🏃🏾‍♂️‍➡️🔗🐍🦇🚀",
         "date": "December 21, 2026",
-        "distanceKm": 9.1,
+        "distanceKm": 3.6,
         "stats": [
-          "9.1 km",
-          "24:23",
-          "83 m"
-        ]
-      },
-      {
-        "athlete": "Bülent Sevil",
-        "athleteId": "156559910",
-        "activityId": "21422514430",
-        "name": "Güç",
-        "date": "December 21, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:14:55",
-          "0 m"
+          "3.6 km",
+          "55:59",
+          "77 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 348999.8
+      "totalWithEstimatesKm": 349033.5
     }
   }
 }

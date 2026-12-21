@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T12:01:09.501Z",
+  "generatedAt": "2026-12-21T12:30:57.045Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 651651,
-    "percentComplete": 34.83,
+    "remainingKm": 651619,
+    "percentComplete": 34.84,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 578.2,
-    "thisWeekActivities": 57,
-    "thisWeekHours": 46,
-    "thisWeekElevationM": 3152,
+    "thisWeekKm": 610.3,
+    "thisWeekActivities": 60,
+    "thisWeekHours": 47,
+    "thisWeekElevationM": 3432,
     "timesAroundEarth": 8.69,
     "percentToMoon": 90.6,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28791,
+  "totalActivities": 28794,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 348349000,
-    "totalMovingTime": 99116447,
-    "totalElevation": 2556875.6
+    "totalDistance": 348381100,
+    "totalMovingTime": 99122267,
+    "totalElevation": 2557155.6
   },
   "monthStats": {
-    "totalDistance": 24617100,
-    "totalMovingTime": 7369620,
+    "totalDistance": 24649200,
+    "totalMovingTime": 7375440,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 578200,
-    "totalMovingTime": 164340,
-    "count": 57
+    "totalDistance": 610300,
+    "totalMovingTime": 170160,
+    "count": 60
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 332552,
+    "measuredDistanceKm": 332584.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21419523446",
+        "name": "Zwift - London Flat in London",
+        "date": "December 21, 2026",
+        "distanceKm": 12.1,
+        "stats": [
+          "12.1 km",
+          "25:56",
+          "114 m"
+        ]
+      },
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21419245486",
+        "name": "Zwift - Hilly Route in Watopia",
+        "date": "December 21, 2026",
+        "distanceKm": 9.3,
+        "stats": [
+          "9.3 km",
+          "21:19",
+          "108 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -147,32 +173,6 @@
           "51:22",
           "132 m"
         ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21418774572",
-        "name": "45 min U2 Ride with Jenn Sherman",
-        "date": "December 21, 2026",
-        "distanceKm": 22.7,
-        "stats": [
-          "22.7 km",
-          "45:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21418782922",
-        "name": "Fahrt am Morgen",
-        "date": "December 21, 2026",
-        "distanceKm": 44.6,
-        "stats": [
-          "44.6 km",
-          "1:29:53",
-          "0 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -193,7 +193,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 348349
+      "totalWithEstimatesKm": 348381.1
     }
   }
 }

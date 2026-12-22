@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T19:01:01.850Z",
+  "generatedAt": "2026-12-22T19:30:53.912Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 649327,
-    "percentComplete": 35.07,
+    "remainingKm": 649179,
+    "percentComplete": 35.08,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 2902.3,
-    "thisWeekActivities": 306,
-    "thisWeekHours": 260,
-    "thisWeekElevationM": 18475,
+    "thisWeekKm": 3049.8,
+    "thisWeekActivities": 314,
+    "thisWeekHours": 266,
+    "thisWeekElevationM": 19590,
     "timesAroundEarth": 8.75,
-    "percentToMoon": 91.2,
+    "percentToMoon": 91.3,
     "comparisons": [
       {
         "key": "equator",
@@ -28,20 +28,20 @@
       },
       {
         "key": "moon",
-        "value": 91.2,
-        "text": "91.2% of the way to the Moon",
+        "value": 91.3,
+        "text": "91.3% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
         "key": "greatwall",
-        "value": 16.5,
-        "text": "16.5× the Great Wall of China",
+        "value": 16.6,
+        "text": "16.6× the Great Wall of China",
         "detail": "21,196 km end to end."
       },
       {
         "key": "nile",
-        "value": 52.7,
-        "text": "52.7× the length of the Nile",
+        "value": 52.8,
+        "text": "52.8× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29045,
+  "totalActivities": 29052,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 350673100,
-    "totalMovingTime": 99889787,
-    "totalElevation": 2572198.6
+    "totalDistance": 350820600,
+    "totalMovingTime": 99910067,
+    "totalElevation": 2573313.6
   },
   "monthStats": {
-    "totalDistance": 26941200,
-    "totalMovingTime": 8142960,
+    "totalDistance": 27088700,
+    "totalMovingTime": 8163240,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2902300,
-    "totalMovingTime": 937680,
-    "count": 306
+    "totalDistance": 3049800,
+    "totalMovingTime": 957960,
+    "count": 314
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,24 +105,11 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 334876.1,
+    "measuredDistanceKm": 335023.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21435089812",
-        "name": "🚴‍♂️ Ride back from Renfo",
-        "date": "December 22, 2026",
-        "distanceKm": 1.4,
-        "stats": [
-          "1.4 km",
-          "7:08",
-          "12 m"
-        ]
-      },
       {
         "athlete": "Gerhard Kubach RC Pfeil Neckarsulm",
         "athleteId": "10923773",
@@ -137,42 +124,55 @@
         ]
       },
       {
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21435313159",
+        "name": "Abendlauf",
+        "date": "December 22, 2026",
+        "distanceKm": 3.3,
+        "stats": [
+          "3.3 km",
+          "37:11",
+          "7 m"
+        ]
+      },
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21435373362",
+        "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Womens Mint Dev League Division 1 - Race 6 (C)",
+        "date": "December 22, 2026",
+        "distanceKm": 28,
+        "stats": [
+          "28.0 km",
+          "49:24",
+          "150 m"
+        ]
+      },
+      {
+        "athlete": "Paweł Siergiej",
+        "athleteId": "147932574",
+        "activityId": "21435339228",
+        "name": "Wieczorne bieganie",
+        "date": "December 22, 2026",
+        "distanceKm": 13.5,
+        "stats": [
+          "13.5 km",
+          "1:22:41",
+          "75 m"
+        ]
+      },
+      {
         "athlete": "Marisa Funk",
         "athleteId": "157343980",
         "activityId": "21435275757",
-        "name": "Abendlauf",
+        "name": "Abendrunde",
         "date": "December 22, 2026",
         "distanceKm": 13,
         "stats": [
           "13.0 km",
           "1:35:53",
           "76 m"
-        ]
-      },
-      {
-        "athlete": "Daniel Stodden",
-        "athleteId": "23274828",
-        "activityId": "21435230931",
-        "name": "Abendradfahrt",
-        "date": "December 22, 2026",
-        "distanceKm": 51.7,
-        "stats": [
-          "51.7 km",
-          "1:33:38",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-        "athleteId": "12021648",
-        "activityId": "21435127766",
-        "name": "Afternoon Walk 🐶🏃🏾‍♂️‍➡️🔗🌝🌠🦬🦂",
-        "date": "December 22, 2026",
-        "distanceKm": 3.1,
-        "stats": [
-          "3.1 km",
-          "45:01",
-          "69 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 350673.1
+      "totalWithEstimatesKm": 350820.6
     }
   }
 }

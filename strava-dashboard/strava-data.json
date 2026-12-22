@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-21T23:30:50.160Z",
+  "generatedAt": "2026-12-22T00:01:06.317Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 650855,
-    "percentComplete": 34.91,
+    "remainingKm": 650845,
+    "percentComplete": 34.92,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
     "weeksToGoal": 45,
-    "projectedDate": "2027-10-31",
+    "projectedDate": "2027-11-01",
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1374.4,
-    "thisWeekActivities": 166,
-    "thisWeekHours": 135,
-    "thisWeekElevationM": 8816,
+    "thisWeekKm": 1384,
+    "thisWeekActivities": 167,
+    "thisWeekHours": 136,
+    "thisWeekElevationM": 8858,
     "timesAroundEarth": 8.71,
     "percentToMoon": 90.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28904,
+  "totalActivities": 28905,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 349145200,
-    "totalMovingTime": 99438647,
-    "totalElevation": 2562539.6
+    "totalDistance": 349154800,
+    "totalMovingTime": 99441587,
+    "totalElevation": 2562581.6
   },
   "monthStats": {
-    "totalDistance": 25413300,
-    "totalMovingTime": 7691820,
+    "totalDistance": 25422900,
+    "totalMovingTime": 7694760,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1374400,
-    "totalMovingTime": 486540,
-    "count": 166
+    "totalDistance": 1384000,
+    "totalMovingTime": 489480,
+    "count": 167
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 333348.2,
+    "measuredDistanceKm": 333357.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21425978934",
+        "name": "Corrida para espantar a tristeza",
+        "date": "December 21, 2026",
+        "distanceKm": 9.5,
+        "stats": [
+          "9.5 km",
+          "59:57",
+          "42 m"
+        ]
+      },
       {
         "athlete": "Muhammed Edip KARABACAK 🇹🇷",
         "athleteId": "47897742",
@@ -127,7 +140,7 @@
         "athlete": "Yuri Luna",
         "athleteId": "126667110",
         "activityId": "21425232286",
-        "name": "Musculação vespertina",
+        "name": "Treinão para o Natal",
         "date": "December 21, 2026",
         "distanceKm": 0,
         "stats": [
@@ -161,19 +174,6 @@
           "1:21:23",
           "426 m"
         ]
-      },
-      {
-        "athlete": "Georg Weinig",
-        "athleteId": "166650923",
-        "activityId": "21424244546",
-        "name": "Laufkallender Tag 21",
-        "date": "December 21, 2026",
-        "distanceKm": 21.2,
-        "stats": [
-          "21.2 km",
-          "2:29:05",
-          "85 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 349145.2
+      "totalWithEstimatesKm": 349154.8
     }
   }
 }

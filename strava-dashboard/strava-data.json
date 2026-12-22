@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T00:01:06.317Z",
+  "generatedAt": "2026-12-22T00:30:51.564Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 650845,
+    "remainingKm": 650814,
     "percentComplete": 34.92,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1384,
-    "thisWeekActivities": 167,
-    "thisWeekHours": 136,
-    "thisWeekElevationM": 8858,
+    "thisWeekKm": 1415.5,
+    "thisWeekActivities": 168,
+    "thisWeekHours": 137,
+    "thisWeekElevationM": 9195,
     "timesAroundEarth": 8.71,
     "percentToMoon": 90.8,
     "comparisons": [
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 349154800,
-    "totalMovingTime": 99441587,
-    "totalElevation": 2562581.6
+    "totalDistance": 349186300,
+    "totalMovingTime": 99446267,
+    "totalElevation": 2562918.6
   },
   "monthStats": {
-    "totalDistance": 25422900,
-    "totalMovingTime": 7694760,
+    "totalDistance": 25454400,
+    "totalMovingTime": 7699440,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1384000,
-    "totalMovingTime": 489480,
-    "count": 167
+    "totalDistance": 1415500,
+    "totalMovingTime": 494160,
+    "count": 168
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 333357.8,
+    "measuredDistanceKm": 333389.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Manuel Zamora",
+        "athleteId": "27178448",
+        "activityId": "21426101377",
+        "name": "Cañada y Borrotes",
+        "date": "December 21, 2026",
+        "distanceKm": 31.5,
+        "stats": [
+          "31.5 km",
+          "1:20:31",
+          "337 m"
+        ]
+      },
       {
         "athlete": "Yuri Luna",
         "athleteId": "126667110",
@@ -161,19 +174,6 @@
           "35:55",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Hanna Greß",
-        "athleteId": "75797079",
-        "activityId": "21424297891",
-        "name": "Zwift - First Flash of Fast",
-        "date": "December 21, 2026",
-        "distanceKm": 31.5,
-        "stats": [
-          "31.5 km",
-          "1:21:23",
-          "426 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 349154.8
+      "totalWithEstimatesKm": 349186.3
     }
   }
 }

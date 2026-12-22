@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T05:01:00.651Z",
+  "generatedAt": "2026-12-22T05:30:49.869Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 650608,
+    "remainingKm": 650590,
     "percentComplete": 34.94,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1621.3,
-    "thisWeekActivities": 176,
-    "thisWeekHours": 151,
-    "thisWeekElevationM": 9691,
+    "thisWeekKm": 1639.3,
+    "thisWeekActivities": 180,
+    "thisWeekHours": 154,
+    "thisWeekElevationM": 9872,
     "timesAroundEarth": 8.72,
     "percentToMoon": 90.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28913,
+  "totalActivities": 28917,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 349392100,
-    "totalMovingTime": 99495707,
-    "totalElevation": 2563414.6
+    "totalDistance": 349410100,
+    "totalMovingTime": 99505007,
+    "totalElevation": 2563595.6
   },
   "monthStats": {
-    "totalDistance": 25660200,
-    "totalMovingTime": 7748880,
+    "totalDistance": 25678200,
+    "totalMovingTime": 7758180,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1621300,
-    "totalMovingTime": 543600,
-    "count": 176
+    "totalDistance": 1639300,
+    "totalMovingTime": 552900,
+    "count": 180
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 333595.1,
+    "measuredDistanceKm": 333613.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
+        "athleteId": "47897742",
+        "activityId": "21427646645",
+        "name": "Sabah Yürüyüş",
+        "date": "December 22, 2026",
+        "distanceKm": 1,
+        "stats": [
+          "1.0 km",
+          "12:20",
+          "37 m"
+        ]
+      },
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21427626283",
+        "name": "Yoga am Morgen",
+        "date": "December 22, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "39:08",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Justin Mwenda",
+        "athleteId": "160236798",
+        "activityId": "21427636498",
+        "name": "Morning Run",
+        "date": "December 22, 2026",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "1:07:03",
+          "137 m"
+        ]
+      },
       {
         "athlete": "Meenu Nagori",
         "athleteId": "69685863",
@@ -135,45 +174,6 @@
           "1:28:29",
           "18 m"
         ]
-      },
-      {
-        "athlete": "Furansuwa B.",
-        "athleteId": "94754434",
-        "activityId": "21426981286",
-        "name": "Course à pied le matin",
-        "date": "December 22, 2026",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "1:02:03",
-          "54 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21427097878",
-        "name": "Mumbai Morning Ride",
-        "date": "December 22, 2026",
-        "distanceKm": 61.2,
-        "stats": [
-          "61.2 km",
-          "3:06:22",
-          "164 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21427097741",
-        "name": "Tuesday Morning Ride",
-        "date": "December 22, 2026",
-        "distanceKm": 60.8,
-        "stats": [
-          "60.8 km",
-          "3:06:01",
-          "116 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 349392.1
+      "totalWithEstimatesKm": 349410.1
     }
   }
 }

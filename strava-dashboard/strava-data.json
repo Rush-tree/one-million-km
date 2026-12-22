@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T07:01:00.556Z",
+  "generatedAt": "2026-12-22T07:30:53.142Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 650535,
+    "remainingKm": 650491,
     "percentComplete": 34.95,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1694.3,
-    "thisWeekActivities": 190,
-    "thisWeekHours": 160,
-    "thisWeekElevationM": 10290,
+    "thisWeekKm": 1738.2,
+    "thisWeekActivities": 194,
+    "thisWeekHours": 163,
+    "thisWeekElevationM": 10588,
     "timesAroundEarth": 8.72,
     "percentToMoon": 90.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 28927,
+  "totalActivities": 28931,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 349465100,
-    "totalMovingTime": 99529487,
-    "totalElevation": 2564013.6
+    "totalDistance": 349509000,
+    "totalMovingTime": 99538667,
+    "totalElevation": 2564311.6
   },
   "monthStats": {
-    "totalDistance": 25733200,
-    "totalMovingTime": 7782660,
+    "totalDistance": 25777100,
+    "totalMovingTime": 7791840,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1694300,
-    "totalMovingTime": 577380,
-    "count": 190
+    "totalDistance": 1738200,
+    "totalMovingTime": 586560,
+    "count": 194
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 333668.1,
+    "measuredDistanceKm": 333712,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21428048799",
+        "name": "Sykkeltur om morgenen",
+        "date": "December 22, 2026",
+        "distanceKm": 4.4,
+        "stats": [
+          "4.4 km",
+          "18:01",
+          "58 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -121,6 +134,19 @@
           "0 km",
           "6:01",
           "0 m"
+        ]
+      },
+      {
+        "athlete": "Irene Adkins",
+        "athleteId": "51333291",
+        "activityId": "21428061524",
+        "name": "Fahrt am Morgen",
+        "date": "December 22, 2026",
+        "distanceKm": 11.2,
+        "stats": [
+          "11.2 km",
+          "45:42",
+          "122 m"
         ]
       },
       {
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21428001845",
-        "name": "Gewichtstraining am Morgen",
+        "athlete": "Furansuwa B.",
+        "athleteId": "94754434",
+        "activityId": "21428054409",
+        "name": "Marche dans l'après-midi",
         "date": "December 22, 2026",
-        "distanceKm": 0,
+        "distanceKm": 3.1,
         "stats": [
-          "0 km",
-          "12:37",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21427999426",
-        "name": "Yoga am Morgen",
-        "date": "December 22, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "16:18",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "André Brune",
-        "athleteId": "4536289",
-        "activityId": "21427726050",
-        "name": "☁ Gravel-Fahrt am Morgen",
-        "date": "December 22, 2026",
-        "distanceKm": 22.2,
-        "stats": [
-          "22.2 km",
-          "53:49",
-          "47 m"
+          "3.1 km",
+          "1:12:28",
+          "18 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 349465.1
+      "totalWithEstimatesKm": 349509
     }
   }
 }

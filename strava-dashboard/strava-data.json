@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T17:01:58.944Z",
+  "generatedAt": "2026-12-22T17:30:56.577Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 649590,
+    "remainingKm": 649560,
     "percentComplete": 35.04,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 2639.5,
-    "thisWeekActivities": 274,
-    "thisWeekHours": 236,
-    "thisWeekElevationM": 17030,
+    "thisWeekKm": 2669.3,
+    "thisWeekActivities": 280,
+    "thisWeekHours": 242,
+    "thisWeekElevationM": 17274,
     "timesAroundEarth": 8.74,
     "percentToMoon": 91.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29012,
+  "totalActivities": 29018,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 350410300,
-    "totalMovingTime": 99801347,
-    "totalElevation": 2570753.6
+    "totalDistance": 350440100,
+    "totalMovingTime": 99821687,
+    "totalElevation": 2570997.6
   },
   "monthStats": {
-    "totalDistance": 26678400,
-    "totalMovingTime": 8054520,
+    "totalDistance": 26708200,
+    "totalMovingTime": 8074860,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2639500,
-    "totalMovingTime": 849240,
-    "count": 274
+    "totalDistance": 2669300,
+    "totalMovingTime": 869580,
+    "count": 280
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,35 +105,35 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 334613.3,
+    "measuredDistanceKm": 334643.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21433666122",
-        "name": "Zwift - Outer Scotland in Scotland",
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21434002748",
+        "name": "Afternoon Walk",
         "date": "December 22, 2026",
-        "distanceKm": 12,
+        "distanceKm": 0.7,
         "stats": [
-          "12.0 km",
-          "23:04",
-          "107 m"
+          "0.7 km",
+          "11:04",
+          "5 m"
         ]
       },
       {
-        "athlete": "Britta Prasse",
-        "athleteId": "200634990",
-        "activityId": "21433710537",
-        "name": "Kleine Raketen-Runde 🦦",
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21434002784",
+        "name": "Afternoon Run",
         "date": "December 22, 2026",
-        "distanceKm": 3,
+        "distanceKm": 8.7,
         "stats": [
-          "3.0 km",
-          "47:06",
-          "46 m"
+          "8.7 km",
+          "54:27",
+          "25 m"
         ]
       },
       {
@@ -150,19 +150,6 @@
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21433680470",
-        "name": "Fahrt am Nachmittag",
-        "date": "December 22, 2026",
-        "distanceKm": 35.6,
-        "stats": [
-          "35.6 km",
-          "1:20:16",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Walter Donè",
         "athleteId": "31420262",
         "activityId": "21433893990",
@@ -173,6 +160,19 @@
           "8.3 km",
           "2:08:24",
           "15 m"
+        ]
+      },
+      {
+        "athlete": "Gisbert Drumm",
+        "athleteId": "10905376",
+        "activityId": "21433994248",
+        "name": "Spaziergang am Nachmittag",
+        "date": "December 22, 2026",
+        "distanceKm": 7.9,
+        "stats": [
+          "7.9 km",
+          "3:56:54",
+          "128 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 350410.3
+      "totalWithEstimatesKm": 350440.1
     }
   }
 }

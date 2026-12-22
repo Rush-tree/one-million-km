@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-22T13:30:56.208Z",
+  "generatedAt": "2026-12-22T14:01:01.553Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 244,
-  "memberCountUpdatedAt": "2026-12-22T13:30:56.208Z",
+  "memberCountUpdatedAt": "2026-12-22T14:01:01.553Z",
   "currentWeek": {
     "week": "Dec 21, 2026 - Dec 27, 2026",
-    "activities": 241,
-    "distanceKm": 2241,
-    "elevationM": 14177,
-    "movingSeconds": 752700,
+    "activities": 244,
+    "distanceKm": 2260.9,
+    "elevationM": 14613,
+    "movingSeconds": 760920,
     "raw": {
-      "activities": "241",
-      "distance": "2,241.0 km",
-      "time": "209 h 5 m",
-      "elevation": "14,177 m"
+      "activities": "244",
+      "distance": "2,260.9 km",
+      "time": "211 h 22 m",
+      "elevation": "14,613 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "Manfred H",
+      "athleteId": "85517467",
+      "activityId": "21431870059",
+      "name": "Lauf am Nachmittag",
+      "date": "December 22, 2026",
+      "distanceKm": 7.5,
+      "stats": [
+        "7.5 km",
+        "51:47",
+        "95 m"
+      ]
+    },
     {
       "athlete": "Benny Pos",
       "athleteId": "85148884",
@@ -69,19 +82,6 @@
         "1:44:15",
         "7 m"
       ]
-    },
-    {
-      "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-      "athleteId": "12021648",
-      "activityId": "21431091275",
-      "name": "11K synch stars 🌠🌠🔗🏃🏾‍♂️‍➡️🦇🦇🚀",
-      "date": "December 22, 2026",
-      "distanceKm": 11,
-      "stats": [
-        "11.0 km",
-        "1:03:22",
-        "40 m"
-      ]
     }
   ],
   "baseline": {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 211206.7,
-  "totalDistanceKm": 334214.8,
+  "observedWeeksKm": 211226.6,
+  "totalDistanceKm": 334234.7,
   "weeksTracked": 16,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 350011.8
+    "totalWithEstimatesKm": 350031.7
   }
 }

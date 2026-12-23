@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T08:30:49.935Z",
+  "generatedAt": "2026-12-23T09:00:58.832Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 648646,
+    "remainingKm": 648610,
     "percentComplete": 35.14,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 3583,
-    "thisWeekActivities": 366,
-    "thisWeekHours": 315,
-    "thisWeekElevationM": 22327,
+    "thisWeekKm": 3619,
+    "thisWeekActivities": 371,
+    "thisWeekHours": 319,
+    "thisWeekElevationM": 22488,
     "timesAroundEarth": 8.77,
     "percentToMoon": 91.4,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29105,
+  "totalActivities": 29110,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 351353800,
-    "totalMovingTime": 100086707,
-    "totalElevation": 2576050.6
+    "totalDistance": 351389800,
+    "totalMovingTime": 100101827,
+    "totalElevation": 2576211.6
   },
   "monthStats": {
-    "totalDistance": 27621900,
-    "totalMovingTime": 8339880,
+    "totalDistance": 27657900,
+    "totalMovingTime": 8355000,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3583000,
-    "totalMovingTime": 1134600,
-    "count": 366
+    "totalDistance": 3619000,
+    "totalMovingTime": 1149720,
+    "count": 371
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,61 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 335556.8,
+    "measuredDistanceKm": 335592.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21440370990",
+        "name": "Sykkeltur om morgenen",
+        "date": "December 23, 2026",
+        "distanceKm": 4.4,
+        "stats": [
+          "4.4 km",
+          "15:30",
+          "55 m"
+        ]
+      },
+      {
+        "athlete": "Bärbel Unser",
+        "athleteId": "73612084",
+        "activityId": "21440362954",
+        "name": "Zwift - Big Flat 8 in Watopia",
+        "date": "December 23, 2026",
+        "distanceKm": 30.1,
+        "stats": [
+          "30.1 km",
+          "1:03:33",
+          "103 m"
+        ]
+      },
+      {
         "athlete": "John Spence",
         "athleteId": "97189936",
-        "activityId": "21439804885",
-        "name": "Day23..100 press ups",
+        "activityId": "21440332291",
+        "name": "Morning Workout",
         "date": "December 23, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
-          "3:18",
+          "1:28:31",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Rareș Brânzoi",
-        "athleteId": "4792098",
-        "activityId": "21440127376",
-        "name": "Morning Run",
-        "date": "December 23, 2026",
-        "distanceKm": 10.2,
-        "stats": [
-          "10.2 km",
-          "1:10:27",
-          "45 m"
-        ]
-      },
-      {
-        "athlete": "Ricardo Ferre",
-        "athleteId": "45223374",
-        "activityId": "21439773451",
-        "name": "Morning Run",
-        "date": "December 23, 2026",
-        "distanceKm": 4.1,
-        "stats": [
-          "4.1 km",
-          "24:28",
-          "15 m"
-        ]
-      },
-      {
-        "athlete": "siavash Akbari",
-        "athleteId": "56213794",
-        "activityId": "21439903746",
-        "name": "Walking - December 2026 - Enghelab complex 🌞🚶🕊",
-        "date": "December 23, 2026",
-        "distanceKm": 6,
-        "stats": [
-          "6.0 km",
-          "1:08:23",
-          "78 m"
         ]
       },
       {
@@ -173,6 +160,19 @@
           "0 km",
           "1:00:46",
           "0 m"
+        ]
+      },
+      {
+        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
+        "athleteId": "72351185",
+        "activityId": "21440358506",
+        "name": "Afternoon Walk",
+        "date": "December 23, 2026",
+        "distanceKm": 1.3,
+        "stats": [
+          "1.3 km",
+          "17:06",
+          "3 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 351353.8
+      "totalWithEstimatesKm": 351389.8
     }
   }
 }

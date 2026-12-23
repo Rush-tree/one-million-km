@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T19:30:53.941Z",
+  "generatedAt": "2026-12-23T20:01:00.967Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 647192,
+    "remainingKm": 647202,
     "percentComplete": 35.28,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 5037.3,
-    "thisWeekActivities": 470,
-    "thisWeekHours": 418,
-    "thisWeekElevationM": 32681,
+    "thisWeekKm": 5027.3,
+    "thisWeekActivities": 475,
+    "thisWeekHours": 423,
+    "thisWeekElevationM": 32766,
     "timesAroundEarth": 8.8,
     "percentToMoon": 91.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29208,
+  "totalActivities": 29214,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 352808100,
-    "totalMovingTime": 100457567,
-    "totalElevation": 2586404.6
+    "totalDistance": 352798100,
+    "totalMovingTime": 100473707,
+    "totalElevation": 2586489.6
   },
   "monthStats": {
-    "totalDistance": 29076200,
-    "totalMovingTime": 8710740,
+    "totalDistance": 29066200,
+    "totalMovingTime": 8726880,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5037300,
-    "totalMovingTime": 1505460,
-    "count": 470
+    "totalDistance": 5027300,
+    "totalMovingTime": 1521600,
+    "count": 475
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 337011.1,
+    "measuredDistanceKm": 337001.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Hanna Greß",
+        "athleteId": "75797079",
+        "activityId": "21447261955",
+        "name": "Zwift - Ramp It Up! [Lite]",
+        "date": "December 23, 2026",
+        "distanceKm": 16,
+        "stats": [
+          "16.0 km",
+          "32:29",
+          "74 m"
+        ]
+      },
+      {
+        "athlete": "Marisa Funk",
+        "athleteId": "157343980",
+        "activityId": "21447081952",
+        "name": "Yoga am Abend ⭐️",
+        "date": "December 23, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "47:35",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Laura Oerter",
         "athleteId": "166620468",
@@ -124,42 +150,16 @@
         ]
       },
       {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21446451763",
-        "name": "Abendspaziergang",
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21447191355",
+        "name": "Lots of fun on the Christmas ride with Cyclofunatics to Bandra",
         "date": "December 23, 2026",
-        "distanceKm": 1.7,
+        "distanceKm": 4.6,
         "stats": [
-          "1.7 km",
-          "24:37",
-          "13 m"
-        ]
-      },
-      {
-        "athlete": "Britta Prasse",
-        "athleteId": "200634990",
-        "activityId": "21446285312",
-        "name": "Abendradfahrt",
-        "date": "December 23, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "30:09",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Alfonso Contreras Calderón",
-        "athleteId": "123434994",
-        "activityId": "21446294183",
-        "name": "Carrera de noche",
-        "date": "December 23, 2026",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "56:14",
-          "128 m"
+          "4.6 km",
+          "4:15:29",
+          "11 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 352808.1
+      "totalWithEstimatesKm": 352798.1
     }
   }
 }

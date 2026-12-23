@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T04:01:00.841Z",
+  "generatedAt": "2026-12-23T04:30:55.178Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 648896,
-    "percentComplete": 35.11,
+    "remainingKm": 648843,
+    "percentComplete": 35.12,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 3333.2,
-    "thisWeekActivities": 340,
-    "thisWeekHours": 294,
-    "thisWeekElevationM": 21111,
+    "thisWeekKm": 3386,
+    "thisWeekActivities": 342,
+    "thisWeekHours": 297,
+    "thisWeekElevationM": 21236,
     "timesAroundEarth": 8.76,
-    "percentToMoon": 91.3,
+    "percentToMoon": 91.4,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 91.3,
-        "text": "91.3% of the way to the Moon",
+        "value": 91.4,
+        "text": "91.4% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29079,
+  "totalActivities": 29081,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 351104000,
-    "totalMovingTime": 100010867,
-    "totalElevation": 2574834.6
+    "totalDistance": 351156800,
+    "totalMovingTime": 100020767,
+    "totalElevation": 2574959.6
   },
   "monthStats": {
-    "totalDistance": 27372100,
-    "totalMovingTime": 8264040,
+    "totalDistance": 27424900,
+    "totalMovingTime": 8273940,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3333200,
-    "totalMovingTime": 1058760,
-    "count": 340
+    "totalDistance": 3386000,
+    "totalMovingTime": 1068660,
+    "count": 342
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 335307,
+    "measuredDistanceKm": 335359.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Louis Mwanja",
+        "athleteId": "14992965",
+        "activityId": "21439265596",
+        "name": "Morning Run",
+        "date": "December 23, 2026",
+        "distanceKm": 2.5,
+        "stats": [
+          "2.5 km",
+          "19:23",
+          "29 m"
+        ]
+      },
       {
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
@@ -134,19 +147,6 @@
           "0 km",
           "1:20:36",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21438897214",
-        "name": "DECEMBER MNG RIDE NO 23 🚵‍♂️",
-        "date": "December 23, 2026",
-        "distanceKm": 62.2,
-        "stats": [
-          "62.2 km",
-          "2:55:46",
-          "171 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 351104
+      "totalWithEstimatesKm": 351156.8
     }
   }
 }

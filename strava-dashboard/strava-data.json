@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T14:00:59.532Z",
+  "generatedAt": "2026-12-23T14:30:57.055Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 647871,
-    "percentComplete": 35.21,
+    "remainingKm": 647845,
+    "percentComplete": 35.22,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 4358.3,
-    "thisWeekActivities": 410,
-    "thisWeekHours": 360,
-    "thisWeekElevationM": 26946,
+    "thisWeekKm": 4384.2,
+    "thisWeekActivities": 415,
+    "thisWeekHours": 364,
+    "thisWeekElevationM": 27000,
     "timesAroundEarth": 8.79,
     "percentToMoon": 91.6,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 55.1,
-        "text": "55.1 return trips Berlin to New York",
+        "value": 55.2,
+        "text": "55.2 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29148,
+  "totalActivities": 29153,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 352129100,
-    "totalMovingTime": 100249487,
-    "totalElevation": 2580669.6
+    "totalDistance": 352155000,
+    "totalMovingTime": 100262747,
+    "totalElevation": 2580723.6
   },
   "monthStats": {
-    "totalDistance": 28397200,
-    "totalMovingTime": 8502660,
+    "totalDistance": 28423100,
+    "totalMovingTime": 8515920,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4358300,
-    "totalMovingTime": 1297380,
-    "count": 410
+    "totalDistance": 4384200,
+    "totalMovingTime": 1310640,
+    "count": 415
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 336332.1,
+    "measuredDistanceKm": 336358,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Cathi Caesar",
+        "athleteId": "74482280",
+        "activityId": "21443862050",
+        "name": "Nachmittagstraining",
+        "date": "December 23, 2026",
+        "distanceKm": 2.9,
+        "stats": [
+          "2.9 km",
+          "10:26",
+          "11 m"
+        ]
+      },
       {
         "athlete": "Benny Pos",
         "athleteId": "85148884",
@@ -124,6 +137,32 @@
         ]
       },
       {
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21443792724",
+        "name": "Evening Walk",
+        "date": "December 23, 2026",
+        "distanceKm": 3,
+        "stats": [
+          "3.0 km",
+          "59:22",
+          "2 m"
+        ]
+      },
+      {
+        "athlete": "René Rosenberger",
+        "athleteId": "757098365",
+        "activityId": "21443936194",
+        "name": "Lauf am Nachmittag",
+        "date": "December 23, 2026",
+        "distanceKm": 14,
+        "stats": [
+          "14.0 km",
+          "1:17:49",
+          "26 m"
+        ]
+      },
+      {
         "athlete": "Reynaldo Guerra",
         "athleteId": "59804669",
         "activityId": "21443106129",
@@ -134,45 +173,6 @@
           "7.5 km",
           "49:19",
           "32 m"
-        ]
-      },
-      {
-        "athlete": "Daniel Stodden",
-        "athleteId": "23274828",
-        "activityId": "21443121838",
-        "name": "Gewichtstraining am Nachmittag",
-        "date": "December 23, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "34:47",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Elmar Höckensfeld 🇩🇪",
-        "athleteId": "18975420",
-        "activityId": "21443025449",
-        "name": "Poco Weihnachtsronde",
-        "date": "December 23, 2026",
-        "distanceKm": 74.7,
-        "stats": [
-          "74.7 km",
-          "3:49:22",
-          "301 m"
-        ]
-      },
-      {
-        "athlete": "Herbert Tüns",
-        "athleteId": "42803858",
-        "activityId": "21443099547",
-        "name": "Gravel-Fahrt am Morgen",
-        "date": "December 23, 2026",
-        "distanceKm": 81.8,
-        "stats": [
-          "81.8 km",
-          "4:31:52",
-          "329 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 352129.1
+      "totalWithEstimatesKm": 352155
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T21:30:51.279Z",
+  "generatedAt": "2026-12-24T22:00:56.854Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 645233,
+    "remainingKm": 645218,
     "percentComplete": 35.48,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6996,
-    "thisWeekActivities": 624,
-    "thisWeekHours": 563,
-    "thisWeekElevationM": 43293,
+    "thisWeekKm": 7011,
+    "thisWeekActivities": 626,
+    "thisWeekHours": 564,
+    "thisWeekElevationM": 43360,
     "timesAroundEarth": 8.85,
     "percentToMoon": 92.3,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 53.3,
-        "text": "53.3× the length of the Nile",
+        "value": 53.4,
+        "text": "53.4× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29362,
+  "totalActivities": 29364,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 354766800,
-    "totalMovingTime": 100977527,
-    "totalElevation": 2597016.6
+    "totalDistance": 354781800,
+    "totalMovingTime": 100983227,
+    "totalElevation": 2597083.6
   },
   "monthStats": {
-    "totalDistance": 31034900,
-    "totalMovingTime": 9230700,
+    "totalDistance": 31049900,
+    "totalMovingTime": 9236400,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6996000,
-    "totalMovingTime": 2025420,
-    "count": 624
+    "totalDistance": 7011000,
+    "totalMovingTime": 2031120,
+    "count": 626
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 338969.8,
+    "measuredDistanceKm": 338984.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21458815950",
+        "name": "Night Walk",
+        "date": "December 24, 2026",
+        "distanceKm": 1,
+        "stats": [
+          "1.0 km",
+          "28:20",
+          "6 m"
+        ]
+      },
+      {
+        "athlete": "Yuri Luna",
+        "athleteId": "126667110",
+        "activityId": "21458759549",
+        "name": "Corrida da tarde",
+        "date": "December 24, 2026",
+        "distanceKm": 14,
+        "stats": [
+          "14.0 km",
+          "1:09:10",
+          "61 m"
+        ]
+      },
       {
         "athlete": "Muhammed Edip KARABACAK 🇹🇷",
         "athleteId": "47897742",
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21458189023",
-        "name": "20 min Pop Ride with Robin Arzón",
-        "date": "December 24, 2026",
-        "distanceKm": 8.1,
-        "stats": [
-          "8.1 km",
-          "20:00",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Yuri Luna",
         "athleteId": "126667110",
         "activityId": "21458336722",
@@ -160,19 +173,6 @@
           "0 km",
           "1:01:02",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Josué González 🇵🇷",
-        "athleteId": "178408867",
-        "activityId": "21458272985",
-        "name": "MMMX 🇲🇽 EASY EVE 🏃‍♂️",
-        "date": "December 24, 2026",
-        "distanceKm": 10.4,
-        "stats": [
-          "10.4 km",
-          "1:07:20",
-          "41 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 354766.8
+      "totalWithEstimatesKm": 354781.8
     }
   }
 }

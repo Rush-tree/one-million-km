@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T12:31:09.121Z",
+  "generatedAt": "2026-12-24T13:01:01.103Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 646004,
+    "remainingKm": 645966,
     "percentComplete": 35.4,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6225.4,
-    "thisWeekActivities": 565,
-    "thisWeekHours": 506,
-    "thisWeekElevationM": 38594,
+    "thisWeekKm": 6263.3,
+    "thisWeekActivities": 569,
+    "thisWeekHours": 509,
+    "thisWeekElevationM": 38782,
     "timesAroundEarth": 8.83,
     "percentToMoon": 92.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29303,
+  "totalActivities": 29307,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 353996200,
-    "totalMovingTime": 100772267,
-    "totalElevation": 2592317.6
+    "totalDistance": 354034100,
+    "totalMovingTime": 100783427,
+    "totalElevation": 2592505.6
   },
   "monthStats": {
-    "totalDistance": 30264300,
-    "totalMovingTime": 9025440,
+    "totalDistance": 30302200,
+    "totalMovingTime": 9036600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6225400,
-    "totalMovingTime": 1820160,
-    "count": 565
+    "totalDistance": 6263300,
+    "totalMovingTime": 1831320,
+    "count": 569
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 338199.2,
+    "measuredDistanceKm": 338237.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
+        "athleteId": "9696032",
+        "activityId": "21454252036",
+        "name": "Zwift - Outer Scotland in Scotland",
+        "date": "December 24, 2026",
+        "distanceKm": 10.1,
+        "stats": [
+          "10.1 km",
+          "27:31",
+          "90 m"
+        ]
+      },
       {
         "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
         "athleteId": "9696032",
@@ -124,15 +137,15 @@
         ]
       },
       {
-        "athlete": "gravelingo 🇩🇪 🇫🇷 🇪🇺",
-        "athleteId": "78581066",
-        "activityId": "21453694880",
-        "name": "3x10:00/2:00r row",
+        "athlete": "Laura Oerter",
+        "athleteId": "166620468",
+        "activityId": "21454110087",
+        "name": "Padel in der Mittagspause",
         "date": "December 24, 2026",
-        "distanceKm": 7.1,
+        "distanceKm": 0.2,
         "stats": [
-          "7.1 km",
-          "36:00",
+          "0.2 km",
+          "55:00",
           "0 m"
         ]
       },
@@ -161,19 +174,6 @@
           "2:42:38",
           "54 m"
         ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21453722851",
-        "name": "Weihnachtsrun",
-        "date": "December 24, 2026",
-        "distanceKm": 6.5,
-        "stats": [
-          "6.5 km",
-          "38:13",
-          "40 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 353996.2
+      "totalWithEstimatesKm": 354034.1
     }
   }
 }

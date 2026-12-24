@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T04:30:50.779Z",
+  "generatedAt": "2026-12-24T05:00:57.060Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 647064,
-    "percentComplete": 35.29,
+    "remainingKm": 647049,
+    "percentComplete": 35.3,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 5165.6,
-    "thisWeekActivities": 488,
-    "thisWeekHours": 434,
-    "thisWeekElevationM": 33420,
+    "thisWeekKm": 5180.6,
+    "thisWeekActivities": 491,
+    "thisWeekHours": 437,
+    "thisWeekElevationM": 33459,
     "timesAroundEarth": 8.81,
     "percentToMoon": 91.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29227,
+  "totalActivities": 29230,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 352936400,
-    "totalMovingTime": 100515047,
-    "totalElevation": 2587143.6
+    "totalDistance": 352951400,
+    "totalMovingTime": 100525307,
+    "totalElevation": 2587182.6
   },
   "monthStats": {
-    "totalDistance": 29204500,
-    "totalMovingTime": 8768220,
+    "totalDistance": 29219500,
+    "totalMovingTime": 8778480,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5165600,
-    "totalMovingTime": 1562940,
-    "count": 488
+    "totalDistance": 5180600,
+    "totalMovingTime": 1573200,
+    "count": 491
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 337139.4,
+    "measuredDistanceKm": 337154.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Silvio Lazzarin",
+        "athleteId": "139275594",
+        "activityId": "21450378472",
+        "name": "Corsa mattutina - 🔋+141 Wh · livello 3 evıso gıro",
+        "date": "December 24, 2026",
+        "distanceKm": 1.8,
+        "stats": [
+          "1.8 km",
+          "9:06",
+          "6 m"
+        ]
+      },
+      {
+        "athlete": "Amit Zadka",
+        "athleteId": "25927820",
+        "activityId": "21450386866",
+        "name": "Morning Run",
+        "date": "December 24, 2026",
+        "distanceKm": 13,
+        "stats": [
+          "13.0 km",
+          "1:24:24",
+          "33 m"
+        ]
+      },
       {
         "athlete": "Kathi Anil Kumar🇮🇳",
         "athleteId": "71379636",
@@ -148,32 +174,6 @@
           "2:59:37",
           "177 m"
         ]
-      },
-      {
-        "athlete": "Furansuwa B.",
-        "athleteId": "94754434",
-        "activityId": "21448989233",
-        "name": "Course à pied le matin",
-        "date": "December 24, 2026",
-        "distanceKm": 6.6,
-        "stats": [
-          "6.6 km",
-          "35:04",
-          "34 m"
-        ]
-      },
-      {
-        "athlete": "Josué González 🇵🇷",
-        "athleteId": "178408867",
-        "activityId": "21448923660",
-        "name": "MMMX 🇲🇽 TEMPO 2-1 🏃‍♂️",
-        "date": "December 23, 2026",
-        "distanceKm": 9,
-        "stats": [
-          "9.0 km",
-          "57:53",
-          "100 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 352936.4
+      "totalWithEstimatesKm": 352951.4
     }
   }
 }

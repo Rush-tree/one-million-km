@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T19:02:52.360Z",
+  "generatedAt": "2026-12-24T19:30:51.755Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 645325,
+    "remainingKm": 645284,
     "percentComplete": 35.47,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6904.4,
-    "thisWeekActivities": 612,
-    "thisWeekHours": 552,
-    "thisWeekElevationM": 42181,
+    "thisWeekKm": 6945.4,
+    "thisWeekActivities": 615,
+    "thisWeekHours": 554,
+    "thisWeekElevationM": 42860,
     "timesAroundEarth": 8.85,
     "percentToMoon": 92.3,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 55.5,
-        "text": "55.5 return trips Berlin to New York",
+        "value": 55.6,
+        "text": "55.6 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29349,
+  "totalActivities": 29352,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 354675200,
-    "totalMovingTime": 100939427,
-    "totalElevation": 2595904.6
+    "totalDistance": 354716200,
+    "totalMovingTime": 100947047,
+    "totalElevation": 2596583.6
   },
   "monthStats": {
-    "totalDistance": 30943300,
-    "totalMovingTime": 9192600,
+    "totalDistance": 30984300,
+    "totalMovingTime": 9200220,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6904400,
-    "totalMovingTime": 1987320,
-    "count": 612
+    "totalDistance": 6945400,
+    "totalMovingTime": 1994940,
+    "count": 615
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 338878.2,
+    "measuredDistanceKm": 338919.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
+        "athleteId": "47897742",
+        "activityId": "21457951494",
+        "name": "Gece Koşu",
+        "date": "December 24, 2026",
+        "distanceKm": 2,
+        "stats": [
+          "2.0 km",
+          "15:43",
+          "3 m"
+        ]
+      },
+      {
+        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
+        "athleteId": "47897742",
+        "activityId": "21457926251",
+        "name": "Akşam Koşu",
+        "date": "December 24, 2026",
+        "distanceKm": 10.6,
+        "stats": [
+          "10.6 km",
+          "51:40",
+          "28 m"
+        ]
+      },
       {
         "athlete": "Manuel Zamora",
         "athleteId": "27178448",
@@ -148,32 +174,6 @@
           "34:49",
           "7 m"
         ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21457201141",
-        "name": "Zwift - Volcano Flat in Watopia",
-        "date": "December 24, 2026",
-        "distanceKm": 16,
-        "stats": [
-          "16.0 km",
-          "29:50",
-          "57 m"
-        ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21456935276",
-        "name": "Zwift - Liepert Susa (RCP) 's Meetup on Island Interlude in Watopia",
-        "date": "December 24, 2026",
-        "distanceKm": 50.1,
-        "stats": [
-          "50.1 km",
-          "1:43:42",
-          "257 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 354675.2
+      "totalWithEstimatesKm": 354716.2
     }
   }
 }

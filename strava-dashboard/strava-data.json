@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T14:30:55.833Z",
+  "generatedAt": "2026-12-24T15:01:03.419Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 645647,
+    "remainingKm": 645585,
     "percentComplete": 35.44,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6582.3,
-    "thisWeekActivities": 584,
-    "thisWeekHours": 526,
-    "thisWeekElevationM": 40195,
+    "thisWeekKm": 6644.4,
+    "thisWeekActivities": 588,
+    "thisWeekHours": 530,
+    "thisWeekElevationM": 40878,
     "timesAroundEarth": 8.84,
     "percentToMoon": 92.2,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29321,
+  "totalActivities": 29325,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 354353100,
-    "totalMovingTime": 100844267,
-    "totalElevation": 2593918.6
+    "totalDistance": 354415200,
+    "totalMovingTime": 100860347,
+    "totalElevation": 2594601.6
   },
   "monthStats": {
-    "totalDistance": 30621200,
-    "totalMovingTime": 9097440,
+    "totalDistance": 30683300,
+    "totalMovingTime": 9113520,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6582300,
-    "totalMovingTime": 1892160,
-    "count": 584
+    "totalDistance": 6644400,
+    "totalMovingTime": 1908240,
+    "count": 588
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,48 +105,35 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 338556.1,
+    "measuredDistanceKm": 338618.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Nico Deckarm",
-        "athleteId": "74766538",
-        "activityId": "21455203769",
-        "name": "Traillauf am Nachmittag",
+        "athlete": "Dirk Mang",
+        "athleteId": "60711719",
+        "activityId": "21455805361",
+        "name": "Lauf am Nachmittag",
         "date": "December 24, 2026",
-        "distanceKm": 10,
+        "distanceKm": 6,
         "stats": [
-          "10.0 km",
-          "40:37",
-          "85 m"
+          "6.0 km",
+          "40:35",
+          "114 m"
         ]
       },
       {
-        "athlete": "Johannes Tangel",
-        "athleteId": "127575472",
-        "activityId": "21455201099",
-        "name": "Frohe Weihnachten. Intervalle einlaufen 3×400 4`00 und auslaufen",
+        "athlete": "Henrique Juhas",
+        "athleteId": "118657757",
+        "activityId": "21455708883",
+        "name": "Corrida matinal",
         "date": "December 24, 2026",
-        "distanceKm": 8,
+        "distanceKm": 6.6,
         "stats": [
-          "8.0 km",
-          "44:28",
-          "44 m"
-        ]
-      },
-      {
-        "athlete": "Fabrice Clausse",
-        "athleteId": "162101062",
-        "activityId": "21454908060",
-        "name": "Course à pied dans l'après-midi",
-        "date": "December 24, 2026",
-        "distanceKm": 11.3,
-        "stats": [
-          "11.3 km",
-          "1:01:05",
-          "43 m"
+          "6.6 km",
+          "2:25:20",
+          "333 m"
         ]
       },
       {
@@ -174,6 +161,19 @@
           "5:01:18",
           "28 m"
         ]
+      },
+      {
+        "athlete": "# MarshmallowBen",
+        "athleteId": "114783849",
+        "activityId": "21455593443",
+        "name": "Fahrt am Nachmittag",
+        "date": "December 24, 2026",
+        "distanceKm": 42.7,
+        "stats": [
+          "42.7 km",
+          "1:32:03",
+          "223 m"
+        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 354353.1
+      "totalWithEstimatesKm": 354415.2
     }
   }
 }

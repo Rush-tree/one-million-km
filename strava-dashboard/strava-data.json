@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T15:01:03.419Z",
+  "generatedAt": "2026-12-24T15:30:55.735Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 645585,
+    "remainingKm": 645561,
     "percentComplete": 35.44,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6644.4,
-    "thisWeekActivities": 588,
-    "thisWeekHours": 530,
-    "thisWeekElevationM": 40878,
+    "thisWeekKm": 6668.7,
+    "thisWeekActivities": 593,
+    "thisWeekHours": 534,
+    "thisWeekElevationM": 41001,
     "timesAroundEarth": 8.84,
     "percentToMoon": 92.2,
     "comparisons": [
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 26.8,
-        "text": "26.8× the German autobahn network",
+        "value": 26.9,
+        "text": "26.9× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29325,
+  "totalActivities": 29330,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 354415200,
-    "totalMovingTime": 100860347,
-    "totalElevation": 2594601.6
+    "totalDistance": 354439500,
+    "totalMovingTime": 100873967,
+    "totalElevation": 2594724.6
   },
   "monthStats": {
-    "totalDistance": 30683300,
-    "totalMovingTime": 9113520,
+    "totalDistance": 30707600,
+    "totalMovingTime": 9127140,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6644400,
-    "totalMovingTime": 1908240,
-    "count": 588
+    "totalDistance": 6668700,
+    "totalMovingTime": 1921860,
+    "count": 593
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 338618.2,
+    "measuredDistanceKm": 338642.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Alex 3R",
+        "athleteId": "89054684",
+        "activityId": "21456110953",
+        "name": "Hunting Santa 🎅 🎁🏃🏼‍♂️ // 60 min Hügellauf mit Schmackes",
+        "date": "December 24, 2026",
+        "distanceKm": 15.1,
+        "stats": [
+          "15.1 km",
+          "1:01:11",
+          "114 m"
+        ]
+      },
       {
         "athlete": "Dirk Mang",
         "athleteId": "60711719",
@@ -150,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Walter Donè",
-        "athleteId": "31420262",
-        "activityId": "21455329195",
-        "name": "Ciclismo mattutino",
-        "date": "December 24, 2026",
-        "distanceKm": 18.2,
-        "stats": [
-          "18.2 km",
-          "5:01:18",
-          "28 m"
-        ]
-      },
-      {
         "athlete": "# MarshmallowBen",
         "athleteId": "114783849",
         "activityId": "21455593443",
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 354415.2
+      "totalWithEstimatesKm": 354439.5
     }
   }
 }

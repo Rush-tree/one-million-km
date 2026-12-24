@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-23T23:31:01.436Z",
+  "generatedAt": "2026-12-24T00:01:00.643Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 647147,
+    "remainingKm": 647131,
     "percentComplete": 35.29,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
     "weeksToGoal": 45,
-    "projectedDate": "2027-11-01",
+    "projectedDate": "2027-11-02",
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 5082.3,
-    "thisWeekActivities": 482,
-    "thisWeekHours": 428,
-    "thisWeekElevationM": 33093,
-    "timesAroundEarth": 8.8,
+    "thisWeekKm": 5098,
+    "thisWeekActivities": 484,
+    "thisWeekHours": 429,
+    "thisWeekElevationM": 33227,
+    "timesAroundEarth": 8.81,
     "percentToMoon": 91.8,
     "comparisons": [
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29221,
+  "totalActivities": 29223,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 352853100,
-    "totalMovingTime": 100491707,
-    "totalElevation": 2586816.6
+    "totalDistance": 352868800,
+    "totalMovingTime": 100497047,
+    "totalElevation": 2586950.6
   },
   "monthStats": {
-    "totalDistance": 29121200,
-    "totalMovingTime": 8744880,
+    "totalDistance": 29136900,
+    "totalMovingTime": 8750220,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5082300,
-    "totalMovingTime": 1539600,
-    "count": 482
+    "totalDistance": 5098000,
+    "totalMovingTime": 1544940,
+    "count": 484
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 337056.1,
+    "measuredDistanceKm": 337071.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Furansuwa B.",
+        "athleteId": "94754434",
+        "activityId": "21448989233",
+        "name": "Course à pied le matin",
+        "date": "December 24, 2026",
+        "distanceKm": 6.6,
+        "stats": [
+          "6.6 km",
+          "35:04",
+          "34 m"
+        ]
+      },
+      {
+        "athlete": "Josué González 🇵🇷",
+        "athleteId": "178408867",
+        "activityId": "21448923660",
+        "name": "MMMX 🇲🇽 TEMPO 2-1 🏃‍♂️",
+        "date": "December 23, 2026",
+        "distanceKm": 9,
+        "stats": [
+          "9.0 km",
+          "57:53",
+          "100 m"
+        ]
+      },
       {
         "athlete": "Hanna Greß",
         "athleteId": "75797079",
@@ -148,32 +174,6 @@
           "32:29",
           "74 m"
         ]
-      },
-      {
-        "athlete": "Yuri Luna",
-        "athleteId": "126667110",
-        "activityId": "21447982852",
-        "name": "Caminhada vespertina",
-        "date": "December 23, 2026",
-        "distanceKm": 2.7,
-        "stats": [
-          "2.7 km",
-          "43:43",
-          "31 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21447191355",
-        "name": "Lots of fun on the Christmas ride with Cyclofunatics to Bandra",
-        "date": "December 23, 2026",
-        "distanceKm": 4.6,
-        "stats": [
-          "4.6 km",
-          "4:15:29",
-          "11 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 352853.1
+      "totalWithEstimatesKm": 352868.8
     }
   }
 }

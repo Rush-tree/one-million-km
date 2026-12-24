@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-24T08:00:58.069Z",
+  "generatedAt": "2026-12-24T08:31:10.717Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 646974,
-    "percentComplete": 35.3,
+    "remainingKm": 646939,
+    "percentComplete": 35.31,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
     "weeksToGoal": 45,
-    "projectedDate": "2027-11-02",
+    "projectedDate": "2027-11-01",
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 5255.7,
-    "thisWeekActivities": 505,
-    "thisWeekHours": 447,
-    "thisWeekElevationM": 34016,
+    "thisWeekKm": 5290.4,
+    "thisWeekActivities": 509,
+    "thisWeekHours": 449,
+    "thisWeekElevationM": 34252,
     "timesAroundEarth": 8.81,
     "percentToMoon": 91.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29244,
+  "totalActivities": 29249,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 353026500,
-    "totalMovingTime": 100560767,
-    "totalElevation": 2587739.6
+    "totalDistance": 353061200,
+    "totalMovingTime": 100569347,
+    "totalElevation": 2587975.6
   },
   "monthStats": {
-    "totalDistance": 29294600,
-    "totalMovingTime": 8813940,
+    "totalDistance": 29329300,
+    "totalMovingTime": 8822520,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5255700,
-    "totalMovingTime": 1608660,
-    "count": 505
+    "totalDistance": 5290400,
+    "totalMovingTime": 1617240,
+    "count": 509
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 337229.5,
+    "measuredDistanceKm": 337264.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Benny Pos",
+        "athleteId": "85148884",
+        "activityId": "21451073959",
+        "name": "Zwift - Neon Flats in Makuri Islands",
+        "date": "December 24, 2026",
+        "distanceKm": 15.2,
+        "stats": [
+          "15.2 km",
+          "28:38",
+          "73 m"
+        ]
+      },
       {
         "athlete": "Nathalie Reichard",
         "athleteId": "129991187",
@@ -127,7 +140,7 @@
         "athlete": "Anja Habermeier",
         "athleteId": "80382525",
         "activityId": "21451029580",
-        "name": "Lauf am Morgen",
+        "name": "Schotterpark, Lauf mit meiner Schwester",
         "date": "December 24, 2026",
         "distanceKm": 9.2,
         "stats": [
@@ -161,19 +174,6 @@
           "1:03:04",
           "78 m"
         ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21450710592",
-        "name": "Mobi und Stabi für den Start in den Tag 🎄🎄🎄 …",
-        "date": "December 24, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "24:04",
-          "0 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 353026.5
+      "totalWithEstimatesKm": 353061.2
     }
   }
 }

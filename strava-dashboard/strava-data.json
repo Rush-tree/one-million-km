@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T01:30:50.990Z",
+  "generatedAt": "2026-12-25T02:01:00.743Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 645218,
+    "remainingKm": 645192,
     "percentComplete": 35.48,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 7011,
-    "thisWeekActivities": 626,
-    "thisWeekHours": 564,
-    "thisWeekElevationM": 43360,
+    "thisWeekKm": 7037.6,
+    "thisWeekActivities": 629,
+    "thisWeekHours": 567,
+    "thisWeekElevationM": 43728,
     "timesAroundEarth": 8.85,
     "percentToMoon": 92.3,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29364,
+  "totalActivities": 29367,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 354781800,
-    "totalMovingTime": 100983227,
-    "totalElevation": 2597083.6
+    "totalDistance": 354808400,
+    "totalMovingTime": 100993427,
+    "totalElevation": 2597451.6
   },
   "monthStats": {
-    "totalDistance": 31049900,
-    "totalMovingTime": 9236400,
+    "totalDistance": 31076500,
+    "totalMovingTime": 9246600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7011000,
-    "totalMovingTime": 2031120,
-    "count": 626
+    "totalDistance": 7037600,
+    "totalMovingTime": 2041320,
+    "count": 629
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 338984.8,
+    "measuredDistanceKm": 339011.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Furansuwa B.",
+        "athleteId": "94754434",
+        "activityId": "21459878582",
+        "name": "Course à pied le matin",
+        "date": "December 25, 2026",
+        "distanceKm": 6.5,
+        "stats": [
+          "6.5 km",
+          "34:34",
+          "52 m"
+        ]
+      },
+      {
+        "athlete": "Nujaim Noorahdheen",
+        "athleteId": "191343444",
+        "activityId": "21459932314",
+        "name": "Morning Run",
+        "date": "December 25, 2026",
+        "distanceKm": 12,
+        "stats": [
+          "12.0 km",
+          "1:40:08",
+          "12 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -148,32 +174,6 @@
           "4:00",
           "11 m"
         ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21458277778",
-        "name": "15 min Disco Ride with Sam Yo",
-        "date": "December 24, 2026",
-        "distanceKm": 6.7,
-        "stats": [
-          "6.7 km",
-          "15:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Yuri Luna",
-        "athleteId": "126667110",
-        "activityId": "21458336722",
-        "name": "Musculação vespertina",
-        "date": "December 24, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:01:02",
-          "0 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 354781.8
+      "totalWithEstimatesKm": 354808.4
     }
   }
 }

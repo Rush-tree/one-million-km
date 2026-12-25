@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T13:30:53.789Z",
+  "generatedAt": "2026-12-25T14:00:55.221Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 644058,
-    "percentComplete": 35.59,
+    "remainingKm": 643961,
+    "percentComplete": 35.6,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 8171.1,
-    "thisWeekActivities": 703,
-    "thisWeekHours": 635,
-    "thisWeekElevationM": 48018,
+    "thisWeekKm": 8268.3,
+    "thisWeekActivities": 714,
+    "thisWeekHours": 645,
+    "thisWeekElevationM": 48790,
     "timesAroundEarth": 8.88,
     "percentToMoon": 92.6,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 55.7,
-        "text": "55.7 return trips Berlin to New York",
+        "value": 55.8,
+        "text": "55.8 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29440,
+  "totalActivities": 29451,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 355941900,
-    "totalMovingTime": 101237387,
-    "totalElevation": 2601741.6
+    "totalDistance": 356039100,
+    "totalMovingTime": 101272367,
+    "totalElevation": 2602513.6
   },
   "monthStats": {
-    "totalDistance": 32210000,
-    "totalMovingTime": 9490560,
+    "totalDistance": 32307200,
+    "totalMovingTime": 9525540,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8171100,
-    "totalMovingTime": 2285280,
-    "count": 703
+    "totalDistance": 8268300,
+    "totalMovingTime": 2320260,
+    "count": 714
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 340144.9,
+    "measuredDistanceKm": 340242.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Bart ter Stege 🇳🇱Holland🇳🇱",
+        "athleteId": "24992941",
+        "activityId": "21463943706",
+        "name": "Namiddagloop",
+        "date": "December 25, 2026",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "53:30",
+          "8 m"
+        ]
+      },
       {
         "athlete": "Bärbel Unser",
         "athleteId": "73612084",
@@ -124,42 +137,29 @@
         ]
       },
       {
-        "athlete": "Maximilian Stelzer",
-        "athleteId": "20640429",
-        "activityId": "21463719761",
-        "name": "Spaziergang am Nachmittag",
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21464002090",
+        "name": "Schwelle LongRun",
         "date": "December 25, 2026",
-        "distanceKm": 1.9,
+        "distanceKm": 15,
         "stats": [
-          "1.9 km",
-          "26:02",
-          "12 m"
+          "15.0 km",
+          "1:09:15",
+          "162 m"
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21463504303",
-        "name": "Zwift - Volcano Flat in Watopia",
+        "athlete": "Julian Klaas",
+        "athleteId": "157058434",
+        "activityId": "21463982542",
+        "name": "11km Dauerlauf mit Rouladen im Magen",
         "date": "December 25, 2026",
-        "distanceKm": 26,
+        "distanceKm": 11,
         "stats": [
-          "26.0 km",
-          "55:19",
-          "100 m"
-        ]
-      },
-      {
-        "athlete": "Britta Prasse",
-        "athleteId": "200634990",
-        "activityId": "21463588352",
-        "name": "Christmas Long Run - Zone II🌧️",
-        "date": "December 25, 2026",
-        "distanceKm": 12,
-        "stats": [
-          "12.0 km",
-          "1:40:24",
-          "61 m"
+          "11.0 km",
+          "1:08:00",
+          "99 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 355941.9
+      "totalWithEstimatesKm": 356039.1
     }
   }
 }

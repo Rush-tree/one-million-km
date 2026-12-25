@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T16:01:04.933Z",
+  "generatedAt": "2026-12-25T16:31:01.051Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 643422,
-    "percentComplete": 35.66,
+    "remainingKm": 643537,
+    "percentComplete": 35.65,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 8807.3,
+    "thisWeekKm": 8692.5,
     "thisWeekActivities": 739,
-    "thisWeekHours": 673,
-    "thisWeekElevationM": 52002,
-    "timesAroundEarth": 8.9,
-    "percentToMoon": 92.8,
+    "thisWeekHours": 671,
+    "thisWeekElevationM": 52121,
+    "timesAroundEarth": 8.89,
+    "percentToMoon": 92.7,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 92.8,
-        "text": "92.8% of the way to the Moon",
+        "value": 92.7,
+        "text": "92.7% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -70,18 +70,18 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 356578100,
-    "totalMovingTime": 101375627,
-    "totalElevation": 2605725.6
+    "totalDistance": 356463300,
+    "totalMovingTime": 101366327,
+    "totalElevation": 2605844.6
   },
   "monthStats": {
-    "totalDistance": 32846200,
-    "totalMovingTime": 9628800,
+    "totalDistance": 32731400,
+    "totalMovingTime": 9619500,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8807300,
-    "totalMovingTime": 2423520,
+    "totalDistance": 8692500,
+    "totalMovingTime": 2414220,
     "count": 739
   },
   "lastWeekStats": {
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 340781.1,
+    "measuredDistanceKm": 340666.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Birgit Marco",
+        "athleteId": "63425596",
+        "activityId": "21465169506",
+        "name": "Locker nachm Nachtdienst 🥱",
+        "date": "December 25, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "30:46",
+          "80 m"
+        ]
+      },
+      {
+        "athlete": "Jenny Heitschötter",
+        "athleteId": "769523801",
+        "activityId": "21465124397",
+        "name": "Frohe Weihnachten 🎄",
+        "date": "December 25, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "29:26",
+          "37 m"
+        ]
+      },
       {
         "athlete": "Josué González 🇵🇷",
         "athleteId": "178408867",
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21464690016",
-        "name": "Zwift - Norwegian Method Endurance",
-        "date": "December 25, 2026",
-        "distanceKm": 44.5,
-        "stats": [
-          "44.5 km",
-          "1:36:11",
-          "176 m"
-        ]
-      },
-      {
         "athlete": "Bärbel Unser",
         "athleteId": "73612084",
         "activityId": "21464703868",
@@ -160,19 +173,6 @@
           "75.6 km",
           "2:20:24",
           "117 m"
-        ]
-      },
-      {
-        "athlete": "conny tonder",
-        "athleteId": "66434073",
-        "activityId": "21464670190",
-        "name": "Tourenskilauf am Nachmittag",
-        "date": "December 25, 2026",
-        "distanceKm": 8.2,
-        "stats": [
-          "8.2 km",
-          "3:08:15",
-          "767 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 356578.1
+      "totalWithEstimatesKm": 356463.3
     }
   }
 }

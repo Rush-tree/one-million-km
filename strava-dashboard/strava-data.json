@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T14:00:56.904Z",
+  "generatedAt": "2026-12-26T14:30:52.861Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 641929,
-    "percentComplete": 35.81,
+    "remainingKm": 641784,
+    "percentComplete": 35.82,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10300.1,
-    "thisWeekActivities": 858,
-    "thisWeekHours": 783,
-    "thisWeekElevationM": 61189,
+    "thisWeekKm": 10444.9,
+    "thisWeekActivities": 867,
+    "thisWeekHours": 795,
+    "thisWeekElevationM": 62231,
     "timesAroundEarth": 8.94,
     "percentToMoon": 93.2,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 53.8,
-        "text": "53.8× the length of the Nile",
+        "value": 53.9,
+        "text": "53.9× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29593,
+  "totalActivities": 29602,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 358070900,
-    "totalMovingTime": 101771627,
-    "totalElevation": 2614912.6
+    "totalDistance": 358215700,
+    "totalMovingTime": 101812607,
+    "totalElevation": 2615954.6
   },
   "monthStats": {
-    "totalDistance": 34339000,
-    "totalMovingTime": 10024800,
+    "totalDistance": 34483800,
+    "totalMovingTime": 10065780,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10300100,
-    "totalMovingTime": 2819520,
-    "count": 858
+    "totalDistance": 10444900,
+    "totalMovingTime": 2860500,
+    "count": 867
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 342273.9,
+    "measuredDistanceKm": 342418.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21474118955",
+        "name": "Zwift - Sweet Spot Anchor",
+        "date": "December 26, 2026",
+        "distanceKm": 23.3,
+        "stats": [
+          "23.3 km",
+          "1:08:13",
+          "443 m"
+        ]
+      },
+      {
+        "athlete": "Elmar Höckensfeld 🇩🇪",
+        "athleteId": "18975420",
+        "activityId": "21474264988",
+        "name": "Fahrt am Nachmittag",
+        "date": "December 26, 2026",
+        "distanceKm": 32.9,
+        "stats": [
+          "32.9 km",
+          "1:26:20",
+          "70 m"
+        ]
+      },
       {
         "athlete": "Mangala Pai",
         "athleteId": "118301293",
@@ -121,19 +147,6 @@
           "3.0 km",
           "46:41",
           "11 m"
-        ]
-      },
-      {
-        "athlete": "Jürgen Föll",
-        "athleteId": "41355823",
-        "activityId": "21472729808",
-        "name": "Runde um Mittelrot",
-        "date": "December 26, 2026",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "59:18",
-          "109 m"
         ]
       },
       {
@@ -161,19 +174,6 @@
           "2:35:38",
           "101 m"
         ]
-      },
-      {
-        "athlete": "# MarshmallowBen",
-        "athleteId": "114783849",
-        "activityId": "21472683745",
-        "name": "Christmas Quality Ride",
-        "date": "December 26, 2026",
-        "distanceKm": 21.5,
-        "stats": [
-          "21.5 km",
-          "1:19:11",
-          "75 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 358070.9
+      "totalWithEstimatesKm": 358215.7
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T17:30:58.526Z",
+  "generatedAt": "2026-12-26T18:01:00.751Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 641252,
-    "percentComplete": 35.87,
+    "remainingKm": 641211,
+    "percentComplete": 35.88,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10977.5,
-    "thisWeekActivities": 895,
-    "thisWeekHours": 825,
-    "thisWeekElevationM": 65242,
+    "thisWeekKm": 11018.6,
+    "thisWeekActivities": 899,
+    "thisWeekHours": 829,
+    "thisWeekElevationM": 65267,
     "timesAroundEarth": 8.95,
     "percentToMoon": 93.3,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 53.9,
-        "text": "53.9× the length of the Nile",
+        "value": 54,
+        "text": "54× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29629,
+  "totalActivities": 29633,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 358748300,
-    "totalMovingTime": 101923727,
-    "totalElevation": 2618965.6
+    "totalDistance": 358789400,
+    "totalMovingTime": 101937107,
+    "totalElevation": 2618990.6
   },
   "monthStats": {
-    "totalDistance": 35016400,
-    "totalMovingTime": 10176900,
+    "totalDistance": 35057500,
+    "totalMovingTime": 10190280,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10977500,
-    "totalMovingTime": 2971620,
-    "count": 895
+    "totalDistance": 11018600,
+    "totalMovingTime": 2985000,
+    "count": 899
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 342951.3,
+    "measuredDistanceKm": 342992.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21476347043",
+        "name": "5 min Cool Down Ride with Matt Wilpers",
+        "date": "December 26, 2026",
+        "distanceKm": 2.2,
+        "stats": [
+          "2.2 km",
+          "5:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -121,6 +134,19 @@
           "6.7 km",
           "15:00",
           "0 m"
+        ]
+      },
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21476578913",
+        "name": "Afternoon Walk",
+        "date": "December 26, 2026",
+        "distanceKm": 1.7,
+        "stats": [
+          "1.7 km",
+          "44:59",
+          "7 m"
         ]
       },
       {
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Ricardo Ferre",
-        "athleteId": "45223374",
-        "activityId": "21475955738",
-        "name": "Spaziergang am Nachmittag",
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21476530070",
+        "name": "Ciclismo mattutino",
         "date": "December 26, 2026",
-        "distanceKm": 1.7,
+        "distanceKm": 39,
         "stats": [
-          "1.7 km",
-          "21:43",
-          "31 m"
-        ]
-      },
-      {
-        "athlete": "Julian Klaas",
-        "athleteId": "157058434",
-        "activityId": "21476031895",
-        "name": "Lower B (Hypertrophy)",
-        "date": "December 26, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "50:06",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21475877154",
-        "name": "Zwift - Pacer Group Ride with Miguel",
-        "date": "December 26, 2026",
-        "distanceKm": 65,
-        "stats": [
-          "65.0 km",
-          "2:03:09",
-          "245 m"
+          "39.0 km",
+          "9:21:37",
+          "48 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 358748.3
+      "totalWithEstimatesKm": 358789.4
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T09:01:05.323Z",
+  "generatedAt": "2026-12-26T09:31:02.251Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 642717,
-    "percentComplete": 35.73,
+    "remainingKm": 642627,
+    "percentComplete": 35.74,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 9512.5,
-    "thisWeekActivities": 791,
-    "thisWeekHours": 725,
-    "thisWeekElevationM": 55525,
+    "thisWeekKm": 9601.9,
+    "thisWeekActivities": 795,
+    "thisWeekHours": 729,
+    "thisWeekElevationM": 55880,
     "timesAroundEarth": 8.92,
-    "percentToMoon": 92.9,
+    "percentToMoon": 93,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 92.9,
-        "text": "92.9% of the way to the Moon",
+        "value": 93,
+        "text": "93% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29526,
+  "totalActivities": 29530,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 357283300,
-    "totalMovingTime": 101561087,
-    "totalElevation": 2609248.6
+    "totalDistance": 357372700,
+    "totalMovingTime": 101576807,
+    "totalElevation": 2609603.6
   },
   "monthStats": {
-    "totalDistance": 33551400,
-    "totalMovingTime": 9814260,
+    "totalDistance": 33640800,
+    "totalMovingTime": 9829980,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9512500,
-    "totalMovingTime": 2608980,
-    "count": 791
+    "totalDistance": 9601900,
+    "totalMovingTime": 2624700,
+    "count": 795
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 341486.3,
+    "measuredDistanceKm": 341575.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Fabrice Clausse",
+        "athleteId": "162101062",
+        "activityId": "21470094625",
+        "name": "Marche le matin",
+        "date": "December 26, 2026",
+        "distanceKm": 1.5,
+        "stats": [
+          "1.5 km",
+          "17:07",
+          "6 m"
+        ]
+      },
+      {
+        "athlete": "Furansuwa B.",
+        "athleteId": "94754434",
+        "activityId": "21470053036",
+        "name": "Marche dans l'après-midi",
+        "date": "December 26, 2026",
+        "distanceKm": 2.7,
+        "stats": [
+          "2.7 km",
+          "30:51",
+          "27 m"
+        ]
+      },
       {
         "athlete": "Fabrice Clausse",
         "athleteId": "162101062",
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Nathalie Reichard",
-        "athleteId": "129991187",
-        "activityId": "21469624010",
-        "name": "Weihnachtsläufchen",
+        "athlete": "Jules Göpel",
+        "athleteId": "150874653",
+        "activityId": "21470103977",
+        "name": "Fahrt am Morgen",
         "date": "December 26, 2026",
-        "distanceKm": 8,
+        "distanceKm": 80.1,
         "stats": [
-          "8.0 km",
-          "46:02",
-          "94 m"
-        ]
-      },
-      {
-        "athlete": "Furansuwa B.",
-        "athleteId": "94754434",
-        "activityId": "21469334232",
-        "name": "Marche dans l'après-midi",
-        "date": "December 26, 2026",
-        "distanceKm": 1.5,
-        "stats": [
-          "1.5 km",
-          "32:10",
-          "16 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21469047662",
-        "name": "Saturday Morning HIIT",
-        "date": "December 26, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "30:31",
-          "0 m"
+          "80.1 km",
+          "3:05:15",
+          "308 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 357283.3
+      "totalWithEstimatesKm": 357372.7
     }
   }
 }

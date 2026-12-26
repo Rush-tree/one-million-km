@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T15:30:57.899Z",
+  "generatedAt": "2026-12-26T16:00:59.018Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 641687,
-    "percentComplete": 35.83,
+    "remainingKm": 641509,
+    "percentComplete": 35.85,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.4,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10542.5,
-    "thisWeekActivities": 875,
-    "thisWeekHours": 801,
-    "thisWeekElevationM": 63303,
-    "timesAroundEarth": 8.94,
-    "percentToMoon": 93.2,
+    "thisWeekKm": 10720.5,
+    "thisWeekActivities": 879,
+    "thisWeekHours": 807,
+    "thisWeekElevationM": 63797,
+    "timesAroundEarth": 8.95,
+    "percentToMoon": 93.3,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 93.2,
-        "text": "93.2% of the way to the Moon",
+        "value": 93.3,
+        "text": "93.3% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 27.1,
-        "text": "27.1× the German autobahn network",
+        "value": 27.2,
+        "text": "27.2× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29610,
+  "totalActivities": 29613,
   "memberCount": 244,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 358313300,
-    "totalMovingTime": 101836067,
-    "totalElevation": 2617026.6
+    "totalDistance": 358491300,
+    "totalMovingTime": 101857067,
+    "totalElevation": 2617520.6
   },
   "monthStats": {
-    "totalDistance": 34581400,
-    "totalMovingTime": 10089240,
+    "totalDistance": 34759400,
+    "totalMovingTime": 10110240,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10542500,
-    "totalMovingTime": 2883960,
-    "count": 875
+    "totalDistance": 10720500,
+    "totalMovingTime": 2904960,
+    "count": 879
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 342516.3,
+    "measuredDistanceKm": 342694.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "René Sauer",
+        "athleteId": "190842154",
+        "activityId": "21475329307",
+        "name": "Spaziergang am Nachmittag",
+        "date": "December 26, 2026",
+        "distanceKm": 2.6,
+        "stats": [
+          "2.6 km",
+          "35:34",
+          "24 m"
+        ]
+      },
       {
         "athlete": "Justin Mwenda",
         "athleteId": "160236798",
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21474118955",
-        "name": "Zwift - Sweet Spot Anchor",
+        "athlete": "Frederik Schäfer",
+        "athleteId": "135167529",
+        "activityId": "21475236832",
+        "name": "2026-12-26Ride",
         "date": "December 26, 2026",
-        "distanceKm": 23.3,
+        "distanceKm": 62,
         "stats": [
-          "23.3 km",
-          "1:08:13",
-          "443 m"
-        ]
-      },
-      {
-        "athlete": "Elmar Höckensfeld 🇩🇪",
-        "athleteId": "18975420",
-        "activityId": "21474264988",
-        "name": "MTB",
-        "date": "December 26, 2026",
-        "distanceKm": 32.9,
-        "stats": [
-          "32.9 km",
-          "1:26:20",
-          "70 m"
+          "62.0 km",
+          "1:52:05",
+          "203 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 358313.3
+      "totalWithEstimatesKm": 358491.3
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T17:30:50.060Z",
+  "generatedAt": "2026-12-27T18:00:53.564Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 638101,
+    "remainingKm": 638095,
     "percentComplete": 36.19,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.6,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 14127.8,
-    "thisWeekActivities": 1083,
-    "thisWeekHours": 1045,
-    "thisWeekElevationM": 87909,
+    "thisWeekKm": 14133.9,
+    "thisWeekActivities": 1086,
+    "thisWeekHours": 1048,
+    "thisWeekElevationM": 87969,
     "timesAroundEarth": 9.03,
     "percentToMoon": 94.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29812,
+  "totalActivities": 29816,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 361898600,
-    "totalMovingTime": 102714407,
-    "totalElevation": 2641632.6
+    "totalDistance": 361904700,
+    "totalMovingTime": 102725207,
+    "totalElevation": 2641692.6
   },
   "monthStats": {
-    "totalDistance": 38166700,
-    "totalMovingTime": 10967580,
+    "totalDistance": 38172800,
+    "totalMovingTime": 10978380,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 14127800,
-    "totalMovingTime": 3762300,
-    "count": 1083
+    "totalDistance": 14133900,
+    "totalMovingTime": 3773100,
+    "count": 1086
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 346101.6,
+    "measuredDistanceKm": 346107.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21488503290",
+        "name": "Kinomap - 2025 Nr6. 2 minutes gravel road.",
+        "date": "December 27, 2026",
+        "distanceKm": 0.9,
+        "stats": [
+          "0.9 km",
+          "1:47",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
         "athleteId": "40311376",
@@ -124,29 +137,16 @@
         ]
       },
       {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21488443406",
-        "name": "Kinomap - (section) Beautiful Lac Annacy north side",
+        "athlete": "Domenic Winges",
+        "athleteId": "179823094",
+        "activityId": "21488600435",
+        "name": "Abendlauf",
         "date": "December 27, 2026",
-        "distanceKm": 0.8,
+        "distanceKm": 5.1,
         "stats": [
-          "0.8 km",
-          "1:47",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21488419308",
-        "name": "Kinomap - Easy loop on the olympic place - Ulaanbaatar",
-        "date": "December 27, 2026",
-        "distanceKm": 0.8,
-        "stats": [
-          "0.8 km",
-          "1:30",
-          "0 m"
+          "5.1 km",
+          "25:12",
+          "60 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21488430601",
-        "name": "Zwift - Better Lap Than Never in Watopia",
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21488612300",
+        "name": "Evening Walk",
         "date": "December 27, 2026",
-        "distanceKm": 60.5,
+        "distanceKm": 3.2,
         "stats": [
-          "60.5 km",
-          "2:03:29",
-          "528 m"
+          "3.2 km",
+          "2:51:23",
+          "3 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 361898.6
+      "totalWithEstimatesKm": 361904.7
     }
   }
 }

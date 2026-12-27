@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T19:30:51.752Z",
+  "generatedAt": "2026-12-27T20:00:55.310Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 637916,
-    "percentComplete": 36.21,
+    "remainingKm": 637830,
+    "percentComplete": 36.22,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.6,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 14313.1,
-    "thisWeekActivities": 1099,
-    "thisWeekHours": 1058,
-    "thisWeekElevationM": 88703,
+    "thisWeekKm": 14399.2,
+    "thisWeekActivities": 1100,
+    "thisWeekHours": 1063,
+    "thisWeekElevationM": 89369,
     "timesAroundEarth": 9.04,
     "percentToMoon": 94.2,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 54.4,
-        "text": "54.4× the length of the Nile",
+        "value": 54.5,
+        "text": "54.5× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 362083900,
-    "totalMovingTime": 102762347,
-    "totalElevation": 2642426.6
+    "totalDistance": 362170000,
+    "totalMovingTime": 102777887,
+    "totalElevation": 2643092.6
   },
   "monthStats": {
-    "totalDistance": 38352000,
-    "totalMovingTime": 11015520,
+    "totalDistance": 38438100,
+    "totalMovingTime": 11031060,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 14313100,
-    "totalMovingTime": 3810240,
-    "count": 1099
+    "totalDistance": 14399200,
+    "totalMovingTime": 3825780,
+    "count": 1100
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 346286.9,
+    "measuredDistanceKm": 346373,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -150,29 +150,29 @@
         ]
       },
       {
-        "athlete": "David Rondon",
-        "athleteId": "1002628",
-        "activityId": "21488945076",
-        "name": "Styrketrening på kvelden",
-        "date": "December 27, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "35:31",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Mangala Pai",
         "athleteId": "118301293",
         "activityId": "21488992551",
-        "name": "Night Walk",
+        "name": "Night Walk with Varsha",
         "date": "December 27, 2026",
         "distanceKm": 3,
         "stats": [
           "3.0 km",
           "41:49",
           "5 m"
+        ]
+      },
+      {
+        "athlete": "Hans-Georg Acker ♣",
+        "athleteId": "34456629",
+        "activityId": "21489185717",
+        "name": "CX Dark but mostly dry ... 🎄🇦🇹♣️ (189/500 festive500 de)",
+        "date": "December 27, 2026",
+        "distanceKm": 86,
+        "stats": [
+          "86.0 km",
+          "4:44:03",
+          "666 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 362083.9
+      "totalWithEstimatesKm": 362170
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T13:30:48.178Z",
+  "generatedAt": "2026-12-27T13:46:28.903Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 638767,
-    "percentComplete": 36.12,
+    "remainingKm": 638732,
+    "percentComplete": 36.13,
     "paceBasisWeeks": 14,
     "avgWeekKm": 14492.2,
     "avgDayKm": 2070.3,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.6,
     "activitiesPerWeek": 1161,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 13462,
-    "thisWeekActivities": 1020,
-    "thisWeekHours": 981,
-    "thisWeekElevationM": 80993,
+    "thisWeekKm": 13497.4,
+    "thisWeekActivities": 1024,
+    "thisWeekHours": 984,
+    "thisWeekElevationM": 81358,
     "timesAroundEarth": 9.01,
     "percentToMoon": 94,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29749,
+  "totalActivities": 29753,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 361232800,
-    "totalMovingTime": 102483827,
-    "totalElevation": 2634716.6
+    "totalDistance": 361268200,
+    "totalMovingTime": 102495767,
+    "totalElevation": 2635081.6
   },
   "monthStats": {
-    "totalDistance": 37500900,
-    "totalMovingTime": 10737000,
+    "totalDistance": 37536300,
+    "totalMovingTime": 10748940,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 13462000,
-    "totalMovingTime": 3531720,
-    "count": 1020
+    "totalDistance": 13497400,
+    "totalMovingTime": 3543660,
+    "count": 1024
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,35 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 345435.8,
+    "measuredDistanceKm": 345471.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Alfonso Contreras Calderón",
-        "athleteId": "123434994",
-        "activityId": "21485267138",
-        "name": "Bicicleta por la tarde",
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21485697072",
+        "name": "Morning Weight Training",
         "date": "December 27, 2026",
-        "distanceKm": 0.1,
+        "distanceKm": 0,
         "stats": [
-          "0.1 km",
-          "7:37",
-          "1 m"
+          "0 km",
+          "24:51",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Gisbert Drumm",
+        "athleteId": "10905376",
+        "activityId": "21485666831",
+        "name": "Gravel-Fahrt am Nachmittag",
+        "date": "December 27, 2026",
+        "distanceKm": 15,
+        "stats": [
+          "15.0 km",
+          "47:50",
+          "216 m"
         ]
       },
       {
@@ -137,42 +150,29 @@
         ]
       },
       {
+        "athlete": "Jürgen Föll",
+        "athleteId": "41355823",
+        "activityId": "21485592372",
+        "name": "Lauf am Nachmittag",
+        "date": "December 27, 2026",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "1:00:34",
+          "113 m"
+        ]
+      },
+      {
         "athlete": "Ricardo Ferre",
         "athleteId": "45223374",
         "activityId": "21485388635",
-        "name": "Lauf am Nachmittag",
+        "name": "Rain intermezzo 😍 @my backyard",
         "date": "December 27, 2026",
         "distanceKm": 8,
         "stats": [
           "8.0 km",
           "1:09:11",
           "253 m"
-        ]
-      },
-      {
-        "athlete": "Britta Prasse",
-        "athleteId": "200634990",
-        "activityId": "21485282722",
-        "name": "1pm Club 🪩☀️",
-        "date": "December 27, 2026",
-        "distanceKm": 7.8,
-        "stats": [
-          "7.8 km",
-          "53:50",
-          "34 m"
-        ]
-      },
-      {
-        "athlete": "Alfonso Contreras Calderón",
-        "athleteId": "123434994",
-        "activityId": "21484971179",
-        "name": "Bicicleta a la hora del almuerzo",
-        "date": "December 27, 2026",
-        "distanceKm": 5.2,
-        "stats": [
-          "5.2 km",
-          "1:27:47",
-          "28 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 361232.8
+      "totalWithEstimatesKm": 361268.2
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:00:57.556Z",
+  "generatedAt": "2026-12-28T07:30:50.589Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
@@ -13,9 +13,9 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 143.5,
-    "thisWeekActivities": 13,
-    "thisWeekHours": 13,
+    "thisWeekKm": 143.6,
+    "thisWeekActivities": 15,
+    "thisWeekHours": 14,
     "thisWeekElevationM": 1059,
     "timesAroundEarth": 9.04,
     "percentToMoon": 94.3,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29854,
+  "totalActivities": 29856,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 362460700,
-    "totalMovingTime": 102865367,
+    "totalDistance": 362460800,
+    "totalMovingTime": 102867527,
     "totalElevation": 2645199.6
   },
   "monthStats": {
-    "totalDistance": 38728800,
-    "totalMovingTime": 11118540,
+    "totalDistance": 38728900,
+    "totalMovingTime": 11120700,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 143500,
-    "totalMovingTime": 46860,
-    "count": 13
+    "totalDistance": 143600,
+    "totalMovingTime": 49020,
+    "count": 15
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 346663.7,
+    "measuredDistanceKm": 346663.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,19 +121,6 @@
           "4.4 km",
           "21:02",
           "72 m"
-        ]
-      },
-      {
-        "athlete": "Susi Wong",
-        "athleteId": "44756315",
-        "activityId": "21492656205",
-        "name": "Gewichtstraining am Morgen",
-        "date": "December 28, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "14:08",
-          "0 m"
         ]
       },
       {
@@ -174,6 +161,19 @@
           "3:37:02",
           "57 m"
         ]
+      },
+      {
+        "athlete": "Bülent Sevil",
+        "athleteId": "156559910",
+        "activityId": "21493049237",
+        "name": "Sabah Yürüyüş",
+        "date": "December 28, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0.0 km",
+          "4:33",
+          "0 m"
+        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 362460.7
+      "totalWithEstimatesKm": 362460.8
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T12:30:52.974Z",
+  "generatedAt": "2026-12-28T13:01:01.788Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 637084,
-    "percentComplete": 36.29,
+    "remainingKm": 636854,
+    "percentComplete": 36.31,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 598.6,
-    "thisWeekActivities": 53,
-    "thisWeekHours": 49,
-    "thisWeekElevationM": 5171,
+    "thisWeekKm": 828.6,
+    "thisWeekActivities": 57,
+    "thisWeekHours": 57,
+    "thisWeekElevationM": 6464,
     "timesAroundEarth": 9.06,
-    "percentToMoon": 94.4,
+    "percentToMoon": 94.5,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 94.4,
-        "text": "94.4% of the way to the Moon",
+        "value": 94.5,
+        "text": "94.5% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 56.8,
-        "text": "56.8 return trips Berlin to New York",
+        "value": 56.9,
+        "text": "56.9 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29894,
+  "totalActivities": 29897,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 362915800,
-    "totalMovingTime": 102993467,
-    "totalElevation": 2649311.6
+    "totalDistance": 363145800,
+    "totalMovingTime": 103022747,
+    "totalElevation": 2650604.6
   },
   "monthStats": {
-    "totalDistance": 39183900,
-    "totalMovingTime": 11246640,
+    "totalDistance": 39413900,
+    "totalMovingTime": 11275920,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 598600,
-    "totalMovingTime": 174960,
-    "count": 53
+    "totalDistance": 828600,
+    "totalMovingTime": 204240,
+    "count": 57
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 347118.8,
+    "measuredDistanceKm": 347348.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Tim Siber",
+        "athleteId": "91630363",
+        "activityId": "21496290000",
+        "name": "Afternoon Ride",
+        "date": "December 28, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "35:28",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Elmar Höckensfeld 🇩🇪",
         "athleteId": "18975420",
@@ -133,19 +146,6 @@
         "stats": [
           "4.8 km",
           "10:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21495152244",
-        "name": "20 min Low Impact Ride with Jenn Sherman",
-        "date": "December 28, 2026",
-        "distanceKm": 8.3,
-        "stats": [
-          "8.3 km",
-          "20:00",
           "0 m"
         ]
       },
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 362915.8
+      "totalWithEstimatesKm": 363145.8
     }
   }
 }

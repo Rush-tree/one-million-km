@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T09:01:01.106Z",
+  "generatedAt": "2026-12-28T09:30:58.819Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 637441,
+    "remainingKm": 637403,
     "percentComplete": 36.26,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 241.8,
-    "thisWeekActivities": 26,
-    "thisWeekHours": 22,
-    "thisWeekElevationM": 1519,
+    "thisWeekKm": 279.8,
+    "thisWeekActivities": 28,
+    "thisWeekHours": 24,
+    "thisWeekElevationM": 1612,
     "timesAroundEarth": 9.05,
     "percentToMoon": 94.3,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29868,
+  "totalActivities": 29870,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 362559000,
-    "totalMovingTime": 102898547,
-    "totalElevation": 2645659.6
+    "totalDistance": 362597000,
+    "totalMovingTime": 102903407,
+    "totalElevation": 2645752.6
   },
   "monthStats": {
-    "totalDistance": 38827100,
-    "totalMovingTime": 11151720,
+    "totalDistance": 38865100,
+    "totalMovingTime": 11156580,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 241800,
-    "totalMovingTime": 80040,
-    "count": 26
+    "totalDistance": 279800,
+    "totalMovingTime": 84900,
+    "count": 28
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 346762,
+    "measuredDistanceKm": 346800,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Flávio Pecorari Júnior .'.",
+        "athleteId": "6261934",
+        "activityId": "21493681167",
+        "name": "Pedalada matinal",
+        "date": "December 28, 2026",
+        "distanceKm": 7.6,
+        "stats": [
+          "7.6 km",
+          "22:54",
+          "93 m"
+        ]
+      },
+      {
+        "athlete": "Sascha Gebel",
+        "athleteId": "19964716",
+        "activityId": "21493719663",
+        "name": "Fahrt am Morgen",
+        "date": "December 28, 2026",
+        "distanceKm": 30.4,
+        "stats": [
+          "30.4 km",
+          "58:08",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Laurent ROBERT",
         "athleteId": "139535489",
@@ -148,32 +174,6 @@
           "47:19",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21493159008",
-        "name": "🏋️Entraînement aux poids le matin🍗",
-        "date": "December 28, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "29:32",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21493159005",
-        "name": "🚴‍♂️ Ride to Renfo",
-        "date": "December 28, 2026",
-        "distanceKm": 2.7,
-        "stats": [
-          "2.7 km",
-          "9:45",
-          "9 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 362559
+      "totalWithEstimatesKm": 362597
     }
   }
 }

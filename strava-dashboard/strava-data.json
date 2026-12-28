@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-28T13:01:01.788Z",
+  "generatedAt": "2026-12-28T13:30:57.167Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 636854,
-    "percentComplete": 36.31,
+    "remainingKm": 636774,
+    "percentComplete": 36.32,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
     "weeksToGoal": 44,
-    "projectedDate": "2027-11-01",
+    "projectedDate": "2027-10-31",
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 828.6,
-    "thisWeekActivities": 57,
-    "thisWeekHours": 57,
-    "thisWeekElevationM": 6464,
+    "thisWeekKm": 909.2,
+    "thisWeekActivities": 62,
+    "thisWeekHours": 63,
+    "thisWeekElevationM": 6772,
     "timesAroundEarth": 9.06,
     "percentToMoon": 94.5,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29897,
+  "totalActivities": 29902,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 363145800,
-    "totalMovingTime": 103022747,
-    "totalElevation": 2650604.6
+    "totalDistance": 363226400,
+    "totalMovingTime": 103044827,
+    "totalElevation": 2650912.6
   },
   "monthStats": {
-    "totalDistance": 39413900,
-    "totalMovingTime": 11275920,
+    "totalDistance": 39494500,
+    "totalMovingTime": 11298000,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 828600,
-    "totalMovingTime": 204240,
-    "count": 57
+    "totalDistance": 909200,
+    "totalMovingTime": 226320,
+    "count": 62
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 347348.8,
+    "measuredDistanceKm": 347429.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,6 +124,19 @@
         ]
       },
       {
+        "athlete": "Furansuwa B.",
+        "athleteId": "94754434",
+        "activityId": "21496781288",
+        "name": "Marche en soirée",
+        "date": "December 28, 2026",
+        "distanceKm": 4.2,
+        "stats": [
+          "4.2 km",
+          "1:58:06",
+          "24 m"
+        ]
+      },
+      {
         "athlete": "Elmar Höckensfeld 🇩🇪",
         "athleteId": "18975420",
         "activityId": "21495846121",
@@ -137,29 +150,16 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21495298694",
-        "name": "Extra 10: Tabata Ride with Robin Arzón",
+        "athlete": "Jürgen Bootsmann",
+        "athleteId": "30645305",
+        "activityId": "21496664830",
+        "name": "Mittagsradfahrt",
         "date": "December 28, 2026",
-        "distanceKm": 4.8,
+        "distanceKm": 43.7,
         "stats": [
-          "4.8 km",
-          "10:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21495441961",
-        "name": "\"Lou Mercat\" Walk",
-        "date": "December 28, 2026",
-        "distanceKm": 2.8,
-        "stats": [
-          "2.8 km",
-          "1:49:37",
-          "48 m"
+          "43.7 km",
+          "1:57:52",
+          "71 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 363145.8
+      "totalWithEstimatesKm": 363226.4
     }
   }
 }

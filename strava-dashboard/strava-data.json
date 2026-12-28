@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T14:30:59.636Z",
+  "generatedAt": "2026-12-28T15:01:03.245Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 636612,
-    "percentComplete": 36.34,
+    "remainingKm": 636420,
+    "percentComplete": 36.36,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1070.5,
-    "thisWeekActivities": 68,
-    "thisWeekHours": 76,
-    "thisWeekElevationM": 8402,
+    "thisWeekKm": 1262.4,
+    "thisWeekActivities": 74,
+    "thisWeekHours": 85,
+    "thisWeekElevationM": 9596,
     "timesAroundEarth": 9.07,
-    "percentToMoon": 94.5,
+    "percentToMoon": 94.6,
     "comparisons": [
       {
         "key": "equator",
@@ -28,20 +28,20 @@
       },
       {
         "key": "moon",
-        "value": 94.5,
-        "text": "94.5% of the way to the Moon",
+        "value": 94.6,
+        "text": "94.6% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
         "key": "greatwall",
-        "value": 17.1,
-        "text": "17.1× the Great Wall of China",
+        "value": 17.2,
+        "text": "17.2× the Great Wall of China",
         "detail": "21,196 km end to end."
       },
       {
         "key": "nile",
-        "value": 54.6,
-        "text": "54.6× the length of the Nile",
+        "value": 54.7,
+        "text": "54.7× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29908,
+  "totalActivities": 29913,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 363387700,
-    "totalMovingTime": 103090787,
-    "totalElevation": 2652542.6
+    "totalDistance": 363579600,
+    "totalMovingTime": 103124867,
+    "totalElevation": 2653736.6
   },
   "monthStats": {
-    "totalDistance": 39655800,
-    "totalMovingTime": 11343960,
+    "totalDistance": 39847700,
+    "totalMovingTime": 11378040,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1070500,
-    "totalMovingTime": 272280,
-    "count": 68
+    "totalDistance": 1262400,
+    "totalMovingTime": 306360,
+    "count": 74
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 347590.7,
+    "measuredDistanceKm": 347782.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Mangala Pai",
+        "athleteId": "118301293",
+        "activityId": "21497597854",
+        "name": "Walk with Misa",
+        "date": "December 28, 2026",
+        "distanceKm": 1,
+        "stats": [
+          "1.0 km",
+          "27:26",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Thorsten Schamper",
         "athleteId": "136616262",
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Furansuwa B.",
-        "athleteId": "94754434",
-        "activityId": "21496781288",
-        "name": "Marche en soirée",
+        "athlete": "Hans-Georg Acker ♣",
+        "athleteId": "34456629",
+        "activityId": "21496950463",
+        "name": "CX If you have to get out of the saddle along the Inn River, it’s because of ... 🇦🇹♣️🎄(300/500 of festive500 de)",
         "date": "December 28, 2026",
-        "distanceKm": 4.2,
+        "distanceKm": 111.2,
         "stats": [
-          "4.2 km",
-          "1:58:06",
-          "24 m"
-        ]
-      },
-      {
-        "athlete": "Jürgen Bootsmann",
-        "athleteId": "30645305",
-        "activityId": "21496664830",
-        "name": "Mittagsradfahrt",
-        "date": "December 28, 2026",
-        "distanceKm": 43.7,
-        "stats": [
-          "43.7 km",
-          "1:57:52",
-          "71 m"
+          "111.2 km",
+          "5:13:56",
+          "776 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 363387.7
+      "totalWithEstimatesKm": 363579.6
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T02:30:50.898Z",
+  "generatedAt": "2026-12-28T03:01:01.930Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 637678,
-    "percentComplete": 36.23,
+    "remainingKm": 637545,
+    "percentComplete": 36.25,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 5,
-    "thisWeekActivities": 2,
-    "thisWeekHours": 2,
-    "thisWeekElevationM": 52,
+    "thisWeekKm": 138.2,
+    "thisWeekActivities": 4,
+    "thisWeekHours": 8,
+    "thisWeekElevationM": 421,
     "timesAroundEarth": 9.04,
     "percentToMoon": 94.3,
     "comparisons": [
@@ -46,21 +46,21 @@
       },
       {
         "key": "transatlantic",
-        "value": 56.7,
-        "text": "56.7 return trips Berlin to New York",
+        "value": 56.8,
+        "text": "56.8 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
         "key": "autobahn",
-        "value": 27.4,
-        "text": "27.4× the German autobahn network",
+        "value": 27.5,
+        "text": "27.5× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29843,
+  "totalActivities": 29845,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 362322200,
-    "totalMovingTime": 102825527,
-    "totalElevation": 2644192.6
+    "totalDistance": 362455400,
+    "totalMovingTime": 102847427,
+    "totalElevation": 2644561.6
   },
   "monthStats": {
-    "totalDistance": 38590300,
-    "totalMovingTime": 11078700,
+    "totalDistance": 38723500,
+    "totalMovingTime": 11100600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5000,
-    "totalMovingTime": 7020,
-    "count": 2
+    "totalDistance": 138200,
+    "totalMovingTime": 28920,
+    "count": 4
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 346525.2,
+    "measuredDistanceKm": 346658.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,6 +121,32 @@
           "2.0 km",
           "39:19",
           "4 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21492248140",
+        "name": "Mumbai Morning Ride",
+        "date": "December 28, 2026",
+        "distanceKm": 66.3,
+        "stats": [
+          "66.3 km",
+          "3:07:52",
+          "186 m"
+        ]
+      },
+      {
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21492248638",
+        "name": "Monday Morning Ride",
+        "date": "December 28, 2026",
+        "distanceKm": 66.8,
+        "stats": [
+          "66.8 km",
+          "3:08:30",
+          "183 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "1:12:26",
           "6 m"
         ]
-      },
-      {
-        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
-        "athleteId": "47897742",
-        "activityId": "21491011570",
-        "name": "Gece Koşu",
-        "date": "December 28, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "1:01:36",
-          "52 m"
-        ]
-      },
-      {
-        "athlete": "Cristian Stănciulescu",
-        "athleteId": "67352997",
-        "activityId": "21490783595",
-        "name": "Night Walk",
-        "date": "December 27, 2026",
-        "distanceKm": 3.4,
-        "stats": [
-          "3.4 km",
-          "1:15:35",
-          "10 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 362322.2
+      "totalWithEstimatesKm": 362455.4
     }
   }
 }

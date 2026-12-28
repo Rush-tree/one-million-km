@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T16:01:02.562Z",
+  "generatedAt": "2026-12-28T16:31:00.022Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 636308,
+    "remainingKm": 636288,
     "percentComplete": 36.37,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 1374.8,
-    "thisWeekActivities": 83,
-    "thisWeekHours": 93,
-    "thisWeekElevationM": 10279,
+    "thisWeekKm": 1394.6,
+    "thisWeekActivities": 88,
+    "thisWeekHours": 96,
+    "thisWeekElevationM": 10551,
     "timesAroundEarth": 9.08,
     "percentToMoon": 94.6,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29922,
+  "totalActivities": 29927,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 363692000,
-    "totalMovingTime": 103154027,
-    "totalElevation": 2654419.6
+    "totalDistance": 363711800,
+    "totalMovingTime": 103164947,
+    "totalElevation": 2654691.6
   },
   "monthStats": {
-    "totalDistance": 39960100,
-    "totalMovingTime": 11407200,
+    "totalDistance": 39979900,
+    "totalMovingTime": 11418120,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 1374800,
-    "totalMovingTime": 335520,
-    "count": 83
+    "totalDistance": 1394600,
+    "totalMovingTime": 346440,
+    "count": 88
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 347895,
+    "measuredDistanceKm": 347914.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "David Rondon",
-        "athleteId": "1002628",
-        "activityId": "21498099761",
-        "name": "Ettermiddag med sykkeltur",
+        "athlete": "Paweł Siergiej",
+        "athleteId": "147932574",
+        "activityId": "21498835729",
+        "name": "Popołudniowe bieganie",
         "date": "December 28, 2026",
-        "distanceKm": 4.5,
+        "distanceKm": 2,
         "stats": [
-          "4.5 km",
-          "27:16",
-          "91 m"
+          "2.0 km",
+          "13:15",
+          "16 m"
+        ]
+      },
+      {
+        "athlete": "Paweł Siergiej",
+        "athleteId": "147932574",
+        "activityId": "21498829256",
+        "name": "Popołudniowe bieganie",
+        "date": "December 28, 2026",
+        "distanceKm": 6,
+        "stats": [
+          "6.0 km",
+          "29:40",
+          "30 m"
+        ]
+      },
+      {
+        "athlete": "Gemütlicher Radler (Loud Hub Safes Lives)",
+        "athleteId": "129712916",
+        "activityId": "21498848036",
+        "name": "Kleine Wanderung am Nachmittag",
+        "date": "December 28, 2026",
+        "distanceKm": 8.7,
+        "stats": [
+          "8.7 km",
+          "1:27:56",
+          "193 m"
         ]
       },
       {
@@ -148,32 +174,6 @@
           "1:38:46",
           "46 m"
         ]
-      },
-      {
-        "athlete": "Susanne Liepert",
-        "athleteId": "28515644",
-        "activityId": "21497889138",
-        "name": "Zwift - Douce France in France",
-        "date": "December 28, 2026",
-        "distanceKm": 51,
-        "stats": [
-          "51.0 km",
-          "1:36:22",
-          "271 m"
-        ]
-      },
-      {
-        "athlete": "Chirag Shah | Cyclopreneur | GreenRider",
-        "athleteId": "72351185",
-        "activityId": "21497912965",
-        "name": "Evening Walk",
-        "date": "December 28, 2026",
-        "distanceKm": 1,
-        "stats": [
-          "1.0 km",
-          "12:43",
-          "6 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 363692
+      "totalWithEstimatesKm": 363711.8
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T09:30:58.819Z",
+  "generatedAt": "2026-12-28T10:01:03.464Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 637403,
+    "remainingKm": 637353,
     "percentComplete": 36.26,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 279.8,
-    "thisWeekActivities": 28,
-    "thisWeekHours": 24,
-    "thisWeekElevationM": 1612,
+    "thisWeekKm": 329.5,
+    "thisWeekActivities": 33,
+    "thisWeekHours": 29,
+    "thisWeekElevationM": 3951,
     "timesAroundEarth": 9.05,
     "percentToMoon": 94.3,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29870,
+  "totalActivities": 29875,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 362597000,
-    "totalMovingTime": 102903407,
-    "totalElevation": 2645752.6
+    "totalDistance": 362646700,
+    "totalMovingTime": 102922907,
+    "totalElevation": 2648091.6
   },
   "monthStats": {
-    "totalDistance": 38865100,
-    "totalMovingTime": 11156580,
+    "totalDistance": 38914800,
+    "totalMovingTime": 11176080,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 279800,
-    "totalMovingTime": 84900,
-    "count": 28
+    "totalDistance": 329500,
+    "totalMovingTime": 104400,
+    "count": 33
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,22 +105,48 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 346800,
+    "measuredDistanceKm": 346849.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Flávio Pecorari Júnior .'.",
-        "athleteId": "6261934",
-        "activityId": "21493681167",
-        "name": "Pedalada matinal",
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21493945147",
+        "name": "Day28..100 press ups",
         "date": "December 28, 2026",
-        "distanceKm": 7.6,
+        "distanceKm": 0,
         "stats": [
-          "7.6 km",
-          "22:54",
-          "93 m"
+          "0 km",
+          "2:15",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Reynaldo Guerra",
+        "athleteId": "59804669",
+        "activityId": "21494069429",
+        "name": "Caminhada matinal",
+        "date": "December 28, 2026",
+        "distanceKm": 2.1,
+        "stats": [
+          "2.1 km",
+          "27:32",
+          "2 m"
+        ]
+      },
+      {
+        "athlete": "Phil Duffy",
+        "athleteId": "17634808",
+        "activityId": "21493908505",
+        "name": "Morning Ride",
+        "date": "December 28, 2026",
+        "distanceKm": 31.4,
+        "stats": [
+          "31.4 km",
+          "1:16:47",
+          "1,151 m"
         ]
       },
       {
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21493266168",
-        "name": "🚴‍♂️ Ride back from Renfo",
+        "athlete": "Niels C.",
+        "athleteId": "101871140",
+        "activityId": "21494096001",
+        "name": "Afternoon Hike",
         "date": "December 28, 2026",
-        "distanceKm": 3.8,
+        "distanceKm": 14.4,
         "stats": [
-          "3.8 km",
-          "14:09",
-          "4 m"
-        ]
-      },
-      {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21493219641",
-        "name": "Gewichtstraining am Morgen",
-        "date": "December 28, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "23:49",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Lara WSM",
-        "athleteId": "143255915",
-        "activityId": "21493280313",
-        "name": "Long morning Yoga 🌖",
-        "date": "December 28, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "47:19",
-          "0 m"
+          "14.4 km",
+          "4:03:40",
+          "1,186 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 362597
+      "totalWithEstimatesKm": 362646.7
     }
   }
 }

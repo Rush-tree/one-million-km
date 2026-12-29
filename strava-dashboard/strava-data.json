@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T12:01:04.386Z",
+  "generatedAt": "2026-12-29T12:30:54.074Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 635165,
-    "percentComplete": 36.48,
+    "remainingKm": 635065,
+    "percentComplete": 36.49,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 2517.4,
-    "thisWeekActivities": 194,
-    "thisWeekHours": 202,
-    "thisWeekElevationM": 17907,
-    "timesAroundEarth": 9.1,
+    "thisWeekKm": 2617.6,
+    "thisWeekActivities": 199,
+    "thisWeekHours": 209,
+    "thisWeekElevationM": 18253,
+    "timesAroundEarth": 9.11,
     "percentToMoon": 94.9,
     "comparisons": [
       {
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 57.1,
-        "text": "57.1 return trips Berlin to New York",
+        "value": 57.2,
+        "text": "57.2 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30035,
+  "totalActivities": 30039,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 364834600,
-    "totalMovingTime": 103546307,
-    "totalElevation": 2662047.6
+    "totalDistance": 364934800,
+    "totalMovingTime": 103572047,
+    "totalElevation": 2662393.6
   },
   "monthStats": {
-    "totalDistance": 41102700,
-    "totalMovingTime": 11799480,
+    "totalDistance": 41202900,
+    "totalMovingTime": 11825220,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2517400,
-    "totalMovingTime": 727800,
-    "count": 194
+    "totalDistance": 2617600,
+    "totalMovingTime": 753540,
+    "count": 199
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 349037.6,
+    "measuredDistanceKm": 349137.8,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Johannes Tangel",
+        "athleteId": "127575472",
+        "activityId": "21508224035",
+        "name": "Mittagstraining",
+        "date": "December 29, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "15:05",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Manfred H",
         "athleteId": "85517467",
@@ -124,6 +137,19 @@
         ]
       },
       {
+        "athlete": "Alex 3R",
+        "athleteId": "89054684",
+        "activityId": "21508256728",
+        "name": "Mittagslauf",
+        "date": "December 29, 2026",
+        "distanceKm": 8.1,
+        "stats": [
+          "8.1 km",
+          "46:08",
+          "47 m"
+        ]
+      },
+      {
         "athlete": "James White",
         "athleteId": "81513205",
         "activityId": "21507788486",
@@ -134,32 +160,6 @@
           "11.7 km",
           "30:00",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Laurent ROBERT",
-        "athleteId": "139535489",
-        "activityId": "21507711293",
-        "name": "Lunch🌞EF avec la Pitchounette 👱‍♀️",
-        "date": "December 29, 2026",
-        "distanceKm": 3.3,
-        "stats": [
-          "3.3 km",
-          "22:11",
-          "17 m"
-        ]
-      },
-      {
-        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-        "athleteId": "40311376",
-        "activityId": "21507607845",
-        "name": "Lunch Walk",
-        "date": "December 29, 2026",
-        "distanceKm": 0.8,
-        "stats": [
-          "0.8 km",
-          "29:36",
-          "10 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 364834.6
+      "totalWithEstimatesKm": 364934.8
     }
   }
 }

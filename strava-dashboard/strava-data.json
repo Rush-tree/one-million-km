@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T17:01:06.002Z",
+  "generatedAt": "2026-12-29T17:30:57.028Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 633864,
-    "percentComplete": 36.61,
+    "remainingKm": 633823,
+    "percentComplete": 36.62,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 3819,
-    "thisWeekActivities": 266,
-    "thisWeekHours": 282,
-    "thisWeekElevationM": 26859,
+    "thisWeekKm": 3859.5,
+    "thisWeekActivities": 271,
+    "thisWeekHours": 286,
+    "thisWeekElevationM": 27291,
     "timesAroundEarth": 9.14,
-    "percentToMoon": 95.2,
+    "percentToMoon": 95.3,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 95.2,
-        "text": "95.2% of the way to the Moon",
+        "value": 95.3,
+        "text": "95.3% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30104,
+  "totalActivities": 30109,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 366136200,
-    "totalMovingTime": 103833647,
-    "totalElevation": 2670999.6
+    "totalDistance": 366176700,
+    "totalMovingTime": 103848827,
+    "totalElevation": 2671431.6
   },
   "monthStats": {
-    "totalDistance": 42404300,
-    "totalMovingTime": 12086820,
+    "totalDistance": 42444800,
+    "totalMovingTime": 12102000,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 3819000,
-    "totalMovingTime": 1015140,
-    "count": 266
+    "totalDistance": 3859500,
+    "totalMovingTime": 1030320,
+    "count": 271
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 350339.2,
+    "measuredDistanceKm": 350379.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Susanne Liepert",
+        "athleteId": "28515644",
+        "activityId": "21512299196",
+        "name": "Zwift - 1 x 3 Min Lightning Lap in Watopia",
+        "date": "December 29, 2026",
+        "distanceKm": 15,
+        "stats": [
+          "15.0 km",
+          "27:27",
+          "12 m"
+        ]
+      },
       {
         "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
         "athleteId": "9696032",
@@ -121,19 +134,6 @@
           "11.1 km",
           "28:28",
           "110 m"
-        ]
-      },
-      {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21511632947",
-        "name": "Zwift -",
-        "date": "December 29, 2026",
-        "distanceKm": 10.5,
-        "stats": [
-          "10.5 km",
-          "23:20",
-          "0 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
-        "athleteId": "4351490",
-        "activityId": "21511659182",
-        "name": "Fahrt am Nachmittag",
+        "athlete": "Cathi Caesar",
+        "athleteId": "74482280",
+        "activityId": "21512259034",
+        "name": "Mountainbike-Fahrt zur Mittagszeit",
         "date": "December 29, 2026",
-        "distanceKm": 54.9,
+        "distanceKm": 60.4,
         "stats": [
-          "54.9 km",
-          "2:21:38",
-          "0 m"
+          "60.4 km",
+          "5:32:31",
+          "386 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 366136.2
+      "totalWithEstimatesKm": 366176.7
     }
   }
 }

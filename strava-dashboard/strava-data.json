@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T00:01:05.912Z",
+  "generatedAt": "2026-12-29T00:30:57.357Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 635601,
+    "remainingKm": 635588,
     "percentComplete": 36.44,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,8 +13,8 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 2082,
-    "thisWeekActivities": 140,
+    "thisWeekKm": 2094.5,
+    "thisWeekActivities": 141,
     "thisWeekHours": 155,
     "thisWeekElevationM": 14780,
     "timesAroundEarth": 9.09,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 29979,
+  "totalActivities": 29980,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 364399200,
-    "totalMovingTime": 103375907,
+    "totalDistance": 364411700,
+    "totalMovingTime": 103377707,
     "totalElevation": 2658920.6
   },
   "monthStats": {
-    "totalDistance": 40667300,
-    "totalMovingTime": 11629080,
+    "totalDistance": 40679800,
+    "totalMovingTime": 11630880,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2082000,
-    "totalMovingTime": 557400,
-    "count": 140
+    "totalDistance": 2094500,
+    "totalMovingTime": 559200,
+    "count": 141
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 348602.2,
+    "measuredDistanceKm": 348614.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21503449041",
+        "name": "30 min The PR 10 Ride with Robin Arzón",
+        "date": "December 28, 2026",
+        "distanceKm": 12.5,
+        "stats": [
+          "12.5 km",
+          "30:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -121,19 +134,6 @@
           "11.5 km",
           "30:00",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Cristian Stănciulescu",
-        "athleteId": "67352997",
-        "activityId": "21501539879",
-        "name": "Evening Run",
-        "date": "December 28, 2026",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "31:45",
-          "12 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 364399.2
+      "totalWithEstimatesKm": 364411.7
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T11:01:16.323Z",
+  "generatedAt": "2026-12-29T11:30:55.477Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 635315,
+    "remainingKm": 635295,
     "percentComplete": 36.47,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 2367.9,
-    "thisWeekActivities": 186,
-    "thisWeekHours": 195,
-    "thisWeekElevationM": 17773,
+    "thisWeekKm": 2388.2,
+    "thisWeekActivities": 190,
+    "thisWeekHours": 197,
+    "thisWeekElevationM": 17722,
     "timesAroundEarth": 9.1,
     "percentToMoon": 94.9,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30027,
+  "totalActivities": 30031,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 364685100,
-    "totalMovingTime": 103519547,
-    "totalElevation": 2661913.6
+    "totalDistance": 364705400,
+    "totalMovingTime": 103528787,
+    "totalElevation": 2661862.6
   },
   "monthStats": {
-    "totalDistance": 40953200,
-    "totalMovingTime": 11772720,
+    "totalDistance": 40973500,
+    "totalMovingTime": 11781960,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 2367900,
-    "totalMovingTime": 701040,
-    "count": 186
+    "totalDistance": 2388200,
+    "totalMovingTime": 710280,
+    "count": 190
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 348888.1,
+    "measuredDistanceKm": 348908.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21507467241",
+        "name": "Day29..100 press ups",
+        "date": "December 29, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:57",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21507711293",
+        "name": "Course à pied le midi",
+        "date": "December 29, 2026",
+        "distanceKm": 3.3,
+        "stats": [
+          "3.3 km",
+          "22:11",
+          "17 m"
+        ]
+      },
+      {
+        "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
+        "athleteId": "40311376",
+        "activityId": "21507607845",
+        "name": "Lunch Walk",
+        "date": "December 29, 2026",
+        "distanceKm": 0.8,
+        "stats": [
+          "0.8 km",
+          "29:36",
+          "10 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -124,55 +163,16 @@
         ]
       },
       {
-        "athlete": "Manfred H",
-        "athleteId": "85517467",
-        "activityId": "21507250154",
-        "name": "Gewichtstraining am Morgen",
+        "athlete": "Walter Donè",
+        "athleteId": "31420262",
+        "activityId": "21507734502",
+        "name": "Camminata mattutina",
         "date": "December 29, 2026",
-        "distanceKm": 0,
+        "distanceKm": 7.4,
         "stats": [
-          "0 km",
-          "1:08:23",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Norick Maurer",
-        "athleteId": "107445415",
-        "activityId": "21507081916",
-        "name": "Schwimmen am Morgen",
-        "date": "December 29, 2026",
-        "distanceKm": 3,
-        "stats": [
-          "3.0 km",
-          "1:09:40",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Birgit Marco",
-        "athleteId": "63425596",
-        "activityId": "21507312218",
-        "name": "Inline-Skating-Einheit am Morgen",
-        "date": "December 29, 2026",
-        "distanceKm": 3.7,
-        "stats": [
-          "3.7 km",
-          "2:53:50",
-          "102 m"
-        ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21507123586",
-        "name": "Schwimmen am Morgen",
-        "date": "December 29, 2026",
-        "distanceKm": 1.5,
-        "stats": [
-          "1.5 km",
-          "56:44",
-          "0 m"
+          "7.4 km",
+          "2:42:27",
+          "14 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 364685.1
+      "totalWithEstimatesKm": 364705.4
     }
   }
 }

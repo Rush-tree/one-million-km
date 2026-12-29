@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T18:30:57.680Z",
+  "generatedAt": "2026-12-29T19:01:02.521Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 633494,
+    "remainingKm": 633522,
     "percentComplete": 36.65,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 4189.3,
-    "thisWeekActivities": 285,
-    "thisWeekHours": 306,
-    "thisWeekElevationM": 28790,
-    "timesAroundEarth": 9.15,
+    "thisWeekKm": 4160.8,
+    "thisWeekActivities": 291,
+    "thisWeekHours": 310,
+    "thisWeekElevationM": 28827,
+    "timesAroundEarth": 9.14,
     "percentToMoon": 95.3,
     "comparisons": [
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30123,
+  "totalActivities": 30129,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 366506500,
-    "totalMovingTime": 103921307,
-    "totalElevation": 2672930.6
+    "totalDistance": 366478000,
+    "totalMovingTime": 103933607,
+    "totalElevation": 2672967.6
   },
   "monthStats": {
-    "totalDistance": 42774600,
-    "totalMovingTime": 12174480,
+    "totalDistance": 42746100,
+    "totalMovingTime": 12186780,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4189300,
-    "totalMovingTime": 1102800,
-    "count": 285
+    "totalDistance": 4160800,
+    "totalMovingTime": 1115100,
+    "count": 291
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 350709.5,
+    "measuredDistanceKm": 350681,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Daniel Stodden",
+        "athleteId": "23274828",
+        "activityId": "21513474933",
+        "name": "Pilates am Abend",
+        "date": "December 29, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "51:01",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Cathi Caesar",
         "athleteId": "74482280",
@@ -124,42 +137,29 @@
         ]
       },
       {
-        "athlete": "Ulf Nuglisch",
-        "athleteId": "62746305",
-        "activityId": "21512827698",
-        "name": "Kleine City Tour",
+        "athlete": "Daniel Stodden",
+        "athleteId": "23274828",
+        "activityId": "21513470426",
+        "name": "Abendlauf",
         "date": "December 29, 2026",
-        "distanceKm": 3.2,
+        "distanceKm": 5.8,
         "stats": [
-          "3.2 km",
-          "5:16:37",
-          "147 m"
+          "5.8 km",
+          "29:07",
+          "0 m"
         ]
       },
       {
-        "athlete": "Hans-Georg Acker ♣",
-        "athleteId": "34456629",
-        "activityId": "21512732167",
-        "name": "CX Letzte Erledigungen und Bücher geschlossen für 2025 (458/500 of festive500 de) 🇦🇹♣️🎄⛅️",
+        "athlete": "Domenic Winges",
+        "athleteId": "179823094",
+        "activityId": "21513305011",
+        "name": "Gewichtstraining am Nachmittag",
         "date": "December 29, 2026",
-        "distanceKm": 158.6,
+        "distanceKm": 0,
         "stats": [
-          "158.6 km",
-          "9:12:12",
-          "1,039 m"
-        ]
-      },
-      {
-        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-        "athleteId": "12021648",
-        "activityId": "21512749551",
-        "name": "Afternoon Walk with Big boss 🐶🌠🔗🌠🏃🏾‍♂️‍➡️🦇🐍🚀",
-        "date": "December 29, 2026",
-        "distanceKm": 5.4,
-        "stats": [
-          "5.4 km",
-          "1:18:40",
-          "61 m"
+          "0 km",
+          "1:21:56",
+          "0 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 366506.5
+      "totalWithEstimatesKm": 366478
     }
   }
 }

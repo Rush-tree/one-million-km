@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T05:01:00.673Z",
+  "generatedAt": "2026-12-30T05:30:56.737Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 633121,
+    "remainingKm": 633108,
     "percentComplete": 36.69,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 4562,
-    "thisWeekActivities": 338,
-    "thisWeekHours": 354,
-    "thisWeekElevationM": 30508,
-    "timesAroundEarth": 9.15,
+    "thisWeekKm": 4574.4,
+    "thisWeekActivities": 341,
+    "thisWeekHours": 356,
+    "thisWeekElevationM": 30681,
+    "timesAroundEarth": 9.16,
     "percentToMoon": 95.4,
     "comparisons": [
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30177,
+  "totalActivities": 30180,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 366879200,
-    "totalMovingTime": 104092727,
-    "totalElevation": 2674648.6
+    "totalDistance": 366891600,
+    "totalMovingTime": 104100947,
+    "totalElevation": 2674821.6
   },
   "monthStats": {
-    "totalDistance": 43147300,
-    "totalMovingTime": 12345900,
+    "totalDistance": 43159700,
+    "totalMovingTime": 12354120,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4562000,
-    "totalMovingTime": 1274220,
-    "count": 338
+    "totalDistance": 4574400,
+    "totalMovingTime": 1282440,
+    "count": 341
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 351082.2,
+    "measuredDistanceKm": 351094.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21517808926",
+        "name": "Gewichtstraining am Morgen",
+        "date": "December 30, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "18:08",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21517808829",
+        "name": "Yoga am Morgen",
+        "date": "December 30, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "16:15",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Benny Pos",
         "athleteId": "85148884",
@@ -137,42 +163,16 @@
         ]
       },
       {
-        "athlete": "Bülent Sevil",
-        "athleteId": "156559910",
-        "activityId": "21517582318",
-        "name": "683/730 gün koşusu",
+        "athlete": "Louis Mwanja",
+        "athleteId": "14992965",
+        "activityId": "21517867393",
+        "name": "Morning Run",
         "date": "December 30, 2026",
-        "distanceKm": 12.7,
+        "distanceKm": 12.4,
         "stats": [
-          "12.7 km",
-          "1:01:24",
-          "11 m"
-        ]
-      },
-      {
-        "athlete": "Mangala Pai",
-        "athleteId": "118301293",
-        "activityId": "21517650080",
-        "name": "Morning Ride",
-        "date": "December 30, 2026",
-        "distanceKm": 30.4,
-        "stats": [
-          "30.4 km",
-          "3:22:20",
-          "80 m"
-        ]
-      },
-      {
-        "athlete": "Fabio Martins Queiroga",
-        "athleteId": "108341050",
-        "activityId": "21517616174",
-        "name": "BV Tibau",
-        "date": "December 29, 2026",
-        "distanceKm": 100.1,
-        "stats": [
-          "100.1 km",
-          "4:38:46",
-          "582 m"
+          "12.4 km",
+          "1:45:06",
+          "173 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 366879.2
+      "totalWithEstimatesKm": 366891.6
     }
   }
 }

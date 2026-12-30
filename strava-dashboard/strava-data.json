@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T16:01:02.154Z",
+  "generatedAt": "2026-12-30T16:30:56.034Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 631726,
+    "remainingKm": 631678,
     "percentComplete": 36.83,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 5957.1,
-    "thisWeekActivities": 429,
-    "thisWeekHours": 449,
-    "thisWeekElevationM": 41384,
+    "thisWeekKm": 6005.2,
+    "thisWeekActivities": 438,
+    "thisWeekHours": 457,
+    "thisWeekElevationM": 41855,
     "timesAroundEarth": 9.19,
     "percentToMoon": 95.8,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30267,
+  "totalActivities": 30276,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 368274300,
-    "totalMovingTime": 104434907,
-    "totalElevation": 2685524.6
+    "totalDistance": 368322400,
+    "totalMovingTime": 104465387,
+    "totalElevation": 2685995.6
   },
   "monthStats": {
-    "totalDistance": 44542400,
-    "totalMovingTime": 12688080,
+    "totalDistance": 44590500,
+    "totalMovingTime": 12718560,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 5957100,
-    "totalMovingTime": 1616400,
-    "count": 429
+    "totalDistance": 6005200,
+    "totalMovingTime": 1646880,
+    "count": 438
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 352477.3,
+    "measuredDistanceKm": 352525.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21523937768",
+        "name": "Marche dans l'après-midi",
+        "date": "December 30, 2026",
+        "distanceKm": 1,
+        "stats": [
+          "1.0 km",
+          "8:25",
+          "3 m"
+        ]
+      },
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21523850459",
+        "name": "20 min HIIT Ride with Sam Yo",
+        "date": "December 30, 2026",
+        "distanceKm": 8,
+        "stats": [
+          "8.0 km",
+          "20:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -124,45 +150,6 @@
         ]
       },
       {
-        "athlete": "Biken Ginayatova",
-        "athleteId": "92872558",
-        "activityId": "21523456304",
-        "name": "Evening Weight Training",
-        "date": "December 30, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "9:40",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21523293838",
-        "name": "30 min The Ultimate 10 Ride with Jon & Leanne",
-        "date": "December 30, 2026",
-        "distanceKm": 11.6,
-        "stats": [
-          "11.6 km",
-          "30:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Adriano Perri",
-        "athleteId": "99629318",
-        "activityId": "21523409877",
-        "name": "Afternoon Weight Training",
-        "date": "December 30, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "45:49",
-          "0 m"
-        ]
-      },
-      {
         "athlete": "Alex 3R",
         "athleteId": "89054684",
         "activityId": "21523582793",
@@ -173,6 +160,19 @@
           "13.4 km",
           "1:08:54",
           "36 m"
+        ]
+      },
+      {
+        "athlete": "Gisbert Drumm",
+        "athleteId": "10905376",
+        "activityId": "21524161682",
+        "name": "Spaziergang am Morgen",
+        "date": "December 30, 2026",
+        "distanceKm": 15,
+        "stats": [
+          "15.0 km",
+          "8:01:12",
+          "333 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 368274.3
+      "totalWithEstimatesKm": 368322.4
     }
   }
 }

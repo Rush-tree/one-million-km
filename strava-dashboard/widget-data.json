@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-30T00:01:07.457Z",
+  "generatedAt": "2026-12-30T00:30:59.783Z",
   "source": "strava-embed-widget",
   "clubId": "1491053",
   "memberCount": 243,
-  "memberCountUpdatedAt": "2026-12-30T00:01:07.457Z",
+  "memberCountUpdatedAt": "2026-12-30T00:30:59.783Z",
   "currentWeek": {
     "week": "Dec 28, 2026 - Jan 3, 2027",
-    "activities": 324,
-    "distanceKm": 4322.5,
+    "activities": 326,
+    "distanceKm": 4324.2,
     "elevationM": 29377,
-    "movingSeconds": 1213920,
+    "movingSeconds": 1216320,
     "raw": {
-      "activities": "324",
-      "distance": "4,322.5 km",
-      "time": "337 h 12 m",
+      "activities": "326",
+      "distance": "4,324.2 km",
+      "time": "337 h 52 m",
       "elevation": "29,377 m"
     }
   },
   "latestActivities": [
+    {
+      "athlete": "James White",
+      "athleteId": "81513205",
+      "activityId": "21516406782",
+      "name": "Evening HIIT",
+      "date": "December 29, 2026",
+      "distanceKm": 0,
+      "stats": [
+        "0 km",
+        "15:24",
+        "0 m"
+      ]
+    },
     {
       "athlete": "James White",
       "athleteId": "81513205",
@@ -28,6 +41,19 @@
       "stats": [
         "12.0 km",
         "30:00",
+        "0 m"
+      ]
+    },
+    {
+      "athlete": "Travis Woulfe",
+      "athleteId": "24823170",
+      "activityId": "21516445309",
+      "name": "Walking in SoCal",
+      "date": "December 29, 2026",
+      "distanceKm": 1.7,
+      "stats": [
+        "1.7 km",
+        "24:03",
         "0 m"
       ]
     },
@@ -56,32 +82,6 @@
         "31:27",
         "44 m"
       ]
-    },
-    {
-      "athlete": "Fabrice M 🇫🇷 - 🇬🇷",
-      "athleteId": "40311376",
-      "activityId": "21514914142",
-      "name": "Night Walk",
-      "date": "December 29, 2026",
-      "distanceKm": 0.9,
-      "stats": [
-        "0.9 km",
-        "25:43",
-        "21 m"
-      ]
-    },
-    {
-      "athlete": "Gilbert Schwartmann",
-      "athleteId": "147030966",
-      "activityId": "21514519403",
-      "name": "Durch den Harburger Binnenhafen",
-      "date": "December 29, 2026",
-      "distanceKm": 4.3,
-      "stats": [
-        "4.3 km",
-        "30:33",
-        "38 m"
-      ]
     }
   ],
   "baseline": {
@@ -90,8 +90,8 @@
     "asOf": "2026-09-01T16:01:01.586Z",
     "setAt": "2026-09-10T13:18:19.782Z"
   },
-  "observedWeeksKm": 227834.6,
-  "totalDistanceKm": 350842.7,
+  "observedWeeksKm": 227836.3,
+  "totalDistanceKm": 350844.4,
   "weeksTracked": 17,
   "dataQuality": {
     "truncatedWeeks": [
@@ -111,6 +111,6 @@
       }
     ],
     "estimatedGapKm": 15797,
-    "totalWithEstimatesKm": 366639.7
+    "totalWithEstimatesKm": 366641.4
   }
 }

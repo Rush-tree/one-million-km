@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T17:00:59.753Z",
+  "generatedAt": "2026-12-30T17:30:54.916Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 631578,
-    "percentComplete": 36.84,
+    "remainingKm": 631493,
+    "percentComplete": 36.85,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,12 +13,12 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6104.6,
-    "thisWeekActivities": 447,
-    "thisWeekHours": 468,
-    "thisWeekElevationM": 42575,
-    "timesAroundEarth": 9.19,
-    "percentToMoon": 95.8,
+    "thisWeekKm": 6189.5,
+    "thisWeekActivities": 452,
+    "thisWeekHours": 471,
+    "thisWeekElevationM": 42579,
+    "timesAroundEarth": 9.2,
+    "percentToMoon": 95.9,
     "comparisons": [
       {
         "key": "equator",
@@ -28,8 +28,8 @@
       },
       {
         "key": "moon",
-        "value": 95.8,
-        "text": "95.8% of the way to the Moon",
+        "value": 95.9,
+        "text": "95.9% of the way to the Moon",
         "detail": "384,400 km — the club is climbing towards it."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30285,
+  "totalActivities": 30290,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 368421800,
-    "totalMovingTime": 104501627,
-    "totalElevation": 2686715.6
+    "totalDistance": 368506700,
+    "totalMovingTime": 104515547,
+    "totalElevation": 2686719.6
   },
   "monthStats": {
-    "totalDistance": 44689900,
-    "totalMovingTime": 12754800,
+    "totalDistance": 44774800,
+    "totalMovingTime": 12768720,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6104600,
-    "totalMovingTime": 1683120,
-    "count": 447
+    "totalDistance": 6189500,
+    "totalMovingTime": 1697040,
+    "count": 452
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,35 +105,61 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 352624.8,
+    "measuredDistanceKm": 352709.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
       {
-        "athlete": "Norick Maurer",
-        "athleteId": "107445415",
-        "activityId": "21524438469",
-        "name": "Lauf am Nachmittag",
+        "athlete": "Daniel Stodden",
+        "athleteId": "23274828",
+        "activityId": "21524688683",
+        "name": "HIIT am Nachmittag",
         "date": "December 30, 2026",
-        "distanceKm": 12.5,
+        "distanceKm": 0,
         "stats": [
-          "12.5 km",
-          "1:10:00",
-          "139 m"
+          "0 km",
+          "33:27",
+          "0 m"
         ]
       },
       {
-        "athlete": "Paweł Siergiej",
-        "athleteId": "147932574",
-        "activityId": "21524321062",
-        "name": "Popołudniowe bieganie",
+        "athlete": "Martin Schwarz",
+        "athleteId": "20102625",
+        "activityId": "21524704167",
+        "name": "Lauf am Nachmittag",
         "date": "December 30, 2026",
-        "distanceKm": 9.8,
+        "distanceKm": 7.1,
         "stats": [
-          "9.8 km",
-          "1:02:10",
-          "71 m"
+          "7.1 km",
+          "52:33",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Herbert Tüns",
+        "athleteId": "42803858",
+        "activityId": "21524758331",
+        "name": "Zwift - 4 x 4 Min Lightning Laps in Watopia",
+        "date": "December 30, 2026",
+        "distanceKm": 37.7,
+        "stats": [
+          "37.7 km",
+          "1:00:55",
+          "18 m"
+        ]
+      },
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21524566858",
+        "name": "60 min Power Zone Ride with Matt Wilpers",
+        "date": "December 30, 2026",
+        "distanceKm": 29.8,
+        "stats": [
+          "29.8 km",
+          "1:00:00",
+          "0 m"
         ]
       },
       {
@@ -147,32 +173,6 @@
           "3.4 km",
           "1:33:37",
           "7 m"
-        ]
-      },
-      {
-        "athlete": "Fabrice Clausse",
-        "athleteId": "162101062",
-        "activityId": "21524239703",
-        "name": "Marche dans l'après-midi",
-        "date": "December 30, 2026",
-        "distanceKm": 6,
-        "stats": [
-          "6.0 km",
-          "1:12:11",
-          "23 m"
-        ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21524237560",
-        "name": "Gewichtstraining am Nachmittag",
-        "date": "December 30, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "52:44",
-          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 368421.8
+      "totalWithEstimatesKm": 368506.7
     }
   }
 }

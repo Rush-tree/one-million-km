@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T07:30:53.475Z",
+  "generatedAt": "2026-12-30T08:00:57.929Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 633038,
-    "percentComplete": 36.7,
+    "remainingKm": 633056,
+    "percentComplete": 36.69,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 4645.3,
+    "thisWeekKm": 4626.4,
     "thisWeekActivities": 352,
     "thisWeekHours": 363,
-    "thisWeekElevationM": 30940,
+    "thisWeekElevationM": 30953,
     "timesAroundEarth": 9.16,
     "percentToMoon": 95.5,
     "comparisons": [
@@ -70,18 +70,18 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 366962500,
-    "totalMovingTime": 104124167,
-    "totalElevation": 2675080.6
+    "totalDistance": 366943600,
+    "totalMovingTime": 104123507,
+    "totalElevation": 2675093.6
   },
   "monthStats": {
-    "totalDistance": 43230600,
-    "totalMovingTime": 12377340,
+    "totalDistance": 43211700,
+    "totalMovingTime": 12376680,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4645300,
-    "totalMovingTime": 1305660,
+    "totalDistance": 4626400,
+    "totalMovingTime": 1305000,
     "count": 352
   },
   "lastWeekStats": {
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 351165.5,
+    "measuredDistanceKm": 351146.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -121,19 +121,6 @@
           "12.0 km",
           "36:38",
           "114 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21518335512",
-        "name": "Fahrt am Morgen",
-        "date": "December 30, 2026",
-        "distanceKm": 21.6,
-        "stats": [
-          "21.6 km",
-          "46:17",
-          "0 m"
         ]
       },
       {
@@ -166,13 +153,26 @@
         "athlete": "Holger Ingo Friedrich",
         "athleteId": "44997620",
         "activityId": "21517986100",
-        "name": "Yoga am Morgen",
+        "name": "Mobi und Stabi für den Start in den Tag 🧘🏻‍♂️🧘🏻‍♂️🧘🏻‍♂️ …",
         "date": "December 30, 2026",
         "distanceKm": 0,
         "stats": [
           "0 km",
           "20:44",
           "0 m"
+        ]
+      },
+      {
+        "athlete": "Silvio Lazzarin",
+        "athleteId": "139275594",
+        "activityId": "21517945436",
+        "name": "Corsa facile",
+        "date": "December 30, 2026",
+        "distanceKm": 13.5,
+        "stats": [
+          "13.5 km",
+          "1:09:21",
+          "16 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 366962.5
+      "totalWithEstimatesKm": 366943.6
     }
   }
 }

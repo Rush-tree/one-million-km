@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T02:30:50.676Z",
+  "generatedAt": "2026-12-30T03:00:59.919Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 633349,
-    "percentComplete": 36.67,
+    "remainingKm": 633228,
+    "percentComplete": 36.68,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,17 +13,17 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 4334.3,
-    "thisWeekActivities": 329,
-    "thisWeekHours": 340,
-    "thisWeekElevationM": 29415,
+    "thisWeekKm": 4454.7,
+    "thisWeekActivities": 332,
+    "thisWeekHours": 347,
+    "thisWeekElevationM": 29800,
     "timesAroundEarth": 9.15,
     "percentToMoon": 95.4,
     "comparisons": [
       {
         "key": "equator",
-        "value": 9.1,
-        "text": "9.1× around the equator",
+        "value": 9.2,
+        "text": "9.2× around the equator",
         "detail": "One million kilometres is exactly 25 laps of the Earth."
       },
       {
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 55.1,
-        "text": "55.1× the length of the Nile",
+        "value": 55.2,
+        "text": "55.2× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30169,
+  "totalActivities": 30171,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 366651500,
-    "totalMovingTime": 104040827,
-    "totalElevation": 2673555.6
+    "totalDistance": 366771900,
+    "totalMovingTime": 104066327,
+    "totalElevation": 2673940.6
   },
   "monthStats": {
-    "totalDistance": 42919600,
-    "totalMovingTime": 12294000,
+    "totalDistance": 43040000,
+    "totalMovingTime": 12319500,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 4334300,
-    "totalMovingTime": 1222320,
-    "count": 329
+    "totalDistance": 4454700,
+    "totalMovingTime": 1247820,
+    "count": 332
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 350854.5,
+    "measuredDistanceKm": 350974.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Meenu Nagori",
+        "athleteId": "69685863",
+        "activityId": "21517312476",
+        "name": "Gym workout",
+        "date": "December 30, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "1:14:52",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Nujaim Noorahdheen",
         "athleteId": "191343444",
@@ -137,42 +150,29 @@
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21516406782",
-        "name": "Evening HIIT",
-        "date": "December 29, 2026",
-        "distanceKm": 0,
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21517296867",
+        "name": "Morning Ride",
+        "date": "December 30, 2026",
+        "distanceKm": 60.3,
         "stats": [
-          "0 km",
-          "15:24",
-          "0 m"
+          "60.3 km",
+          "3:05:32",
+          "195 m"
         ]
       },
       {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21516208435",
-        "name": "30 min 80s Ride with Leanne Hainsby-Alldis",
-        "date": "December 29, 2026",
-        "distanceKm": 12,
+        "athlete": "Kathi Anil Kumar🇮🇳",
+        "athleteId": "71379636",
+        "activityId": "21517295738",
+        "name": "Wednesday Morning Ride",
+        "date": "December 30, 2026",
+        "distanceKm": 60.1,
         "stats": [
-          "12.0 km",
-          "30:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Travis Woulfe",
-        "athleteId": "24823170",
-        "activityId": "21516445309",
-        "name": "Walking in SoCal",
-        "date": "December 29, 2026",
-        "distanceKm": 1.7,
-        "stats": [
-          "1.7 km",
-          "24:03",
-          "0 m"
+          "60.1 km",
+          "3:05:13",
+          "190 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 366651.5
+      "totalWithEstimatesKm": 366771.9
     }
   }
 }

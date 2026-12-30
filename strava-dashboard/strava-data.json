@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T19:30:49.907Z",
+  "generatedAt": "2026-12-30T20:01:00.561Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 631061,
+    "remainingKm": 631053,
     "percentComplete": 36.89,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6622.3,
-    "thisWeekActivities": 477,
-    "thisWeekHours": 501,
-    "thisWeekElevationM": 45737,
+    "thisWeekKm": 6630,
+    "thisWeekActivities": 480,
+    "thisWeekHours": 502,
+    "thisWeekElevationM": 45912,
     "timesAroundEarth": 9.21,
     "percentToMoon": 96,
     "comparisons": [
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 27.9,
-        "text": "27.9× the German autobahn network",
+        "value": 28,
+        "text": "28× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30314,
+  "totalActivities": 30318,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 368939500,
-    "totalMovingTime": 104621447,
-    "totalElevation": 2689877.6
+    "totalDistance": 368947200,
+    "totalMovingTime": 104627327,
+    "totalElevation": 2690052.6
   },
   "monthStats": {
-    "totalDistance": 45207600,
-    "totalMovingTime": 12874620,
+    "totalDistance": 45215300,
+    "totalMovingTime": 12880500,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6622300,
-    "totalMovingTime": 1802940,
-    "count": 477
+    "totalDistance": 6630000,
+    "totalMovingTime": 1808820,
+    "count": 480
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 353142.5,
+    "measuredDistanceKm": 353150.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Laurent ROBERT",
+        "athleteId": "139535489",
+        "activityId": "21526276426",
+        "name": "Course à pied en soirée",
+        "date": "December 30, 2026",
+        "distanceKm": 6,
+        "stats": [
+          "6.0 km",
+          "36:46",
+          "32 m"
+        ]
+      },
+      {
+        "athlete": "Hannah Henigin",
+        "athleteId": "162779271",
+        "activityId": "21526279099",
+        "name": "Gewichtstraining am Abend",
+        "date": "December 30, 2026",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "46:13",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Philip Quirin",
         "athleteId": "103469042",
@@ -121,19 +147,6 @@
           "2.0 km",
           "26:17",
           "16 m"
-        ]
-      },
-      {
-        "athlete": "Benny Pos",
-        "athleteId": "85148884",
-        "activityId": "21525636980",
-        "name": "Pendel Home",
-        "date": "December 30, 2026",
-        "distanceKm": 7.6,
-        "stats": [
-          "7.6 km",
-          "16:55",
-          "29 m"
         ]
       },
       {
@@ -161,19 +174,6 @@
           "41:11",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Jasper Mermans",
-        "athleteId": "25786886",
-        "activityId": "21525692951",
-        "name": "Iemand slaag geven 😉",
-        "date": "December 30, 2026",
-        "distanceKm": 2.3,
-        "stats": [
-          "2.3 km",
-          "55:29",
-          "0 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 368939.5
+      "totalWithEstimatesKm": 368947.2
     }
   }
 }

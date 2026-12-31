@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T09:30:54.701Z",
+  "generatedAt": "2026-12-31T10:01:00.005Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 630668,
+    "remainingKm": 630655,
     "percentComplete": 36.93,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 7015.1,
-    "thisWeekActivities": 531,
-    "thisWeekHours": 545,
-    "thisWeekElevationM": 49762,
+    "thisWeekKm": 7027.4,
+    "thisWeekActivities": 535,
+    "thisWeekHours": 549,
+    "thisWeekElevationM": 49910,
     "timesAroundEarth": 9.22,
     "percentToMoon": 96.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30370,
+  "totalActivities": 30374,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 369332300,
-    "totalMovingTime": 104780627,
-    "totalElevation": 2693902.6
+    "totalDistance": 369344600,
+    "totalMovingTime": 104793947,
+    "totalElevation": 2694050.6
   },
   "monthStats": {
-    "totalDistance": 45600400,
-    "totalMovingTime": 13033800,
+    "totalDistance": 45612700,
+    "totalMovingTime": 13047120,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7015100,
-    "totalMovingTime": 1962120,
-    "count": 531
+    "totalDistance": 7027400,
+    "totalMovingTime": 1975440,
+    "count": 535
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 353535.3,
+    "measuredDistanceKm": 353547.6,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "André Brune",
+        "athleteId": "4536289",
+        "activityId": "21531322495",
+        "name": "🌧 Fahrt am Morgen",
+        "date": "December 31, 2026",
+        "distanceKm": 1.2,
+        "stats": [
+          "1.2 km",
+          "3:20",
+          "5 m"
+        ]
+      },
       {
         "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
         "athleteId": "9696032",
@@ -121,32 +134,6 @@
           "13.3 km",
           "26:02",
           "33 m"
-        ]
-      },
-      {
-        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
-        "athleteId": "9696032",
-        "activityId": "21530749061",
-        "name": "Zwift -",
-        "date": "December 31, 2026",
-        "distanceKm": 10.4,
-        "stats": [
-          "10.4 km",
-          "11:44",
-          "6 m"
-        ]
-      },
-      {
-        "athlete": "Reynaldo Guerra",
-        "athleteId": "59804669",
-        "activityId": "21530752918",
-        "name": "Pedalada matinal",
-        "date": "December 31, 2026",
-        "distanceKm": 8.1,
-        "stats": [
-          "8.1 km",
-          "25:45",
-          "59 m"
         ]
       },
       {
@@ -163,16 +150,29 @@
         ]
       },
       {
-        "athlete": "Philip Quirin",
-        "athleteId": "103469042",
-        "activityId": "21530811452",
-        "name": "Erfolgreicher Jahresabschluss 💪🏻 Mit Tempo ins neue Jahr 🏃‍♂️",
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21531176126",
+        "name": "Morning Workout",
         "date": "December 31, 2026",
-        "distanceKm": 12.4,
+        "distanceKm": 0,
         "stats": [
-          "12.4 km",
-          "58:55",
-          "138 m"
+          "0 km",
+          "1:16:27",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Bärbel Unser",
+        "athleteId": "73612084",
+        "activityId": "21531259969",
+        "name": "Spaziergang am Morgen",
+        "date": "December 31, 2026",
+        "distanceKm": 10.4,
+        "stats": [
+          "10.4 km",
+          "2:11:13",
+          "143 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 369332.3
+      "totalWithEstimatesKm": 369344.6
     }
   }
 }

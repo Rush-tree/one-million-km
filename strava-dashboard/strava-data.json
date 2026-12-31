@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T15:33:26.926Z",
+  "generatedAt": "2026-12-31T16:00:56.917Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 628804,
+    "remainingKm": 628778,
     "percentComplete": 37.12,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 8878.5,
-    "thisWeekActivities": 649,
-    "thisWeekHours": 677,
-    "thisWeekElevationM": 63655,
+    "thisWeekKm": 8904.7,
+    "thisWeekActivities": 653,
+    "thisWeekHours": 679,
+    "thisWeekElevationM": 63793,
     "timesAroundEarth": 9.26,
     "percentToMoon": 96.6,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30486,
+  "totalActivities": 30490,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 371195700,
-    "totalMovingTime": 105255407,
-    "totalElevation": 2707795.6
+    "totalDistance": 371221900,
+    "totalMovingTime": 105264587,
+    "totalElevation": 2707933.6
   },
   "monthStats": {
-    "totalDistance": 47463800,
-    "totalMovingTime": 13508580,
+    "totalDistance": 47490000,
+    "totalMovingTime": 13517760,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8878500,
-    "totalMovingTime": 2436900,
-    "count": 649
+    "totalDistance": 8904700,
+    "totalMovingTime": 2446080,
+    "count": 653
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 355398.7,
+    "measuredDistanceKm": 355424.9,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Christopher Griebenouw 🇿🇦🏃🏻‍♂️👟🏌🏻⛳",
+        "athleteId": "28746307",
+        "activityId": "21536097573",
+        "name": "Afternoon Run",
+        "date": "December 31, 2026",
+        "distanceKm": 3.9,
+        "stats": [
+          "3.9 km",
+          "31:17",
+          "80 m"
+        ]
+      },
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21536176792",
+        "name": "45 min The Jess King Experience with Jess King",
+        "date": "December 31, 2026",
+        "distanceKm": 18.2,
+        "stats": [
+          "18.2 km",
+          "45:00",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Susanne Liepert",
         "athleteId": "28515644",
@@ -148,32 +174,6 @@
           "1:20:30",
           "20 m"
         ]
-      },
-      {
-        "athlete": "Dirk Mang",
-        "athleteId": "60711719",
-        "activityId": "21535290430",
-        "name": "Lauf am Nachmittag",
-        "date": "December 31, 2026",
-        "distanceKm": 17.5,
-        "stats": [
-          "17.5 km",
-          "1:59:31",
-          "179 m"
-        ]
-      },
-      {
-        "athlete": "Rashed Hasan",
-        "athleteId": "1762057357",
-        "activityId": "21535541951",
-        "name": "First half marathon",
-        "date": "December 31, 2026",
-        "distanceKm": 22.1,
-        "stats": [
-          "22.1 km",
-          "2:22:00",
-          "211 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 371195.7
+      "totalWithEstimatesKm": 371221.9
     }
   }
 }

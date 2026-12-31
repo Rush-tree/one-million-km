@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T10:30:57.030Z",
+  "generatedAt": "2026-12-31T11:01:00.051Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 630575,
-    "percentComplete": 36.94,
+    "remainingKm": 630400,
+    "percentComplete": 36.96,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
-    "weeksToGoal": 44,
-    "projectedDate": "2027-11-01",
+    "weeksToGoal": 43,
+    "projectedDate": "2027-10-31",
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 7107.9,
-    "thisWeekActivities": 546,
-    "thisWeekHours": 557,
-    "thisWeekElevationM": 50578,
+    "thisWeekKm": 7282.9,
+    "thisWeekActivities": 556,
+    "thisWeekHours": 570,
+    "thisWeekElevationM": 52961,
     "timesAroundEarth": 9.22,
     "percentToMoon": 96.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30385,
+  "totalActivities": 30395,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 369425100,
-    "totalMovingTime": 104824487,
-    "totalElevation": 2694718.6
+    "totalDistance": 369600100,
+    "totalMovingTime": 104871947,
+    "totalElevation": 2697101.6
   },
   "monthStats": {
-    "totalDistance": 45693200,
-    "totalMovingTime": 13077660,
+    "totalDistance": 45868200,
+    "totalMovingTime": 13125120,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 7107900,
-    "totalMovingTime": 2005980,
-    "count": 546
+    "totalDistance": 7282900,
+    "totalMovingTime": 2053440,
+    "count": 556
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 353628.1,
+    "measuredDistanceKm": 353803.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21532011577",
+        "name": "Morning Walk",
+        "date": "December 31, 2026",
+        "distanceKm": 1.5,
+        "stats": [
+          "1.5 km",
+          "28:03",
+          "9 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -121,19 +134,6 @@
           "0 km",
           "2:40",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
-        "athleteId": "9696032",
-        "activityId": "21531673176",
-        "name": "Zwift -",
-        "date": "December 31, 2026",
-        "distanceKm": 19.4,
-        "stats": [
-          "19.4 km",
-          "20:06",
-          "6 m"
         ]
       },
       {
@@ -163,16 +163,16 @@
         ]
       },
       {
-        "athlete": "Furansuwa B.",
-        "athleteId": "94754434",
-        "activityId": "21531485822",
-        "name": "Elephant Mountain",
+        "athlete": "Erwin Bootsmann RC Pfeil Neckarsulm",
+        "athleteId": "4351490",
+        "activityId": "21531828342",
+        "name": "Zwift -",
         "date": "December 31, 2026",
-        "distanceKm": 4.5,
+        "distanceKm": 44,
         "stats": [
-          "4.5 km",
-          "2:01:27",
-          "194 m"
+          "44.0 km",
+          "2:39:12",
+          "1,540 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 369425.1
+      "totalWithEstimatesKm": 369600.1
     }
   }
 }

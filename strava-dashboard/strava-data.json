@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T17:01:02.021Z",
+  "generatedAt": "2026-12-31T17:31:06.861Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 628696,
+    "remainingKm": 628675,
     "percentComplete": 37.13,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 8986.9,
-    "thisWeekActivities": 662,
-    "thisWeekHours": 685,
-    "thisWeekElevationM": 64185,
+    "thisWeekKm": 9007.5,
+    "thisWeekActivities": 665,
+    "thisWeekHours": 687,
+    "thisWeekElevationM": 64226,
     "timesAroundEarth": 9.27,
     "percentToMoon": 96.6,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30499,
+  "totalActivities": 30502,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 371304100,
-    "totalMovingTime": 105286247,
-    "totalElevation": 2708325.6
+    "totalDistance": 371324700,
+    "totalMovingTime": 105291707,
+    "totalElevation": 2708366.6
   },
   "monthStats": {
-    "totalDistance": 47572200,
-    "totalMovingTime": 13539420,
+    "totalDistance": 47592800,
+    "totalMovingTime": 13544880,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 8986900,
-    "totalMovingTime": 2467740,
-    "count": 662
+    "totalDistance": 9007500,
+    "totalMovingTime": 2473200,
+    "count": 665
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 355507.1,
+    "measuredDistanceKm": 355527.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21537234492",
+        "name": "30 min 90s Rock Ride with Emma Lovewell",
+        "date": "December 31, 2026",
+        "distanceKm": 13.4,
+        "stats": [
+          "13.4 km",
+          "30:00",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Tim Siber",
+        "athleteId": "91630363",
+        "activityId": "21537286181",
+        "name": "Afternoon Run",
+        "date": "December 31, 2026",
+        "distanceKm": 2.5,
+        "stats": [
+          "2.5 km",
+          "30:49",
+          "29 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -148,32 +174,6 @@
           "51:12",
           "0 m"
         ]
-      },
-      {
-        "athlete": "James White",
-        "athleteId": "81513205",
-        "activityId": "21536612649",
-        "name": "30 min NYE: Live DJ Ride with Pete Tong with Ben Alldis",
-        "date": "December 31, 2026",
-        "distanceKm": 13.1,
-        "stats": [
-          "13.1 km",
-          "30:00",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Holger Ingo Friedrich",
-        "athleteId": "44997620",
-        "activityId": "21536671672",
-        "name": "Jahresabschlusslauf 2027 🏃🏃🏃 … morgen geht’s weiter 😀😀😀 ….",
-        "date": "December 31, 2026",
-        "distanceKm": 6.3,
-        "stats": [
-          "6.3 km",
-          "37:54",
-          "89 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 371304.1
+      "totalWithEstimatesKm": 371324.7
     }
   }
 }

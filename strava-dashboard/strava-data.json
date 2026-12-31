@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T05:30:52.655Z",
+  "generatedAt": "2026-12-31T06:00:58.214Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 630849,
+    "remainingKm": 630845,
     "percentComplete": 36.92,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6833.6,
+    "thisWeekKm": 6837.5,
     "thisWeekActivities": 506,
     "thisWeekHours": 526,
-    "thisWeekElevationM": 47658,
+    "thisWeekElevationM": 47705,
     "timesAroundEarth": 9.21,
     "percentToMoon": 96,
     "comparisons": [
@@ -70,18 +70,18 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 369150800,
-    "totalMovingTime": 104711927,
-    "totalElevation": 2691798.6
+    "totalDistance": 369154700,
+    "totalMovingTime": 104713427,
+    "totalElevation": 2691845.6
   },
   "monthStats": {
-    "totalDistance": 45418900,
-    "totalMovingTime": 12965100,
+    "totalDistance": 45422800,
+    "totalMovingTime": 12966600,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6833600,
-    "totalMovingTime": 1893420,
+    "totalDistance": 6837500,
+    "totalMovingTime": 1894920,
     "count": 506
   },
   "lastWeekStats": {
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 353353.8,
+    "measuredDistanceKm": 353357.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -113,27 +113,27 @@
       {
         "athlete": "siavash Akbari",
         "athleteId": "56213794",
+        "activityId": "21529886618",
+        "name": "Running - November 2026 - Enghelab complex 🌞🏃‍♂️🕊",
+        "date": "December 31, 2026",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "39:12",
+          "70 m"
+        ]
+      },
+      {
+        "athlete": "siavash Akbari",
+        "athleteId": "56213794",
         "activityId": "21529765810",
-        "name": "Morning Run",
+        "name": "Walking - December 2026 - Enghelab complex 🌞🚶🕊",
         "date": "December 31, 2026",
         "distanceKm": 1.2,
         "stats": [
           "1.2 km",
           "15:23",
           "25 m"
-        ]
-      },
-      {
-        "athlete": "siavash Akbari",
-        "athleteId": "56213794",
-        "activityId": "21529767461",
-        "name": "Morning Run",
-        "date": "December 31, 2026",
-        "distanceKm": 1.1,
-        "stats": [
-          "1.1 km",
-          "15:11",
-          "23 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 369150.8
+      "totalWithEstimatesKm": 369154.7
     }
   }
 }

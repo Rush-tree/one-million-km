@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T09:01:02.747Z",
+  "generatedAt": "2026-12-31T09:30:54.701Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 630707,
+    "remainingKm": 630668,
     "percentComplete": 36.93,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 6975.6,
-    "thisWeekActivities": 526,
-    "thisWeekHours": 542,
-    "thisWeekElevationM": 49524,
+    "thisWeekKm": 7015.1,
+    "thisWeekActivities": 531,
+    "thisWeekHours": 545,
+    "thisWeekElevationM": 49762,
     "timesAroundEarth": 9.22,
     "percentToMoon": 96.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30365,
+  "totalActivities": 30370,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 369292800,
-    "totalMovingTime": 104769947,
-    "totalElevation": 2693664.6
+    "totalDistance": 369332300,
+    "totalMovingTime": 104780627,
+    "totalElevation": 2693902.6
   },
   "monthStats": {
-    "totalDistance": 45560900,
-    "totalMovingTime": 13023120,
+    "totalDistance": 45600400,
+    "totalMovingTime": 13033800,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 6975600,
-    "totalMovingTime": 1951440,
-    "count": 526
+    "totalDistance": 7015100,
+    "totalMovingTime": 1962120,
+    "count": 531
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 353495.8,
+    "measuredDistanceKm": 353535.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
+        "athleteId": "9696032",
+        "activityId": "21531028913",
+        "name": "Zwift - Group Ride: Ascenders Banded Brunch Bunch Ride (E)",
+        "date": "December 31, 2026",
+        "distanceKm": 13.3,
+        "stats": [
+          "13.3 km",
+          "26:02",
+          "33 m"
+        ]
+      },
       {
         "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
         "athleteId": "9696032",
@@ -137,42 +150,29 @@
         ]
       },
       {
-        "athlete": "Manuela Bootsmann (RC Pfeil Rebellunas)",
-        "athleteId": "9696032",
-        "activityId": "21530658234",
-        "name": "Zwift - Claudi Tmr 's Meetup on The Magnificent 8 in Watopia",
+        "athlete": "Fabrice Clausse",
+        "athleteId": "162101062",
+        "activityId": "21530901910",
+        "name": "Course à pied le matin",
         "date": "December 31, 2026",
-        "distanceKm": 30.7,
+        "distanceKm": 9.1,
         "stats": [
-          "30.7 km",
-          "1:12:03",
-          "166 m"
+          "9.1 km",
+          "46:01",
+          "37 m"
         ]
       },
       {
-        "athlete": "Julian Klaas",
-        "athleteId": "157058434",
-        "activityId": "21530628132",
-        "name": "Upper A (Strength)",
+        "athlete": "Philip Quirin",
+        "athleteId": "103469042",
+        "activityId": "21530811452",
+        "name": "Erfolgreicher Jahresabschluss 💪🏻 Mit Tempo ins neue Jahr 🏃‍♂️",
         "date": "December 31, 2026",
-        "distanceKm": 0,
+        "distanceKm": 12.4,
         "stats": [
-          "0 km",
-          "1:12:56",
-          "0 m"
-        ]
-      },
-      {
-        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-        "athleteId": "12021648",
-        "activityId": "21530691195",
-        "name": "Strength & Core 💪🏽🏃🏾‍♂️‍➡️🌠🔗🌠🚀😈🦇🐍",
-        "date": "December 31, 2026",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:00:13",
-          "0 m"
+          "12.4 km",
+          "58:55",
+          "138 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 369292.8
+      "totalWithEstimatesKm": 369332.3
     }
   }
 }

@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T23:30:49.706Z",
+  "generatedAt": "2027-01-01T00:01:16.745Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 628604,
+    "remainingKm": 628593,
     "percentComplete": 37.14,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
     "weeksToGoal": 43,
-    "projectedDate": "2027-10-31",
+    "projectedDate": "2027-11-01",
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 9079.2,
-    "thisWeekActivities": 681,
-    "thisWeekHours": 699,
-    "thisWeekElevationM": 64710,
+    "thisWeekKm": 9089.5,
+    "thisWeekActivities": 685,
+    "thisWeekHours": 703,
+    "thisWeekElevationM": 64803,
     "timesAroundEarth": 9.27,
     "percentToMoon": 96.6,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 55.8,
-        "text": "55.8× the length of the Nile",
+        "value": 55.9,
+        "text": "55.9× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30519,
+  "totalActivities": 30523,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,19 +70,19 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 371396400,
-    "totalMovingTime": 105334427,
-    "totalElevation": 2708850.6
+    "totalDistance": 371406700,
+    "totalMovingTime": 105348047,
+    "totalElevation": 2708943.6
   },
   "monthStats": {
-    "totalDistance": 47664500,
-    "totalMovingTime": 13587600,
+    "totalDistance": 0,
+    "totalMovingTime": 0,
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 9079200,
-    "totalMovingTime": 2515920,
-    "count": 681
+    "totalDistance": 9089500,
+    "totalMovingTime": 2529540,
+    "count": 685
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 355599.4,
+    "measuredDistanceKm": 355609.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "David Rondon",
+        "athleteId": "1002628",
+        "activityId": "21539977822",
+        "name": "Gåtur på natten",
+        "date": "December 31, 2026",
+        "distanceKm": 2.6,
+        "stats": [
+          "2.6 km",
+          "46:57",
+          "29 m"
+        ]
+      },
       {
         "athlete": "Travis Woulfe",
         "athleteId": "24823170",
@@ -161,19 +174,6 @@
           "1:17:37",
           "0 m"
         ]
-      },
-      {
-        "athlete": "Brad Miyasato",
-        "athleteId": "53406668",
-        "activityId": "21538197542",
-        "name": "Morning Walk - LAFR streak day 31",
-        "date": "December 31, 2026",
-        "distanceKm": 12.9,
-        "stats": [
-          "12.9 km",
-          "2:11:15",
-          "53 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 371396.4
+      "totalWithEstimatesKm": 371406.7
     }
   }
 }

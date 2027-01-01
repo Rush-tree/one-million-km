@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T16:00:58.317Z",
+  "generatedAt": "2027-01-01T16:30:47.186Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 627225,
+    "remainingKm": 627197,
     "percentComplete": 37.28,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10457.9,
-    "thisWeekActivities": 801,
-    "thisWeekHours": 818,
-    "thisWeekElevationM": 92472,
+    "thisWeekKm": 10486.1,
+    "thisWeekActivities": 805,
+    "thisWeekHours": 821,
+    "thisWeekElevationM": 92588,
     "timesAroundEarth": 9.3,
     "percentToMoon": 97,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30639,
+  "totalActivities": 30644,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 372775100,
-    "totalMovingTime": 105764147,
-    "totalElevation": 2736612.6
+    "totalDistance": 372803300,
+    "totalMovingTime": 105773207,
+    "totalElevation": 2736728.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10457900,
-    "totalMovingTime": 2945640,
-    "count": 801
+    "totalDistance": 10486100,
+    "totalMovingTime": 2954700,
+    "count": 805
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 356978.1,
+    "measuredDistanceKm": 357006.3,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "John Spence",
+        "athleteId": "97189936",
+        "activityId": "21546765504",
+        "name": "Afternoon Workout",
+        "date": "January 1, 2027",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "53:31",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Paweł Siergiej",
+        "athleteId": "147932574",
+        "activityId": "21546537374",
+        "name": "Popołudniowe bieganie",
+        "date": "January 1, 2027",
+        "distanceKm": 7,
+        "stats": [
+          "7.0 km",
+          "40:58",
+          "33 m"
+        ]
+      },
       {
         "athlete": "Fabrice Clausse",
         "athleteId": "162101062",
@@ -124,45 +150,6 @@
         ]
       },
       {
-        "athlete": "Frederik Schäfer",
-        "athleteId": "135167529",
-        "activityId": "21545900896",
-        "name": "2027-01-01Ride",
-        "date": "January 1, 2027",
-        "distanceKm": 13.5,
-        "stats": [
-          "13.5 km",
-          "32:29",
-          "135 m"
-        ]
-      },
-      {
-        "athlete": "Anja Habermeier",
-        "athleteId": "80382525",
-        "activityId": "21545806387",
-        "name": "Sterzing Weihnachtsmarkt",
-        "date": "January 1, 2027",
-        "distanceKm": 3.6,
-        "stats": [
-          "3.6 km",
-          "1:29:23",
-          "160 m"
-        ]
-      },
-      {
-        "athlete": "Silvio Lazzarin",
-        "athleteId": "139275594",
-        "activityId": "21545793183",
-        "name": "Camminata pomeridiana",
-        "date": "January 1, 2027",
-        "distanceKm": 6.6,
-        "stats": [
-          "6.6 km",
-          "1:31:54",
-          "10 m"
-        ]
-      },
-      {
         "athlete": "Ralf Rogall",
         "athleteId": "105597565",
         "activityId": "21546260525",
@@ -173,6 +160,19 @@
           "50.0 km",
           "3:38:24",
           "104 m"
+        ]
+      },
+      {
+        "athlete": "Nico Hoßfeld",
+        "athleteId": "177308499",
+        "activityId": "21546535123",
+        "name": "TRC RUN",
+        "date": "January 1, 2027",
+        "distanceKm": 4.5,
+        "stats": [
+          "4.5 km",
+          "25:26",
+          "21 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 372775.1
+      "totalWithEstimatesKm": 372803.3
     }
   }
 }

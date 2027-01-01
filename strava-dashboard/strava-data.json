@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T18:31:03.778Z",
+  "generatedAt": "2027-01-01T19:01:07.089Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 626916,
-    "percentComplete": 37.31,
+    "remainingKm": 626849,
+    "percentComplete": 37.32,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10766.4,
-    "thisWeekActivities": 825,
-    "thisWeekHours": 846,
-    "thisWeekElevationM": 102220,
+    "thisWeekKm": 10833.5,
+    "thisWeekActivities": 833,
+    "thisWeekHours": 853,
+    "thisWeekElevationM": 103812,
     "timesAroundEarth": 9.31,
     "percentToMoon": 97.1,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30663,
+  "totalActivities": 30672,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 373083600,
-    "totalMovingTime": 105862667,
-    "totalElevation": 2746360.6
+    "totalDistance": 373150700,
+    "totalMovingTime": 105889547,
+    "totalElevation": 2747952.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10766400,
-    "totalMovingTime": 3044160,
-    "count": 825
+    "totalDistance": 10833500,
+    "totalMovingTime": 3071040,
+    "count": 833
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 357286.6,
+    "measuredDistanceKm": 357353.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21548082707",
+        "name": "Evening Run",
+        "date": "January 1, 2027",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "34:35",
+          "36 m"
+        ]
+      },
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21548082677",
+        "name": "Evening Walk",
+        "date": "January 1, 2027",
+        "distanceKm": 0.9,
+        "stats": [
+          "0.9 km",
+          "52:52",
+          "10 m"
+        ]
+      },
       {
         "athlete": "Josué González 🇵🇷",
         "athleteId": "178408867",
@@ -124,16 +150,16 @@
         ]
       },
       {
-        "athlete": "Muhammed Edip KARABACAK 🇹🇷",
-        "athleteId": "47897742",
-        "activityId": "21547406934",
-        "name": "Akşam Sürüş",
+        "athlete": "Brad Miyasato",
+        "athleteId": "53406668",
+        "activityId": "21548205597",
+        "name": "Happy New Year Walk",
         "date": "January 1, 2027",
-        "distanceKm": 5.5,
+        "distanceKm": 12.9,
         "stats": [
-          "5.5 km",
-          "52:52",
-          "68 m"
+          "12.9 km",
+          "2:14:31",
+          "63 m"
         ]
       },
       {
@@ -147,32 +173,6 @@
           "57.3 km",
           "2:45:32",
           "473 m"
-        ]
-      },
-      {
-        "athlete": "Cathi Caesar",
-        "athleteId": "74482280",
-        "activityId": "21547681171",
-        "name": "Wanderung am Nachmittag",
-        "date": "January 1, 2027",
-        "distanceKm": 9.6,
-        "stats": [
-          "9.6 km",
-          "3:56:58",
-          "273 m"
-        ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21547450394",
-        "name": "Gewichtstraining am Nachmittag",
-        "date": "January 1, 2027",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:03:48",
-          "0 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 373083.6
+      "totalWithEstimatesKm": 373150.7
     }
   }
 }

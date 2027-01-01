@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T17:30:49.054Z",
+  "generatedAt": "2027-01-01T18:00:58.065Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 627080,
-    "percentComplete": 37.29,
+    "remainingKm": 627017,
+    "percentComplete": 37.3,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10603,
-    "thisWeekActivities": 816,
-    "thisWeekHours": 833,
-    "thisWeekElevationM": 100649,
+    "thisWeekKm": 10665.8,
+    "thisWeekActivities": 823,
+    "thisWeekHours": 842,
+    "thisWeekElevationM": 101536,
     "timesAroundEarth": 9.31,
     "percentToMoon": 97,
     "comparisons": [
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30655,
+  "totalActivities": 30662,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 372920200,
-    "totalMovingTime": 105816167,
-    "totalElevation": 2744789.6
+    "totalDistance": 372983000,
+    "totalMovingTime": 105849107,
+    "totalElevation": 2745676.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10603000,
-    "totalMovingTime": 2997660,
-    "count": 816
+    "totalDistance": 10665800,
+    "totalMovingTime": 3030600,
+    "count": 823
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,7 +105,7 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 357123.2,
+    "measuredDistanceKm": 357186,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
@@ -124,6 +124,19 @@
         ]
       },
       {
+        "athlete": "Josué González 🇵🇷",
+        "athleteId": "178408867",
+        "activityId": "21547737459",
+        "name": "Morning Run",
+        "date": "January 1, 2027",
+        "distanceKm": 8.9,
+        "stats": [
+          "8.9 km",
+          "55:49",
+          "71 m"
+        ]
+      },
+      {
         "athlete": "Muhammed Edip KARABACAK 🇹🇷",
         "athleteId": "47897742",
         "activityId": "21547406934",
@@ -137,29 +150,16 @@
         ]
       },
       {
-        "athlete": "Ulf Nuglisch",
-        "athleteId": "62746305",
-        "activityId": "21547118081",
-        "name": "Kleine Neujahrs Runde",
+        "athlete": "Cathi Caesar",
+        "athleteId": "74482280",
+        "activityId": "21547681171",
+        "name": "Wanderung am Nachmittag",
         "date": "January 1, 2027",
-        "distanceKm": 2.2,
+        "distanceKm": 9.6,
         "stats": [
-          "2.2 km",
-          "1:05:25",
-          "12 m"
-        ]
-      },
-      {
-        "athlete": "Chirag 🏃🏾‍♂️ & Henry 🐶",
-        "athleteId": "12021648",
-        "activityId": "21547241512",
-        "name": "Afternoon Walk 🐶🏃🏾‍♂️‍➡️🦬🔗🦂🌊🎶🚀",
-        "date": "January 1, 2027",
-        "distanceKm": 5.4,
-        "stats": [
-          "5.4 km",
-          "1:14:38",
-          "65 m"
+          "9.6 km",
+          "3:56:58",
+          "273 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 372920.2
+      "totalWithEstimatesKm": 372983
     }
   }
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T19:30:52.032Z",
+  "generatedAt": "2027-01-01T20:01:06.285Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 626838,
+    "remainingKm": 626780,
     "percentComplete": 37.32,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10844.9,
-    "thisWeekActivities": 836,
-    "thisWeekHours": 854,
-    "thisWeekElevationM": 103871,
+    "thisWeekKm": 10902.5,
+    "thisWeekActivities": 840,
+    "thisWeekHours": 858,
+    "thisWeekElevationM": 104923,
     "timesAroundEarth": 9.31,
     "percentToMoon": 97.1,
     "comparisons": [
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 58.4,
-        "text": "58.4 return trips Berlin to New York",
+        "value": 58.5,
+        "text": "58.5 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30675,
+  "totalActivities": 30679,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 373162100,
-    "totalMovingTime": 105894467,
-    "totalElevation": 2748011.6
+    "totalDistance": 373219700,
+    "totalMovingTime": 105907607,
+    "totalElevation": 2749063.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10844900,
-    "totalMovingTime": 3075960,
-    "count": 836
+    "totalDistance": 10902500,
+    "totalMovingTime": 3089100,
+    "count": 840
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 357365.1,
+    "measuredDistanceKm": 357422.7,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Jasper Mermans",
+        "athleteId": "25786886",
+        "activityId": "21548706969",
+        "name": "Die 5 glazen wijn van te middag verteren... 😅",
+        "date": "January 1, 2027",
+        "distanceKm": 5,
+        "stats": [
+          "5.0 km",
+          "29:07",
+          "19 m"
+        ]
+      },
+      {
+        "athlete": "Ricardo Ferre",
+        "athleteId": "45223374",
+        "activityId": "21548712273",
+        "name": "Evening Weight Training",
+        "date": "January 1, 2027",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "33:17",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Travis Woulfe",
         "athleteId": "24823170",
@@ -134,32 +160,6 @@
           "5.5 km",
           "32:04",
           "55 m"
-        ]
-      },
-      {
-        "athlete": "Cristian Stănciulescu",
-        "athleteId": "67352997",
-        "activityId": "21548082707",
-        "name": "Evening Run",
-        "date": "January 1, 2027",
-        "distanceKm": 5,
-        "stats": [
-          "5.0 km",
-          "34:35",
-          "36 m"
-        ]
-      },
-      {
-        "athlete": "Manuel Zamora",
-        "athleteId": "27178448",
-        "activityId": "21548009737",
-        "name": "Primera del año a las flores y Jaltomate 🚴",
-        "date": "January 1, 2027",
-        "distanceKm": 57.3,
-        "stats": [
-          "57.3 km",
-          "2:45:32",
-          "473 m"
         ]
       },
       {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 373162.1
+      "totalWithEstimatesKm": 373219.7
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T16:30:47.186Z",
+  "generatedAt": "2027-01-01T17:00:54.552Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 627197,
-    "percentComplete": 37.28,
+    "remainingKm": 627091,
+    "percentComplete": 37.29,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 10486.1,
-    "thisWeekActivities": 805,
-    "thisWeekHours": 821,
-    "thisWeekElevationM": 92588,
-    "timesAroundEarth": 9.3,
+    "thisWeekKm": 10592,
+    "thisWeekActivities": 811,
+    "thisWeekHours": 829,
+    "thisWeekElevationM": 100516,
+    "timesAroundEarth": 9.31,
     "percentToMoon": 97,
     "comparisons": [
       {
@@ -52,15 +52,15 @@
       },
       {
         "key": "autobahn",
-        "value": 28.2,
-        "text": "28.2× the German autobahn network",
+        "value": 28.3,
+        "text": "28.3× the German autobahn network",
         "detail": "About 13,200 km of it."
       }
     ]
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30644,
+  "totalActivities": 30649,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 372803300,
-    "totalMovingTime": 105773207,
-    "totalElevation": 2736728.6
+    "totalDistance": 372909200,
+    "totalMovingTime": 105803627,
+    "totalElevation": 2744656.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 10486100,
-    "totalMovingTime": 2954700,
-    "count": 805
+    "totalDistance": 10592000,
+    "totalMovingTime": 2985120,
+    "count": 811
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,50 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 357006.3,
+    "measuredDistanceKm": 357112.2,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Lara WSM",
+        "athleteId": "143255915",
+        "activityId": "21547011125",
+        "name": "Late afternoon walk 🌬️🥶⛅",
+        "date": "January 1, 2027",
+        "distanceKm": 2.4,
+        "stats": [
+          "2.4 km",
+          "37:58",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Silvio Lazzarin",
+        "athleteId": "139275594",
+        "activityId": "21547020419",
+        "name": "Corsa in progressione",
+        "date": "January 1, 2027",
+        "distanceKm": 9.2,
+        "stats": [
+          "9.2 km",
+          "46:28",
+          "14 m"
+        ]
+      },
+      {
+        "athlete": "Ulf Nuglisch",
+        "athleteId": "62746305",
+        "activityId": "21547118081",
+        "name": "Spaziergang am Nachmittag",
+        "date": "January 1, 2027",
+        "distanceKm": 2.2,
+        "stats": [
+          "2.2 km",
+          "1:05:25",
+          "12 m"
+        ]
+      },
       {
         "athlete": "John Spence",
         "athleteId": "97189936",
@@ -135,45 +174,6 @@
           "40:58",
           "33 m"
         ]
-      },
-      {
-        "athlete": "Fabrice Clausse",
-        "athleteId": "162101062",
-        "activityId": "21546279116",
-        "name": "Marche dans l'après-midi",
-        "date": "January 1, 2027",
-        "distanceKm": 2.5,
-        "stats": [
-          "2.5 km",
-          "32:49",
-          "20 m"
-        ]
-      },
-      {
-        "athlete": "Ralf Rogall",
-        "athleteId": "105597565",
-        "activityId": "21546260525",
-        "name": "Fahrt am Nachmittag",
-        "date": "January 1, 2027",
-        "distanceKm": 50,
-        "stats": [
-          "50.0 km",
-          "3:38:24",
-          "104 m"
-        ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21546535123",
-        "name": "TRC RUN",
-        "date": "January 1, 2027",
-        "distanceKm": 4.5,
-        "stats": [
-          "4.5 km",
-          "25:26",
-          "21 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 372803.3
+      "totalWithEstimatesKm": 372909.2
     }
   }
 }

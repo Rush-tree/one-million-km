@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T13:30:47.396Z",
+  "generatedAt": "2027-01-02T14:00:57.716Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 625991,
-    "percentComplete": 37.4,
+    "remainingKm": 625919,
+    "percentComplete": 37.41,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,10 +13,10 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 11691.5,
-    "thisWeekActivities": 908,
-    "thisWeekHours": 947,
-    "thisWeekElevationM": 110767,
+    "thisWeekKm": 11763.9,
+    "thisWeekActivities": 911,
+    "thisWeekHours": 950,
+    "thisWeekElevationM": 110887,
     "timesAroundEarth": 9.33,
     "percentToMoon": 97.3,
     "comparisons": [
@@ -40,8 +40,8 @@
       },
       {
         "key": "nile",
-        "value": 56.2,
-        "text": "56.2× the length of the Nile",
+        "value": 56.3,
+        "text": "56.3× the length of the Nile",
         "detail": "6,650 km from source to sea."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30747,
+  "totalActivities": 30750,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 374008700,
-    "totalMovingTime": 106226867,
-    "totalElevation": 2754907.6
+    "totalDistance": 374081100,
+    "totalMovingTime": 106237247,
+    "totalElevation": 2755027.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11691500,
-    "totalMovingTime": 3408360,
-    "count": 908
+    "totalDistance": 11763900,
+    "totalMovingTime": 3418740,
+    "count": 911
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 358211.7,
+    "measuredDistanceKm": 358284.1,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "James White",
+        "athleteId": "81513205",
+        "activityId": "21556981007",
+        "name": "Morning Weight Training",
+        "date": "January 2, 2027",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "17:45",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Jasper Mermans",
+        "athleteId": "25786886",
+        "activityId": "21557086506",
+        "name": "Echt leeuwen 💙🤍",
+        "date": "January 2, 2027",
+        "distanceKm": 3.2,
+        "stats": [
+          "3.2 km",
+          "33:32",
+          "15 m"
+        ]
+      },
       {
         "athlete": "Hannah Henigin",
         "athleteId": "162779271",
@@ -137,19 +163,6 @@
         ]
       },
       {
-        "athlete": "Ricardo Ferre",
-        "athleteId": "45223374",
-        "activityId": "21556312699",
-        "name": "#2 Afternoon run",
-        "date": "January 2, 2027",
-        "distanceKm": 6.3,
-        "stats": [
-          "6.3 km",
-          "39:36",
-          "65 m"
-        ]
-      },
-      {
         "athlete": "Paweł Siergiej",
         "athleteId": "147932574",
         "activityId": "21556451118",
@@ -160,19 +173,6 @@
           "0 km",
           "1:10:13",
           "0 m"
-        ]
-      },
-      {
-        "athlete": "Anja Habermeier",
-        "athleteId": "80382525",
-        "activityId": "21556211834",
-        "name": "Brixen Weihnachtsmarkt",
-        "date": "January 2, 2027",
-        "distanceKm": 10,
-        "stats": [
-          "10.0 km",
-          "2:37:01",
-          "169 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 374008.7
+      "totalWithEstimatesKm": 374081.1
     }
   }
 }

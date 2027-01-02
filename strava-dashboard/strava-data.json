@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:00:59.224Z",
+  "generatedAt": "2027-01-02T08:30:50.972Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
@@ -13,9 +13,9 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 11156.7,
-    "thisWeekActivities": 856,
-    "thisWeekHours": 878,
+    "thisWeekKm": 11157.2,
+    "thisWeekActivities": 859,
+    "thisWeekHours": 879,
     "thisWeekElevationM": 106638,
     "timesAroundEarth": 9.32,
     "percentToMoon": 97.2,
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30694,
+  "totalActivities": 30698,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,8 +70,8 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 373473900,
-    "totalMovingTime": 105978527,
+    "totalDistance": 373474400,
+    "totalMovingTime": 105981947,
     "totalElevation": 2750778.6
   },
   "monthStats": {
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11156700,
-    "totalMovingTime": 3160020,
-    "count": 856
+    "totalDistance": 11157200,
+    "totalMovingTime": 3163440,
+    "count": 859
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,37 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 357676.9,
+    "measuredDistanceKm": 357677.4,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21552870167",
+        "name": "Schwimmen am Morgen",
+        "date": "January 2, 2027",
+        "distanceKm": 0.5,
+        "stats": [
+          "0.5 km",
+          "14:11",
+          "0 m"
+        ]
+      },
+      {
+        "athlete": "Holger Ingo Friedrich",
+        "athleteId": "44997620",
+        "activityId": "21552870152",
+        "name": "Yoga am Morgen",
+        "date": "January 2, 2027",
+        "distanceKm": 0,
+        "stats": [
+          "0 km",
+          "15:02",
+          "0 m"
+        ]
+      },
       {
         "athlete": "Furansuwa B.",
         "athleteId": "94754434",
@@ -121,19 +147,6 @@
           "5.0 km",
           "2:34:04",
           "109 m"
-        ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21551870024",
-        "name": "Morning HIIT",
-        "date": "January 2, 2027",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "14:04",
-          "0 m"
         ]
       },
       {
@@ -161,19 +174,6 @@
           "5:37:28",
           "846 m"
         ]
-      },
-      {
-        "athlete": "Kathi Anil Kumar🇮🇳",
-        "athleteId": "71379636",
-        "activityId": "21551814112",
-        "name": "JANUARY MNG RIDE NO 2 🚵‍♂️",
-        "date": "January 2, 2027",
-        "distanceKm": 69.3,
-        "stats": [
-          "69.3 km",
-          "3:20:41",
-          "178 m"
-        ]
       }
     ],
     "dataQuality": {
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 373473.9
+      "totalWithEstimatesKm": 373474.4
     }
   }
 }

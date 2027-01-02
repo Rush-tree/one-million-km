@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T16:00:59.469Z",
+  "generatedAt": "2027-01-02T16:30:46.684Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 625525,
+    "remainingKm": 625477,
     "percentComplete": 37.45,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 12158,
-    "thisWeekActivities": 940,
-    "thisWeekHours": 982,
-    "thisWeekElevationM": 114130,
-    "timesAroundEarth": 9.34,
+    "thisWeekKm": 12206.3,
+    "thisWeekActivities": 944,
+    "thisWeekHours": 988,
+    "thisWeekElevationM": 115646,
+    "timesAroundEarth": 9.35,
     "percentToMoon": 97.4,
     "comparisons": [
       {
@@ -46,8 +46,8 @@
       },
       {
         "key": "transatlantic",
-        "value": 58.6,
-        "text": "58.6 return trips Berlin to New York",
+        "value": 58.7,
+        "text": "58.7 return trips Berlin to New York",
         "detail": "6,385 km one way."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30779,
+  "totalActivities": 30783,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 374475200,
-    "totalMovingTime": 106352027,
-    "totalElevation": 2758270.6
+    "totalDistance": 374523500,
+    "totalMovingTime": 106373627,
+    "totalElevation": 2759786.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 12158000,
-    "totalMovingTime": 3533520,
-    "count": 940
+    "totalDistance": 12206300,
+    "totalMovingTime": 3555120,
+    "count": 944
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 358678.2,
+    "measuredDistanceKm": 358726.5,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Cristian Stănciulescu",
+        "athleteId": "67352997",
+        "activityId": "21559098505",
+        "name": "Afternoon Ride",
+        "date": "January 2, 2027",
+        "distanceKm": 10,
+        "stats": [
+          "10.0 km",
+          "32:22",
+          "29 m"
+        ]
+      },
       {
         "athlete": "Dirk Mang",
         "athleteId": "60711719",
@@ -124,16 +137,16 @@
         ]
       },
       {
-        "athlete": "Louis Mwanja",
-        "athleteId": "14992965",
-        "activityId": "21558847535",
-        "name": "Afternoon Swim",
+        "athlete": "Jürgen Föll",
+        "athleteId": "41355823",
+        "activityId": "21559180402",
+        "name": "Lauf nach Oberrot",
         "date": "January 2, 2027",
-        "distanceKm": 1.1,
+        "distanceKm": 9.9,
         "stats": [
-          "1.1 km",
-          "1:26:35",
-          "5 m"
+          "9.9 km",
+          "1:10:18",
+          "78 m"
         ]
       },
       {
@@ -150,29 +163,16 @@
         ]
       },
       {
-        "athlete": "Gisbert Drumm",
-        "athleteId": "10905376",
-        "activityId": "21558380876",
-        "name": "Mountainbike-Fahrt am Nachmittag",
+        "athlete": "Susi Wong",
+        "athleteId": "44756315",
+        "activityId": "21559309398",
+        "name": "Spaziergang am Nachmittag",
         "date": "January 2, 2027",
-        "distanceKm": 50.1,
+        "distanceKm": 8.2,
         "stats": [
-          "50.1 km",
-          "2:46:25",
-          "332 m"
-        ]
-      },
-      {
-        "athlete": "Nico Hoßfeld",
-        "athleteId": "177308499",
-        "activityId": "21558296574",
-        "name": "Lauf am Nachmittag",
-        "date": "January 2, 2027",
-        "distanceKm": 16.7,
-        "stats": [
-          "16.7 km",
-          "1:46:30",
-          "306 m"
+          "8.2 km",
+          "2:09:31",
+          "47 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 374475.2
+      "totalWithEstimatesKm": 374523.5
     }
   }
 }

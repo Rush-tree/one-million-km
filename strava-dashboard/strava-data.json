@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T14:00:57.716Z",
+  "generatedAt": "2027-01-02T14:30:47.733Z",
   "clubId": "1491053",
   "facts": {
     "goalKm": 1000000,
-    "remainingKm": 625919,
-    "percentComplete": 37.41,
+    "remainingKm": 625802,
+    "percentComplete": 37.42,
     "paceBasisWeeks": 15,
     "avgWeekKm": 14495.8,
     "avgDayKm": 2070.8,
@@ -13,11 +13,11 @@
     "kmPerMemberWeek": 59.7,
     "activitiesPerWeek": 1158,
     "avgActivityKm": 12.5,
-    "thisWeekKm": 11763.9,
-    "thisWeekActivities": 911,
-    "thisWeekHours": 950,
-    "thisWeekElevationM": 110887,
-    "timesAroundEarth": 9.33,
+    "thisWeekKm": 11880.8,
+    "thisWeekActivities": 918,
+    "thisWeekHours": 957,
+    "thisWeekElevationM": 111209,
+    "timesAroundEarth": 9.34,
     "percentToMoon": 97.3,
     "comparisons": [
       {
@@ -34,8 +34,8 @@
       },
       {
         "key": "greatwall",
-        "value": 17.6,
-        "text": "17.6× the Great Wall of China",
+        "value": 17.7,
+        "text": "17.7× the Great Wall of China",
         "detail": "21,196 km end to end."
       },
       {
@@ -60,7 +60,7 @@
   },
   "clubName": "One Million Kilometers - The Million Project",
   "clubProfile": "https://dgalywyr863hv.cloudfront.net/pictures/clubs/1491053/36850120/3/medium.jpg",
-  "totalActivities": 30750,
+  "totalActivities": 30757,
   "memberCount": 243,
   "memberGrowth": {
     "day": 0,
@@ -70,9 +70,9 @@
     "reason": "Strava removed the club members endpoint on 2026-09-01"
   },
   "allTimeStats": {
-    "totalDistance": 374081100,
-    "totalMovingTime": 106237247,
-    "totalElevation": 2755027.6
+    "totalDistance": 374198000,
+    "totalMovingTime": 106263107,
+    "totalElevation": 2755349.6
   },
   "monthStats": {
     "totalDistance": 0,
@@ -80,9 +80,9 @@
     "count": 0
   },
   "weekStats": {
-    "totalDistance": 11763900,
-    "totalMovingTime": 3418740,
-    "count": 911
+    "totalDistance": 11880800,
+    "totalMovingTime": 3444600,
+    "count": 918
   },
   "lastWeekStats": {
     "totalDistance": 0,
@@ -105,11 +105,24 @@
   "dataSource": {
     "source": "strava-embed-widget",
     "note": "Strava removed the club API endpoints on 2026-09-01; figures come from Strava's official embeddable club widget.",
-    "measuredDistanceKm": 358284.1,
+    "measuredDistanceKm": 358401,
     "estimatedGapKm": 15797,
     "includesEstimates": true,
     "estimateBasis": "Conservative lower bound for the 2026-09-01 to 2026-09-15 outage: each missing day valued at the weakest August day of the same weekday. Deliberately understates rather than overstates.",
     "latestActivities": [
+      {
+        "athlete": "Alex 3R",
+        "athleteId": "89054684",
+        "activityId": "21557314369",
+        "name": "Streckentest Final",
+        "date": "January 2, 2027",
+        "distanceKm": 6.1,
+        "stats": [
+          "6.1 km",
+          "30:34",
+          "21 m"
+        ]
+      },
       {
         "athlete": "James White",
         "athleteId": "81513205",
@@ -137,42 +150,29 @@
         ]
       },
       {
-        "athlete": "Hannah Henigin",
-        "athleteId": "162779271",
-        "activityId": "21556752911",
-        "name": "Lauf am Nachmittag",
+        "athlete": "René Sauer",
+        "athleteId": "190842154",
+        "activityId": "21557291154",
+        "name": "Skiabfahrt am Nachmittag",
         "date": "January 2, 2027",
-        "distanceKm": 6,
+        "distanceKm": 8.7,
         "stats": [
-          "6.0 km",
-          "35:58",
-          "17 m"
+          "8.7 km",
+          "38:16",
+          "11 m"
         ]
       },
       {
-        "athlete": "Alex 3R",
-        "athleteId": "89054684",
-        "activityId": "21556754021",
-        "name": "Streckentest Part 2",
+        "athlete": "Frederik Schäfer",
+        "athleteId": "135167529",
+        "activityId": "21557288791",
+        "name": "2027-01-02Ride",
         "date": "January 2, 2027",
-        "distanceKm": 6.6,
+        "distanceKm": 78.9,
         "stats": [
-          "6.6 km",
-          "33:21",
-          "31 m"
-        ]
-      },
-      {
-        "athlete": "Paweł Siergiej",
-        "athleteId": "147932574",
-        "activityId": "21556451118",
-        "name": "Trening siłowy w porze lunchu",
-        "date": "January 2, 2027",
-        "distanceKm": 0,
-        "stats": [
-          "0 km",
-          "1:10:13",
-          "0 m"
+          "78.9 km",
+          "2:46:42",
+          "237 m"
         ]
       }
     ],
@@ -194,7 +194,7 @@
         }
       ],
       "estimatedGapKm": 15797,
-      "totalWithEstimatesKm": 374081.1
+      "totalWithEstimatesKm": 374198
     }
   }
 }
